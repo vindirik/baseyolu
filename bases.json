@@ -393,51 +393,6 @@
   ]
  },
  {
-  "id": "fenasibey51",
-  "ad": "fenasibey51",
-  "para": "$467",
-  "x": -56024,
-  "y": -50,
-  "z": -34193,
-  "durum": "git",
-  "n": 5,
-  "kisa": "Domuz spawner'lı köylü salonu ve depo",
-  "var": "Domuz spawner'ı, sıra sıra köylü ticaret salonu, 6x3 sandık duvarı, fırınlar ve büyük buğday farmı.",
-  "sence": "Spawner için gidilir. Açılan sandıklarda değerli eşya azdı.",
-  "kanit": "31 blokla bulundu; aramaya katılmayan 16 bloğun 16'sı da tuttu, ikinci adayda 7. Koordinat spawner'ın kendisi.",
-  "yayin": "fenasibey51 (Kick), 28 Aralık, 3:51:18",
-  "ikon": "spawner",
-  "tur": "spawner farm depo",
-  "gun": "2026-12-29",
-  "puan": 5,
-  "deger": "Fena değil",
-  "nedir": "Kayraktaşı içinde, yaşanan asıl base. Domuz spawner'lı büyük bir salonda sıra sıra köylüler, yataklar, 6x3 sandık duvarı ve fırınlar var. Dar bir geçitle büyük buğday farmına açılıyor.",
-  "ganimet": "Domuz spawner'ı alınabilir. Açılan sandıklarda 5 yığın kadar zümrüt ve biraz lapis görüldü, başka değerli eşya azdı. Büyü ya da iksir köşesi görülmedi.",
-  "cikar": "Domuz spawner'ı ve 5 yığın kadar zümrüt.",
-  "risk": "Sahibi tam elmas setli, parası 467 dolara düştü. 29 Aralık 20:14'te buraya çok benzeyen odada tam elmas setli iki kişi daha vardı, yani üç setliyle karşılaşabilirsin.",
-  "spawner_not": "Domuz spawner'ı, köylü salonunun köşesinde duruyor. Koordinat bu bloğun kendisi.",
-  "ss": [
-   "Köylü salonu, solda yataklar",
-   "6x3 sandık duvarı ve fırınlar",
-   "Geçitteki elmas zırhlı arkadaşı, solda domuz spawner'ı",
-   "Domuz spawner'ı yakından",
-   "Buğday farmına açılan geçit"
-  ],
-  "spawner": true,
-  "buyukluk": "Orta",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "fenasibey51",
-    "yer": "Kick",
-    "tarih": "28 Aralık",
-    "dk": "3:51:18",
-    "url": "https://kick.com/fenasibey51/videos/01a2bcb2-85d0-7994-92bf-4b214b58364b?t=13878",
-    "y18": 1
-   }
-  ]
- },
- {
   "id": "arday",
   "ad": "Arday85",
   "para": "7.6K",
@@ -2326,6 +2281,45 @@
    "Açılan sandık: 64 zümrüt, 8 elmas, elmas zırh parçaları",
    "Açılan sandık: 30 elmas (alttaki Envanter yayıncının)",
    "Domuz spawner'ının menüsü"
+  ]
+ },
+ {
+  "id": "fenasibey51",
+  "ad": "fenasibey51",
+  "para": "$467",
+  "x": -56024,
+  "y": -50,
+  "z": -34193,
+  "durum": "gidildi",
+  "n": 5,
+  "kisa": "Domuz spawner'lı köylü salonu ve depo",
+  "var": "Domuz spawner'ı, sıra sıra köylü ticaret salonu, 6x3 sandık duvarı, fırınlar ve büyük buğday farmı.",
+  "sence": "",
+  "kanit": "31 blokla bulundu; aramaya katılmayan 16 bloğun 16'sı da tuttu, ikinci adayda 7. Koordinat spawner'ın kendisi.",
+  "yayin": "fenasibey51 (Kick), 28 Aralık, 3:51:18",
+  "damga": "Patladı",
+  "sonuc": "Başkaları basmış. 28 Aralık 21:35 civarı yayında salon patlıyor, içeridekiler ölüyor. Sahibi şimdi başka bir base’de.",
+  "ikon": "spawner",
+  "tur": "spawner farm depo",
+  "gun": "28 Aralık’ta basıldı",
+  "buyukluk": "Orta",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "fenasibey51",
+    "yer": "Kick",
+    "tarih": "28 Aralık",
+    "dk": "3:51:18",
+    "url": "https://kick.com/fenasibey51/videos/01a2bcb2-85d0-7994-92bf-4b214b58364b?t=13878",
+    "y18": 1
+   }
+  ],
+  "ss": [
+   "Köylü salonu, solda yataklar",
+   "6x3 sandık duvarı ve fırınlar",
+   "Geçitteki elmas zırhlı arkadaşı, solda domuz spawner'ı",
+   "Domuz spawner'ı yakından",
+   "Buğday farmına açılan geçit"
   ]
  },
  {
