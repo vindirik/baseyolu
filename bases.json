@@ -1938,6 +1938,16 @@
     "url": "https://kick.com/eren01ee/videos/01a2bdc3-6930-799c-814c-8604820535dc?t=3575",
     "y18": 1
    }
+  ],
+  "ss": [
+   "Salonun geneli: iki yanda lavlı sandık duvarları",
+   "Salona öbür uçtan bakış",
+   "Beyaz oda: fırın duvarı, fıçılar, örs ve ender sandığı",
+   "Köşedeki domuz spawner'ı",
+   "Açılan normal sandık: 9 büyülü kitap",
+   "28 Aralık: salon hâlâ sağlam",
+   "28 Aralık: açılan sandık, karışık blok ve eşya",
+   "27 Aralık: köşede yan yana iki domuz spawner'ı"
   ]
  },
  {
@@ -1969,6 +1979,10 @@
     "dk": "60:24",
     "url": "https://youtu.be/KbfcI6AACRk?t=3624"
    }
+  ],
+  "ss": [
+   "İnci yuvaları: LlordVoldi ve UmutDrein",
+   "Sculk kaplı oda, poniks içeride"
   ]
  },
  {
@@ -2000,6 +2014,13 @@
     "dk": "26:35",
     "url": "https://youtu.be/Kn7MKk4D5Ho?t=1595"
    }
+  ],
+  "ss": [
+   "Salon: sandıklar, kamış ve iki spawner (29 Aralık)",
+   "Nether wart tarlası ve depo (29 Aralık)",
+   "Maden etiketli sandık ve büyü köşesi (28 Aralık)",
+   "Kamış tarlası ve salon (26 Aralık)",
+   "Sandık duvarı ve fırınlar (26 Aralık)"
   ]
  },
  {
@@ -2077,6 +2098,14 @@
     "dk": "1:43:00",
     "url": "https://youtu.be/Kn7MKk4D5Ho?t=6180"
    }
+  ],
+  "ss": [
+   "Üst salon: fıçı duvarlar, YurtSev3r ve demir golem",
+   "Zemindeki fıçı: 27 büyülü kitap",
+   "Fıçı duvarı ve sahibi",
+   "Alt salon: YurtSev3r ve köylü kürsüsü",
+   "Alt salondaki merdiven, koordinat burası",
+   "Yataktaki kütüphaneci köylüler"
   ]
  },
  {
@@ -2108,6 +2137,14 @@
     "dk": "8:40",
     "url": "https://youtu.be/WU2cLs4oLQM?t=520"
    }
+  ],
+  "ss": [
+   "Depo ve büyü odası, solda netherit zırhlı sahibi",
+   "Sandıklar ve Nether portalı",
+   "Uzun havuç ve buğday salonu",
+   "Nether wart salonu",
+   "Odadaki spawner, çalışma masasının sağında",
+   "Sahibi hediye netherit seti yere atıyor"
   ]
  },
  {
@@ -2192,6 +2229,14 @@
     "dk": "12:37:52",
     "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=45472"
    }
+  ],
+  "ss": [
+   "Sandık duvarları, çalışma masası ve ender sandığı",
+   "Açılan sandık: elmas, demir ve kızıltaş blokları",
+   "Yandaki sandık: piston, sandık ve huni",
+   "Fırın duvarı, koordinat buradan",
+   "Raylı zemin ve sandık duvarları",
+   "Son sağlam görüntü, 29 Aralık 08:52"
   ]
  },
  {
@@ -2230,6 +2275,14 @@
     "dk": "1:35:04",
     "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=5704"
    }
+  ],
+  "ss": [
+   "Sandık duvarı ve em12in34",
+   "Açılan sandık: elmas eşyalar",
+   "Oda: büyü masası, em12in34 ve Kadir01ka",
+   "İksir standları ve koridor kapısı",
+   "Deniz üstündeki cam platform",
+   "Deniz dibindeki giriş kuyusu"
   ]
  },
  {
@@ -2261,6 +2314,15 @@
     "dk": "1:34:57",
     "url": "https://kick.com/hamzachngr36/videos/01a2b7eb-ce30-77d0-9c47-53a3268c5bbd?t=5697"
    }
+  ],
+  "ss": [
+   "Köylü yatakları, demir golem ve camlı kamış farmı",
+   "hopliter3712; sağda domuz spawner'ı, arkada kamış farmı",
+   "Köşedeki üst üste çift sandıklar",
+   "Solda domuz spawner'ı, sağda köylüler",
+   "Açılan sandık: 64 zümrüt, 8 elmas, elmas zırh parçaları",
+   "Açılan sandık: 30 elmas (alttaki Envanter yayıncının)",
+   "Domuz spawner'ının menüsü"
   ]
  },
  {
@@ -2283,7 +2345,16 @@
   "tur": "spawner farm depo",
   "gun": "2026-12-28",
   "buyukluk": "Dev",
-  "kesin": "Kesin"
+  "kesin": "Kesin",
+  "ss": [
+   "Dev mağara salonu: havuzlar, meşaleler, ortada sandık",
+   "Salonun öbür yanı, damlataşlı bölüm",
+   "Depo odası: yatak, çalışma masası, arkada büyü masası ve kitaplıklar",
+   "Uzun fırın dizisi, demirci masası ve sandıklar",
+   "Açılan çift sandık: kamış, kitap, kızıltaş",
+   "Zombi piglin spawner'ı, üstünde nether wart",
+   "Farmda kalan spawner; söktükleri alttaki çubukta"
+  ]
  },
  {
   "id": "arawn",
