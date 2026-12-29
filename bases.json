@@ -525,47 +525,6 @@
   ]
  },
  {
-  "id": "umutwein",
-  "ad": "UmutWein inci odası",
-  "para": "7.2M",
-  "x": -60286,
-  "y": -46,
-  "z": -16837,
-  "durum": "git",
-  "n": 2,
-  "kisa": "UmutWein ekibinin sculk kaplı inci odası, depo değil",
-  "var": "Sculk kaplı 7 x 9 kapalı oda. İçinde ekip üyelerinin tabelalı inci yuvaları, bir sandık ve bir ender sandığı var.",
-  "sence": "Ganimet yeri değil, ekibin kaçış odası. Asıl evi büyük ihtimalle başka yerde; öncelik verme.",
-  "kanit": "157 bloğun hepsi tuttu: 40 blokla arandı, ayrılan 117 bloğun 117’si de tuttu. Rastgele yerlerde en çok 76.",
-  "yayin": "UmutWein (YouTube), 29 Aralık yayını, 60:24–62:14",
-  "ikon": "sandik",
-  "tur": "depo",
-  "gun": "2026-12-29",
-  "puan": 4,
-  "deger": "Fena değil",
-  "nedir": "UmutWein ekibinin kaçış odası: savaşta sıkışınca arkadaşları incisini tetikliyor, buraya ışınlanıyor.",
-  "ganimet": "Dev sandık koridoru (ev2) burada görünmüyor. Odada kapı ya da tünel de görünmedi.",
-  "cikar": "Bir sandık ve bir ender sandığı, içleri görülmedi.",
-  "risk": "İnci yuvaları yüzünden ekip bir anda oraya ışınlanabilir. UmutWein tam netherit setli. 29 Aralık akşamı odayı kullanıyorlardı.",
-  "spawner_not": "Odada spawner görünmedi.",
-  "ss": [
-   "İnci yuvaları: LlordVoldi ve UmutDrein",
-   "Sculk kaplı oda, poniks içeride"
-  ],
-  "spawner": false,
-  "buyukluk": "Küçük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "UmutWein",
-    "yer": "YouTube",
-    "tarih": "29 Aralık",
-    "dk": "60:24",
-    "url": "https://youtu.be/KbfcI6AACRk?t=3624"
-   }
-  ]
- },
- {
   "id": "luxermc",
   "ad": "LuxerMC",
   "para": "13.3K",
@@ -1978,6 +1937,37 @@
     "dk": "59:35",
     "url": "https://kick.com/eren01ee/videos/01a2bdc3-6930-799c-814c-8604820535dc?t=3575",
     "y18": 1
+   }
+  ]
+ },
+ {
+  "id": "umutwein",
+  "ad": "UmutWein inci odası",
+  "para": "7.2M",
+  "x": -60286,
+  "y": -46,
+  "z": -16837,
+  "durum": "gidildi",
+  "n": 2,
+  "kisa": "UmutWein ekibinin sculk kaplı inci odası, depo değil",
+  "var": "Sculk kaplı 7 x 9 kapalı oda. İçinde ekip üyelerinin tabelalı inci yuvaları, bir sandık ve bir ender sandığı var.",
+  "sence": "",
+  "kanit": "157 bloğun hepsi tuttu: 40 blokla arandı, ayrılan 117 bloğun 117’si de tuttu. Rastgele yerlerde en çok 76.",
+  "yayin": "UmutWein (YouTube), 29 Aralık yayını, 60:24–62:14",
+  "damga": "Patladı",
+  "sonuc": "29 Aralık’ta patlatıldı.",
+  "ikon": "sandik",
+  "tur": "depo",
+  "gun": "2026-12-29",
+  "buyukluk": "Küçük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "UmutWein",
+    "yer": "YouTube",
+    "tarih": "29 Aralık",
+    "dk": "60:24",
+    "url": "https://youtu.be/KbfcI6AACRk?t=3624"
    }
   ]
  },
