@@ -46,6 +46,58 @@
   ]
  },
  {
+  "id": "cemfol1337",
+  "ad": "cemfol1337 ve Na6Ron",
+  "para": "1.1M",
+  "x": -45201,
+  "y": 40,
+  "z": 35187,
+  "durum": "git",
+  "n": 6,
+  "kisa": "Y bilinmiyor (40 geçici): Fıçı duvarlı uzun koridor, sandık duvarı, spawner ve lav çiftliği",
+  "var": "İki yanı fıçı duvarlı uzun koridor, çift sandık duvarı, spawner, köylüler, büyü masası ve damlataşlı lav çiftliği var.",
+  "sence": "Yazan yer lav çiftliğinin ortası. Sandıklar ve spawner koridorun öbür ucunda, tahminen 40-50 blok batıda (X -45250 civarı). Yükseklik bilinmiyor.",
+  "kanit": "Damlataş kaymasından bulundu: 16 damlataşın 15'i bu yerde tuttu. 16 milyon rastgele denemede en iyi sonuç 10.",
+  "yayin": "UmutWein (YouTube), 29 Aralık, 1:43:35 ve 1:44:43",
+  "gun": "2026-12-29",
+  "ikon": "spawner",
+  "tur": "depo spawner koylu farm",
+  "puan": 8,
+  "deger": "Değer",
+  "nedir": "cemfol1337 ve Na6Ron'un base'i: fıçı duvarlı koridor, sandıklı ve spawner'lı oda, köylüler, lav çiftliği.",
+  "ganimet": "Sandıkların ve fıçıların içi görülmedi. cemfol1337'nin 1,1 milyon parası var.",
+  "cikar": "Çift sandık duvarı, onlarca fıçı ve bir spawner.",
+  "risk": "Son görüntü 29 Aralık 20:55 civarı, ikisi de içerideydi. Na6Ron elmas setli. Yükseklik bilinmiyor, oraya varınca aşağı doğru aramak gerekir.",
+  "spawner_not": "Sandık duvarının yanında bir spawner görünüyor. Türü okunmadı. Yanında yosunlu taş tuğla var, doğal da olabilir.",
+  "ss": [
+   "Sandık duvarı, spawner ve cemfol1337",
+   "Fıçı duvarlı koridor, Na6Ron önde",
+   "Lav çiftliği",
+   "Lav çiftliğinde cemfol1337 ve Na6Ron",
+   "Lav çiftliği, kapı tarafı",
+   "Damlataşlar ve lav kazanları"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "UmutWein",
+    "yer": "YouTube",
+    "tarih": "29 Aralık",
+    "dk": "1:43:35",
+    "url": "https://youtu.be/KbfcI6AACRk?t=6215"
+   },
+   {
+    "kanal": "UmutWein",
+    "yer": "YouTube",
+    "tarih": "29 Aralık",
+    "dk": "1:44:43",
+    "url": "https://youtu.be/KbfcI6AACRk?t=6283"
+   }
+  ]
+ },
+ {
   "id": "aakiff42",
   "ad": "aakiff42",
   "para": "103.6K",
