@@ -294,13 +294,15 @@
   "x": -68085,
   "y": 76,
   "z": 59373,
-  "durum": "git",
+  "durum": "gidildi",
   "n": 6,
   "kisa": "Göl üstünde taş ve cam kubbe, duvar boyu çift sandıklar",
   "var": "Gölün üstünde havada duran, düz taş ve camdan yuvarlak büyük bina. İçinde çimenli bahçe zemini, duvar boyunca üç sıra yüksekliğinde çift sandıklar (görünen 30'dan çok), uzun fırın duvarı, 8 kadar iksir standı, büyü ve çalışma masaları, plak çalar. Girişte \"emektar setlerim\" tabelalı zırh askısında elmas setler var.",
-  "sence": "Asıl base gibi duruyor: sahibi içinde konuk ağırlıyor. Sandıkların hiçbiri açılmadı, içlerini bilmiyoruz. Oyuncu spawner'ı ve farm görülmedi. Yüzeyde olduğu için uzaktan görünür, başkası da bulabilir. Koordinat salonun içi.",
+  "sence": "",
   "kanit": "140 bloğun hepsi tuttu. 34 blokla arandı, tek yer çıktı; ayrılan 106 bloğun 106'sı da tuttu. 20 bin rastgele yerde en çok 56. Bloklar 21 ayrı kareden otomatik okundu, aralarında çelişki yok.",
   "yayin": "Furkiştan (YouTube) 7fKGlHGGV6U, 27 Aralık'ta yüklendi, 2:20–7:26",
+  "damga": "Gidildi",
+  "sonuc": "29 Aralık’ta gidildi.",
   "ikon": "sandik",
   "tur": "depo",
   "gun": "2026-12-26",
@@ -321,6 +323,7 @@
   ],
   "spawner": false,
   "buyukluk": "Büyük",
+  "degerlendir": "29 Aralık'ta gidildi, patlatılmadı.",
   "kesin": "Kesin",
   "kaynak": [
    {
@@ -1901,6 +1904,12 @@
     "dk": "31:55",
     "url": "https://youtu.be/04-dThDBTRI?t=1915"
    }
+  ],
+  "ss": [
+   "Kamış ve kavun hattı, karşılıklı",
+   "yusuferdem107TE ve kavun hattı",
+   "Ametistli oda, sandıklar ve etiketler",
+   "Kavunların önünde çalışan spawner"
   ]
  },
  {
@@ -1932,6 +1941,15 @@
     "dk": "1:57:25",
     "url": "https://kick.com/hamzachngr36/videos/01a2b7eb-ce30-77d0-9c47-53a3268c5bbd?t=7045"
    }
+  ],
+  "ss": [
+   "Gizli oda: çift sandıklar ve ender sandığı",
+   "CatHero_1903 ve sandık duvarı",
+   "Açılan sandık: elmas zırh, kılıç ve aletler",
+   "Açılan ikinci sandık",
+   "Sandık odasının tavanı ve duvarı",
+   "Köylü odası: takas yapan köylüler",
+   "Fıçının içi: Koruma IV netherit miğfer"
   ]
  },
  {
@@ -1963,6 +1981,13 @@
     "dk": "2:20:37",
     "url": "https://youtu.be/tprBzQp44Zo?t=8437"
    }
+  ],
+  "ss": [
+   "Kuvars ve ışıktaşlı dev salon",
+   "Salonun ortası, spawner'ın yanı",
+   "İnek spawner'ının menüsü",
+   "Salonun yan duvarı, fırınlar ve sandıklar",
+   "Bitişikteki dev tarla"
   ]
  },
  {
@@ -2001,6 +2026,14 @@
     "dk": "44:18",
     "url": "https://youtu.be/KUH1JxnwYvY?t=2658"
    }
+  ],
+  "ss": [
+   "Depo koridoru: iki duvarda etiketli sandıklar",
+   "Dört sandık: Koruma IV elmas miğfer, göğüslük, tozluk ve çizme",
+   "Dört sandık: Onarım ve Koruma IV kitapları, son sandıkta karışık eşya",
+   "Kum zeminli iksir salonu",
+   "Nether yumrusu tarlası ve köylü",
+   "erendgrryl31 sandıklarının başında"
   ]
  },
  {
@@ -2032,6 +2065,12 @@
     "dk": "22:06",
     "url": "https://youtu.be/d6UjHEJihgU?t=1326"
    }
+  ],
+  "ss": [
+   "Fırın duvarlı salon",
+   "Şeker kamışı tarlası",
+   "Raylı köylü takas tüneli",
+   "Salonun taş duvarı ve kamışlar"
   ]
  },
  {
@@ -2063,6 +2102,9 @@
     "dk": "0:09",
     "url": "https://youtu.be/Nn95oFxor3Y?t=9"
    }
+  ],
+  "ss": [
+   "Balçık bloklu makine, cam tünel ve sandıklar"
   ]
  },
  {
@@ -2094,6 +2136,12 @@
     "dk": "22:30",
     "url": "https://youtu.be/04-dThDBTRI?t=1350"
    }
+  ],
+  "ss": [
+   "İki sıra sandıklı mor ve beyaz koridor",
+   "Yandaki şeker kamışı tarlası",
+   "Koridorun boş hâli",
+   "Koridorun ucundan tarlaya geçiş"
   ]
  },
  {
@@ -2132,6 +2180,12 @@
     "dk": "38:00",
     "url": "https://youtu.be/04-dThDBTRI?t=2280"
    }
+  ],
+  "ss": [
+   "Etiketli büyük depo salonu",
+   "Kamış ve camlı arı hattı",
+   "Arı hattının üstünden görünüm",
+   "Arı ve kamış farmının ortası"
   ]
  },
  {
@@ -2163,6 +2217,12 @@
     "dk": "10:40",
     "url": "https://youtu.be/W8h1fQLyHks?t=640"
    }
+  ],
+  "ss": [
+   "Raylı dev şeker kamışı tarlası",
+   "Kamış tarlasının üstten görünümü",
+   "Kakao koridoru",
+   "Kaktüs farmı"
   ]
  },
  {
@@ -2194,6 +2254,13 @@
     "dk": "5:21",
     "url": "https://kick.com/xsection/videos/01a2bd6a-2d70-7bf0-9c2b-f564c5859391?t=321"
    }
+  ],
+  "ss": [
+   "Eşya çerçeveli, etiketli sandık duvarı",
+   "Depo girişi ve morpanda711",
+   "Alttaki taş oda",
+   "Ender sandığının içi",
+   "Taş odada MiracAlt ve morpanda711"
   ]
  },
  {
@@ -2216,7 +2283,12 @@
   "tur": "depo",
   "gun": "2026-12-27",
   "buyukluk": "Orta",
-  "kesin": "Kesin"
+  "kesin": "Kesin",
+  "ss": [
+   "Kumtaşı oda: ender sandığı ve fırınlar",
+   "Köylü odası",
+   "Köylü odasının diğer açısı"
+  ]
  },
  {
   "id": "gandor",
@@ -2238,7 +2310,12 @@
   "tur": "farm depo",
   "gun": "2026-12-27",
   "buyukluk": "Dev",
-  "kesin": "Kesin"
+  "kesin": "Kesin",
+  "ss": [
+   "Netherrack zeminli havadaki farm",
+   "Yapının dış kenarı",
+   "Farm zemininden yakın görüntü"
+  ]
  },
  {
   "id": "zelosa",
@@ -2269,6 +2346,12 @@
     "dk": "52:07",
     "url": "https://youtu.be/6FflGrhTNYU?t=3127"
    }
+  ],
+  "ss": [
+   "Yeni kazılmış boş salon ve ZeloSa",
+   "İskelet spawner'ları",
+   "Sandıklar ve boş salon",
+   "Salonun köşesi"
   ]
  }
 ]
