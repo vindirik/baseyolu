@@ -374,6 +374,65 @@
   ]
  },
  {
+  "id": "cakici",
+  "ad": "cakiciyusuf1903 (nawi10izbest ile)",
+  "para": "141K",
+  "x": -34173,
+  "y": 40,
+  "z": -68785,
+  "durum": "git",
+  "n": 6,
+  "kisa": "Y bilinmiyor (40 geçici): Köylü ticaret salonu: fiyat etiketli büyülü kitap sandıkları, köylüler ve şeker kamışı farmı",
+  "var": "Sıra sıra köylü bölmeleri, üstünde büyü adı ve fiyat yazan sandık duvarı, camlı şeker kamışı farmı, fırınlar ve mavi buzdan bir yapı var.",
+  "sence": "",
+  "kanit": "Damlataş kaymasından bulundu: 12 damlataşın 12’si bu yerde tuttu. Bütün haritada bu dizilişe uyan başka yer çıkmadı.",
+  "yayin": "UmutWein (YouTube), 29 Aralık, 2:17:03 ve 2:17:23",
+  "ikon": "zumrut",
+  "tur": "depo koylu farm",
+  "gun": "2026-12-29",
+  "puan": 6,
+  "deger": "Fena değil",
+  "nedir": "cakiciyusuf1903 ile nawi10izbest’in büyülü kitap satmak için kurduğu köylü salonu. Ham kayraktaşından geniş bir oda: bir duvarda köylü bölmeleri, bir duvarda fiyat etiketli çift sandıklar, köşede camlı ve pistonlu şeker kamışı farmı var. cakiciyusuf1903’ün ana base’i başka yerde.",
+  "ganimet": "Etiketli sandıklardan birinde 11 büyülü kitap vardı, açılan bir başkası boştu. Etiketlerde Keskinlik 5, Patlama Koruması 4, Girdap 3 ve İpeksi okunuyor. Öbür sandıkların içi görülmedi.",
+  "cikar": "Büyülü kitaplar ve kitap satan köylüler. Elmas ya da netherit deposu görülmedi.",
+  "risk": "Son görüntü 29 Aralık’tan, cakiciyusuf1903 tam elmas setle içerideydi. Yükseklik bilinmiyor, oraya varınca aşağı doğru aramak gerekir.",
+  "spawner_not": "Görüntülerde spawner görünmedi.",
+  "ss": [
+   "Fiyat etiketli kitap sandıkları",
+   "Köylü bölmeleri",
+   "Şeker kamışı farmı ve sandık duvarı",
+   "Açılan sandık: 11 büyülü kitap",
+   "cakiciyusuf1903, fırınlar ve damlataşlar",
+   "Köylüler ve sandık duvarı"
+  ],
+  "spawner": false,
+  "buyukluk": "Orta",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "UmutWein",
+    "yer": "YouTube",
+    "tarih": "29 Aralık",
+    "dk": "2:17:03",
+    "url": "https://youtu.be/KbfcI6AACRk?t=8223"
+   },
+   {
+    "kanal": "UmutWein",
+    "yer": "YouTube",
+    "tarih": "29 Aralık",
+    "dk": "2:17:23",
+    "url": "https://youtu.be/KbfcI6AACRk?t=8243"
+   },
+   {
+    "kanal": "yusuf-akiii",
+    "yer": "Kick",
+    "tarih": "26 Aralık",
+    "dk": "54:10",
+    "url": "https://kick.com/yusuf-akiii/videos/01a2b29e-fe70-795c-b710-e75efef63363?t=3250"
+   }
+  ]
+ },
+ {
   "id": "malakaq",
   "ad": "Malakaq",
   "para": "109K",
