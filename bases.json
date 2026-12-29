@@ -445,43 +445,6 @@
   ]
  },
  {
-  "id": "daydream",
-  "ad": "D4yDre4mm (DayDream)",
-  "para": "$339",
-  "x": -51653,
-  "y": 86,
-  "z": -5220,
-  "durum": "git",
-  "n": 7,
-  "kisa": "Zombi piglin spawner'lı dev mağara, sahibi boşaltıyor olabilir",
-  "var": "Kocaman bir mağara salonu, tünelle bağlı taş depo odası, uzun fırın dizisi, büyü masası ve kitaplıklar, Nether portalı. Portalın arkasında kamış ve nether wart farmı, zombi piglin spawner'ı.",
-  "sence": "Asıl base ama 28 Aralık 21:30 sularında 2 spawner'ı söküp aldı, parasını da harcadı. Önce diğerlerine gidin.",
-  "kanit": "35 blokla bulundu; aramaya katılmayan 63 blok yüzünün 63'ü de bu yerde tuttu. Koordinat depo odasının zemini.",
-  "yayin": "DayDream, 28 Aralık, 8:30, spawner 59:15",
-  "ikon": "spawner",
-  "tur": "spawner farm depo",
-  "gun": "2026-12-28",
-  "puan": 5,
-  "deger": "Fena değil",
-  "nedir": "Dev bir mağara salonuna kurulmuş asıl base. Salonda havuzlar, tarla yeri, fırınlar ve yatak var. Tünelle bağlı taş odada sandıklar, uzun bir fırın dizisi, demirci masası, büyü masası ve kitaplıklar duruyor. Nether portalı da var.",
-  "ganimet": "Spawner'lardan en az 1'i yayında yerinde duruyordu, sonra o da sökülmüş olabilir. Açılan iki çift sandıkta az şey vardı: 2 büyülü kitap, 94 kızıltaş, 3 yığın kadar kamış, deri ve boş kitaplar. Totemleri ve elmas aletleri ender sandığında, onlar alınamaz. Öbür sandıkların içini görmedik.",
-  "cikar": "En az 1 zombi piglin spawner'ı kalmıştı. Açılan sandıklarda az şey vardı.",
-  "risk": "Sahibi tam netherit setli, elinde totem taşıyor. Yayında parası 414 binden 339'a düştü, base'i boşaltıyor ya da taşınıyor olabilir.",
-  "spawner_not": "Zombi piglin spawner'ları Nether portalının arkasındaki farmdaydı. Sahibi 28 Aralık 21:30 sularında 2 tanesini söküp yanına aldı, en az 1 tanesi yerinde duruyordu.",
-  "ss": [
-   "Dev mağara salonu: havuzlar, meşaleler, ortada sandık",
-   "Salonun öbür yanı, damlataşlı bölüm",
-   "Depo odası: yatak, çalışma masası, arkada büyü masası ve kitaplıklar",
-   "Uzun fırın dizisi, demirci masası ve sandıklar",
-   "Açılan çift sandık: kamış, kitap, kızıltaş",
-   "Zombi piglin spawner'ı, üstünde nether wart",
-   "Farmda kalan spawner; söktükleri alttaki çubukta"
-  ],
-  "spawner": true,
-  "buyukluk": "Dev",
-  "kesin": "Kesin"
- },
- {
   "id": "arday",
   "ad": "Arday85",
   "para": "7.6K",
@@ -2138,6 +2101,28 @@
     "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=5704"
    }
   ]
+ },
+ {
+  "id": "daydream",
+  "ad": "D4yDre4mm (DayDream)",
+  "para": "$339",
+  "x": -51653,
+  "y": 86,
+  "z": -5220,
+  "durum": "gidildi",
+  "n": 7,
+  "kisa": "Zombi piglin spawner'lı dev mağara, sahibi boşaltıyor olabilir",
+  "var": "Kocaman bir mağara salonu, tünelle bağlı taş depo odası, uzun fırın dizisi, büyü masası ve kitaplıklar, Nether portalı. Portalın arkasında kamış ve nether wart farmı, zombi piglin spawner'ı.",
+  "sence": "",
+  "kanit": "35 blokla bulundu; aramaya katılmayan 63 blok yüzünün 63'ü de bu yerde tuttu. Koordinat depo odasının zemini.",
+  "yayin": "DayDream, 28 Aralık, 8:30, spawner 59:15",
+  "damga": "Patladı",
+  "sonuc": "29 Aralık’ta patlatıldı.",
+  "ikon": "spawner",
+  "tur": "spawner farm depo",
+  "gun": "2026-12-28",
+  "buyukluk": "Dev",
+  "kesin": "Kesin"
  },
  {
   "id": "arawn",
