@@ -208,52 +208,6 @@
   ]
  },
  {
-  "id": "hopliter",
-  "ad": "hopliter3712",
-  "para": "90.1K",
-  "x": -67440,
-  "y": 17,
-  "z": -42689,
-  "durum": "git",
-  "n": 7,
-  "kisa": "Domuz spawner'lı köylü ve kamış salonu",
-  "var": "Oyuncunun koyduğu domuz spawner'ı, camlı pistonlu kamış farmı, köylü ticaret koridoru, en az 6 çift sandık.",
-  "sence": "Tek salon ama spawner'ı kesin, açılan sandıklarda 39 kadar elmas görüldü. Koordinat spawner'ın kendisi.",
-  "kanit": "83 bloğun hepsi tuttu. 28 blokla arandı, ayrı bir kareden okunan 55 bloğun 55'i de tuttu; öbür adaylarda en çok 31.",
-  "yayin": "hamzachngr36 (Kick), 27 Aralık, 1:34:57–1:39:50",
-  "ikon": "spawner",
-  "tur": "spawner farm depo",
-  "gun": "2026-12-27",
-  "puan": 6,
-  "deger": "Fena değil",
-  "nedir": "Taşın içine açılmış tek büyük salon. Bir yanında camlı pistonlu şeker kamışı farmı, öbür yanında yataklı köylüler, ortada domuz spawner'ı var. Köşede üst üste en az 6 çift sandık ve fırınlar duruyor.",
-  "ganimet": "Tek salon: her şeyi bir odada, büyük değil. Domuz spawner'ı alınabilir. Yayında 6 sandık açıldı: birinde 30 elmas, birinde 64 zümrüt, 8 elmas, 2 elmas miğfer, elmas pantolon ve bot, birinde elmas göğüslük, 1 büyülü kitap ve 128 slime topu vardı. Kalanlarda kamış ve birkaç elmas alet görüldü.",
-  "cikar": "Domuz spawner'ı. Sandıklarda 38 elmas, 64 zümrüt ve elmas zırh parçaları.",
-  "risk": "Sahibi elmas zırhlı ve 90 bin parası var; salonda demir golem de duruyor.",
-  "spawner_not": "Domuz spawner'ı ahşap duvarlı odanın içinde. Menüsü yayında açıldı, oyuncunun koyduğu kesin.",
-  "ss": [
-   "Köylü yatakları, demir golem ve camlı kamış farmı",
-   "hopliter3712; sağda domuz spawner'ı, arkada kamış farmı",
-   "Köşedeki üst üste çift sandıklar",
-   "Solda domuz spawner'ı, sağda köylüler",
-   "Açılan sandık: 64 zümrüt, 8 elmas, elmas zırh parçaları",
-   "Açılan sandık: 30 elmas (alttaki Envanter yayıncının)",
-   "Domuz spawner'ının menüsü"
-  ],
-  "spawner": true,
-  "buyukluk": "Orta",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "hamzachngr36",
-    "yer": "Kick",
-    "tarih": "27 Aralık",
-    "dk": "1:34:57",
-    "url": "https://kick.com/hamzachngr36/videos/01a2b7eb-ce30-77d0-9c47-53a3268c5bbd?t=5697"
-   }
-  ]
- },
- {
   "id": "conibravo",
   "ad": "ConiBravo",
   "para": "38.2K",
@@ -2083,6 +2037,37 @@
     "tarih": "28 Aralık",
     "dk": "1:35:04",
     "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=5704"
+   }
+  ]
+ },
+ {
+  "id": "hopliter",
+  "ad": "hopliter3712",
+  "para": "90.1K",
+  "x": -67440,
+  "y": 17,
+  "z": -42689,
+  "durum": "gidildi",
+  "n": 7,
+  "kisa": "Domuz spawner'lı köylü ve kamış salonu",
+  "var": "Oyuncunun koyduğu domuz spawner'ı, camlı pistonlu kamış farmı, köylü ticaret koridoru, en az 6 çift sandık.",
+  "sence": "",
+  "kanit": "83 bloğun hepsi tuttu. 28 blokla arandı, ayrı bir kareden okunan 55 bloğun 55'i de tuttu; öbür adaylarda en çok 31.",
+  "yayin": "hamzachngr36 (Kick), 27 Aralık, 1:34:57–1:39:50",
+  "damga": "Patladı",
+  "sonuc": "29 Aralık’ta patlatıldı.",
+  "ikon": "spawner",
+  "tur": "spawner farm depo",
+  "gun": "2026-12-27",
+  "buyukluk": "Orta",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "hamzachngr36",
+    "yer": "Kick",
+    "tarih": "27 Aralık",
+    "dk": "1:34:57",
+    "url": "https://kick.com/hamzachngr36/videos/01a2b7eb-ce30-77d0-9c47-53a3268c5bbd?t=5697"
    }
   ]
  },
