@@ -1,49 +1,5 @@
 [
  {
-  "id": "ozerr6",
-  "ad": "OzerR6 ve _wuzy",
-  "para": "924K",
-  "x": -52728,
-  "y": -58,
-  "z": 46349,
-  "durum": "git",
-  "n": 5,
-  "kisa": "İki spawner’lı, kamış farmlı, büyük sandıklı salon",
-  "var": "Kayraktaşı içinde uzun salon: sandık yığını, iki spawner kafesi, büyü köşesi, fırın duvarı, şeker kamışı ve nether wart farmı.",
-  "sence": "Eldeki en güçlü hedef. Spawner’lar X -52726, Z 46353 civarında.",
-  "kanit": "151 bloğun hepsi tuttu: 121 blokla arandı, ayrılan 30 bloğun 30’u da tuttu. Bu 26 Aralık salonu; 28-29 Aralık’taki spawner’lı salonla plan ölçüsünden eşlendi (sandık yığını, çalışma masası ve Maden etiketli sandık aynı yerde).",
-  "yayin": "Capyyman (YouTube), 26 Aralık yayını, 26:35–28:05",
-  "ikon": "spawner",
-  "tur": "spawner farm depo",
-  "gun": "2026-12-29",
-  "puan": 9,
-  "deger": "Değer",
-  "nedir": "Yer altında büyük salon: 30'dan çok sandık, iki spawner, büyü köşesi, kamış ve nether wart farmı.",
-  "ganimet": "Tahmin: iki spawner, büyülü elmas zırh ve sandık yığını. Açılan çift sandıkta Koruma IV elmas pantolon görüldü.",
-  "cikar": "İki spawner ve 30'dan çok sandık. Açılan sandıkta büyülü elmas zırh.",
-  "risk": "OzerR6 tam netherit setli, yanında _wuzy oluyor. TNT ve obsidyen kullanıyorlar. Son görüntü 29 Aralık 17:27, ikisi de içerideydi. Girişi bilinmiyor.",
-  "spawner_not": "İki spawner kafesi yan yana, biri iskelet. X -52726, Y -58, Z 46353 ve hemen doğusu.",
-  "ss": [
-   "Salon: sandıklar, kamış ve iki spawner (29 Aralık)",
-   "Nether wart tarlası ve depo (29 Aralık)",
-   "Maden etiketli sandık ve büyü köşesi (28 Aralık)",
-   "Kamış tarlası ve salon (26 Aralık)",
-   "Sandık duvarı ve fırınlar (26 Aralık)"
-  ],
-  "spawner": true,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "Capyyman",
-    "yer": "YouTube",
-    "tarih": "26 Aralık",
-    "dk": "26:35",
-    "url": "https://youtu.be/Kn7MKk4D5Ho?t=1595"
-   }
-  ]
- },
- {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -2022,6 +1978,37 @@
     "dk": "59:35",
     "url": "https://kick.com/eren01ee/videos/01a2bdc3-6930-799c-814c-8604820535dc?t=3575",
     "y18": 1
+   }
+  ]
+ },
+ {
+  "id": "ozerr6",
+  "ad": "OzerR6 ve _wuzy",
+  "para": "924K",
+  "x": -52728,
+  "y": -58,
+  "z": 46349,
+  "durum": "gidildi",
+  "n": 5,
+  "kisa": "İki spawner’lı, kamış farmlı, büyük sandıklı salon",
+  "var": "Kayraktaşı içinde uzun salon: sandık yığını, iki spawner kafesi, büyü köşesi, fırın duvarı, şeker kamışı ve nether wart farmı.",
+  "sence": "",
+  "kanit": "151 bloğun hepsi tuttu: 121 blokla arandı, ayrılan 30 bloğun 30’u da tuttu. Bu 26 Aralık salonu; 28-29 Aralık’taki spawner’lı salonla plan ölçüsünden eşlendi (sandık yığını, çalışma masası ve Maden etiketli sandık aynı yerde).",
+  "yayin": "Capyyman (YouTube), 26 Aralık yayını, 26:35–28:05",
+  "damga": "Patladı",
+  "sonuc": "29 Aralık’ta patlatıldı.",
+  "ikon": "spawner",
+  "tur": "spawner farm depo",
+  "gun": "2026-12-29",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Capyyman",
+    "yer": "YouTube",
+    "tarih": "26 Aralık",
+    "dk": "26:35",
+    "url": "https://youtu.be/Kn7MKk4D5Ho?t=1595"
    }
   ]
  },
