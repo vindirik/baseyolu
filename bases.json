@@ -184,58 +184,6 @@
   ]
  },
  {
-  "id": "dragmi",
-  "ad": "Dragmi ve onurATS",
-  "para": "19.2K",
-  "x": -9601,
-  "y": 279,
-  "z": -14110,
-  "durum": "git",
-  "n": 6,
-  "kisa": "Gökyüzünde dev sandık duvarlı platform, içi dolu",
-  "var": "Gökte, 279-281 yükseklikte platform: netherrack zemin, üstünde ray ve toprak. Çok katlı uzun sandık ve huni duvarları, dört sütun fırın, çalışma masası, ender sandığı ve çitli yolla bağlı küçük bir süs adası var.",
-  "sence": "Asıl yaşanan base, ev kaydı burada. Koordinat fırın duvarı, sandıklar birkaç blok yanında.",
-  "kanit": "204 bloğun 204'ü tuttu: 34 blokla arandı, tek yer çıktı. Aramaya girmeyen 20 bloğun 20'si, başka iki bakışta 65'te 65 ve 85'te 85.",
-  "yayin": "iMortaluz (Kick), 28 Aralık yayını, 12:17:06",
-  "ikon": "sandik",
-  "tur": "depo farm",
-  "gun": "2026-12-29",
-  "puan": 8,
-  "deger": "Değer",
-  "nedir": "Gökyüzünde kurulu, üç dört kişinin birlikte kullandığı büyük platform. Çok katlı sandık ve huni duvarları, dört sütun fırın ve raylı bir zemin var. Görünüşe göre büyük bir kabak ya da kavun çiftliği kuruyorlar.",
-  "ganimet": "Açılan normal sandıkta 173 elmas, 242 demir bloğu, 165 kızıltaş bloğu, 61 lapis bloğu, 41 obsidyen ve 5 elmas cevheri vardı. Yandakinde 336 piston, 189 sandık, 184 huni. \"Onur'un sandığı\" tabelalı sandığın ve duvardakilerin çoğunun içi görülmedi.",
-  "cikar": "173 elmas, 242 demir bloğu ve 165 kızıltaş bloğu. Çoğu sandık açılmadı.",
-  "risk": "En az 3 kişi: Dragmi tam elmas setli ve yanında totem taşıyor, onurATS ve Emin3466 elmas parçalar giyiyor. Gökte olduğu için gelen uzaktan görülür.",
-  "spawner_not": "Görüntülerde spawner görünmedi.",
-  "ss": [
-   "Sandık duvarları, çalışma masası ve ender sandığı",
-   "Açılan sandık: elmas, demir ve kızıltaş blokları",
-   "Yandaki sandık: piston, sandık ve huni",
-   "Fırın duvarı, koordinat buradan",
-   "Raylı zemin ve sandık duvarları",
-   "Son sağlam görüntü, 29 Aralık 08:52"
-  ],
-  "spawner": false,
-  "buyukluk": "Dev",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "imortaluz",
-    "yer": "Kick",
-    "tarih": "28 Aralık",
-    "dk": "12:17:05",
-    "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=44225"
-   },
-   {
-    "kanal": "imortaluz",
-    "yer": "Kick",
-    "tarih": "28 Aralık",
-    "dk": "12:37:52",
-    "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=45472"
-   }
-  ]
- },
- {
   "id": "lorescantwinish",
   "ad": "LoresCantWinish ve IamNazz",
   "para": "7–31K",
@@ -571,7 +519,7 @@
   ],
   "spawner": true,
   "buyukluk": "Orta",
-  "kesin": "Büyük ihtimalle",
+  "kesin": "Kesin",
   "kaynak": [
    {
     "kanal": "fenasibey51",
@@ -618,7 +566,7 @@
   ],
   "spawner": true,
   "buyukluk": "Dev",
-  "kesin": "Büyük ihtimalle"
+  "kesin": "Kesin"
  },
  {
   "id": "arday",
@@ -2123,6 +2071,44 @@
     "tarih": "26 Aralık",
     "dk": "1:43:00",
     "url": "https://youtu.be/Kn7MKk4D5Ho?t=6180"
+   }
+  ]
+ },
+ {
+  "id": "dragmi",
+  "ad": "Dragmi ve onurATS",
+  "para": "19.2K",
+  "x": -9601,
+  "y": 279,
+  "z": -14110,
+  "durum": "gidildi",
+  "n": 6,
+  "kisa": "Gökyüzünde dev sandık duvarlı platform, içi dolu",
+  "var": "Gökte, 279-281 yükseklikte platform: netherrack zemin, üstünde ray ve toprak. Çok katlı uzun sandık ve huni duvarları, dört sütun fırın, çalışma masası, ender sandığı ve çitli yolla bağlı küçük bir süs adası var.",
+  "sence": "",
+  "kanit": "204 bloğun 204'ü tuttu: 34 blokla arandı, tek yer çıktı. Aramaya girmeyen 20 bloğun 20'si, başka iki bakışta 65'te 65 ve 85'te 85.",
+  "yayin": "iMortaluz (Kick), 28 Aralık yayını, 12:17:06",
+  "damga": "Patladı",
+  "sonuc": "29 Aralık’ta patlatıldı.",
+  "ikon": "sandik",
+  "tur": "depo farm",
+  "gun": "2026-12-29",
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "imortaluz",
+    "yer": "Kick",
+    "tarih": "28 Aralık",
+    "dk": "12:17:05",
+    "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=44225"
+   },
+   {
+    "kanal": "imortaluz",
+    "yer": "Kick",
+    "tarih": "28 Aralık",
+    "dk": "12:37:52",
+    "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=45472"
    }
   ]
  },
