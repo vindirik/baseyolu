@@ -46,6 +46,61 @@
   ]
  },
  {
+  "id": "aakiff42",
+  "ad": "aakiff42",
+  "para": "103.6K",
+  "x": 65063,
+  "y": -58,
+  "z": -60365,
+  "durum": "gidildi",
+  "n": 6,
+  "kisa": "Bahçeli, köylü salonlu, çok odalı yer altı base'i",
+  "var": "Birbirine açık altı bölüm: iki yanı sandık duvarı olan ahşap ana salon, köylü ticaret salonu, yer altı bahçesi, kuvars oda, pembe zeminli sandık odası, büyü masası ile şeker kamışı ve ekin farmı.",
+  "sence": "",
+  "kanit": "29 bloğun hepsi tuttu. 17 blokla arandı, ayrılan 12 bloğun 12'si de tuttu; öbür adaylarda en çok 8. Rastgele 20 bin yerde 29 bloktan en çok 17'si tutuyor. Koordinat bahçenin zemini.",
+  "yayin": "imortaluz (Kick), 28 Aralık yayını, 5:07:15–5:08:23",
+  "damga": "Gidildi",
+  "sonuc": "29 Aralık’ta gidildi.",
+  "ikon": "sandik",
+  "tur": "farm depo",
+  "gun": "2026-12-29",
+  "puan": 7,
+  "deger": "Değer",
+  "nedir": "Yer altında, birbirine açık altı bölümlü büyük base: ahşap ana salon, köylü ticaret salonu, bahçe, kuvars oda, pembe sandık odası, büyü masası ve farm.",
+  "ganimet": "Sandıkların içi görülmedi. Ana salonda en az 12, pembe odada 15 sandık sayıldı. Köylüler Keskinlik IV ve Verimlilik IV kitabı ile elmas zırh satıyor.",
+  "cikar": "27'den çok sandık var, içleri görülmedi.",
+  "risk": "Sahibi tam setli, parası 103,6 bin. Yayın sohbetinde onun gibi görünen biri kızıltaşlarının diğer base'de olduğunu yazdı, yani ikinci bir base'i olabilir. Son görüntü 29 Aralık 01:24.",
+  "spawner_not": "Gezilen bölümlerde spawner görünmedi.",
+  "ss": [
+   "Ana salon: sandıklar, iksir köşesi ve aakiff42",
+   "Ana salondaki sandık duvarı",
+   "Pembe odadaki 15 sandık",
+   "Köylü ticaret salonu",
+   "Yer altı bahçesi",
+   "Büyü masası, kitaplıklar ve farm"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "degerlendir": "29 Aralık'ta gidildi, patlatılmadı; base duruyor.",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "imortaluz",
+    "yer": "Kick",
+    "tarih": "28 Aralık",
+    "dk": "4:37:38",
+    "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=16658"
+   },
+   {
+    "kanal": "imortaluz",
+    "yer": "Kick",
+    "tarih": "28 Aralık",
+    "dk": "5:07:15",
+    "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=18435"
+   }
+  ]
+ },
+ {
   "id": "lorescantwinish",
   "ad": "LoresCantWinish ve IamNazz",
   "para": "7–31K",
@@ -1969,44 +2024,6 @@
    "Maden etiketli sandık ve büyü köşesi (28 Aralık)",
    "Kamış tarlası ve salon (26 Aralık)",
    "Sandık duvarı ve fırınlar (26 Aralık)"
-  ]
- },
- {
-  "id": "aakiff42",
-  "ad": "aakiff42",
-  "para": "103.6K",
-  "x": 65063,
-  "y": -58,
-  "z": -60365,
-  "durum": "gidildi",
-  "n": 7,
-  "kisa": "Bahçeli, köylü salonlu, çok odalı yer altı base'i",
-  "var": "Birbirine açık altı bölüm: iki yanı sandık duvarı olan ahşap ana salon, köylü ticaret salonu, yer altı bahçesi, kuvars oda, pembe zeminli sandık odası, büyü masası ile şeker kamışı ve ekin farmı.",
-  "sence": "",
-  "kanit": "29 bloğun hepsi tuttu. 17 blokla arandı, ayrılan 12 bloğun 12'si de tuttu; öbür adaylarda en çok 8. Rastgele 20 bin yerde 29 bloktan en çok 17'si tutuyor. Koordinat bahçenin zemini.",
-  "yayin": "imortaluz (Kick), 28 Aralık yayını, 5:07:15–5:08:23",
-  "damga": "Gidildi",
-  "sonuc": "29 Aralık’ta gidildi.",
-  "ikon": "sandik",
-  "tur": "farm depo",
-  "gun": "2026-12-29",
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "imortaluz",
-    "yer": "Kick",
-    "tarih": "28 Aralık",
-    "dk": "4:37:38",
-    "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=16658"
-   },
-   {
-    "kanal": "imortaluz",
-    "yer": "Kick",
-    "tarih": "28 Aralık",
-    "dk": "5:07:15",
-    "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=18435"
-   }
   ]
  },
  {
