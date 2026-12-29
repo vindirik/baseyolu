@@ -1,53 +1,5 @@
 [
  {
-  "id": "crowyzz",
-  "ad": "Crowyzz ve EyupBJK",
-  "para": "127–639K",
-  "x": -45761,
-  "y": -22,
-  "z": 68177,
-  "durum": "git",
-  "n": 8,
-  "kisa": "Lavlı dev salon, 60 kadar sandık, 2 domuz spawner'ı",
-  "var": "Damalı zeminli, yaklaşık 22x26 büyük salon. İki yanda aralarından lav akan sandık duvarları, bitişik beyaz odada fırın duvarı, fıçılar, örs ve 2 domuz spawner'ı.",
-  "sence": "Asıl base, 28 Aralık 22:27'de sağlamdı. Asıl değeri 2 domuz spawner'ı; açılan sandıklar zayıftı.",
-  "kanit": "39 blokla bulundu, tek aday çıktı; aramaya katılmayan 23 bloğun 23'ü ve salon duvarındaki 24 bloğun 24'ü de tuttu. Koordinat salonun içi, beyaz odanın kapısının önü.",
-  "yayin": "eren01ee (Kick), 28 Aralık, 59:35",
-  "ikon": "spawner",
-  "tur": "spawner depo",
-  "gun": "2026-12-28",
-  "puan": 9,
-  "deger": "Değer",
-  "nedir": "Nether temalı dev bir salon: damalı zemin, magma ve nether tuğlası duvarlar, iki yanda aralarından lav akan 60 kadar sandık. Bitişik beyaz odada fırın duvarı, fıçı duvarı, örs, demirci masası, ender sandığı ve iki domuz spawner'ı duruyor. Crowyzz (Kick'te eren01ee) ve EyupBJK birlikte kullanıyor.",
-  "ganimet": "Asıl ganimet 2 domuz spawner'ı. 60 kadar sandığın yalnız birkaçı açıldı ve zayıftı: biri boştu, birinde 9 büyülü kitap, birinde elmas kılıç, elmas kazma ve bir yığın kızıltaş, birinde karışık blok ile 4 zümrüt ve 1 altın elma vardı. Kalan sandıkların içini görmedik. Totemlerini üstlerinde taşıyorlar, EyupBJK'nin zümrüt blokları ender sandığında, onlar alınamaz.",
-  "cikar": "2 domuz spawner'ı. 60 kadar sandık var ama açılanlar zayıftı.",
-  "risk": "Crowyzz 27 Aralık'ta tam netherit setliydi ve ondan fazla totem taşıyor. EyupBJK'nin 639 bin parası ve netherit aletleri var, 28 Aralık 22:27'de buradaydı. Yanlarında setli arkadaşları da olabiliyor. Sandıkların arasından lav akıyor, kırarken eşya yanabilir.",
-  "spawner_not": "Beyaz odanın köşesinde, fıçıların altında yan yana 2 domuz spawner'ı duruyor (27 Aralık). Yapılmış odanın içinde oldukları için oyuncu malı görünüyor; üst üste kaç tane oldukları görülmedi.",
-  "ss": [
-   "Salonun geneli: iki yanda lavlı sandık duvarları",
-   "Salona öbür uçtan bakış",
-   "Beyaz oda: fırın duvarı, fıçılar, örs ve ender sandığı",
-   "Köşedeki domuz spawner'ı",
-   "Açılan normal sandık: 9 büyülü kitap",
-   "28 Aralık: salon hâlâ sağlam",
-   "28 Aralık: açılan sandık, karışık blok ve eşya",
-   "27 Aralık: köşede yan yana iki domuz spawner'ı"
-  ],
-  "spawner": true,
-  "buyukluk": "Dev",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "eren01ee",
-    "yer": "Kick",
-    "tarih": "28 Aralık",
-    "dk": "59:35",
-    "url": "https://kick.com/eren01ee/videos/01a2bdc3-6930-799c-814c-8604820535dc?t=3575",
-    "y18": 1
-   }
-  ]
- },
- {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -1916,6 +1868,38 @@
    "İnek spawner'ının menüsü",
    "Salonun yan duvarı, fırınlar ve sandıklar",
    "Bitişikteki dev tarla"
+  ]
+ },
+ {
+  "id": "crowyzz",
+  "ad": "Crowyzz ve EyupBJK",
+  "para": "127–639K",
+  "x": -45761,
+  "y": -22,
+  "z": 68177,
+  "durum": "gidildi",
+  "n": 8,
+  "kisa": "Lavlı dev salon, 60 kadar sandık, 2 domuz spawner'ı",
+  "var": "Damalı zeminli, yaklaşık 22x26 büyük salon. İki yanda aralarından lav akan sandık duvarları, bitişik beyaz odada fırın duvarı, fıçılar, örs ve 2 domuz spawner'ı.",
+  "sence": "",
+  "kanit": "39 blokla bulundu, tek aday çıktı; aramaya katılmayan 23 bloğun 23'ü ve salon duvarındaki 24 bloğun 24'ü de tuttu. Koordinat salonun içi, beyaz odanın kapısının önü.",
+  "yayin": "eren01ee (Kick), 28 Aralık, 59:35",
+  "damga": "Patladı",
+  "sonuc": "Başkaları patlatmış. 29 Aralık’ta gidildiğinde patlaktı.",
+  "ikon": "spawner",
+  "tur": "spawner depo",
+  "gun": "2026-12-28",
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "eren01ee",
+    "yer": "Kick",
+    "tarih": "28 Aralık",
+    "dk": "59:35",
+    "url": "https://kick.com/eren01ee/videos/01a2bdc3-6930-799c-814c-8604820535dc?t=3575",
+    "y18": 1
+   }
   ]
  },
  {
