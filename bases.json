@@ -93,51 +93,6 @@
   ]
  },
  {
-  "id": "fmgfmg",
-  "ad": "FMGFMG0602",
-  "para": "38.3K",
-  "x": 44396,
-  "y": 55,
-  "z": 22130,
-  "durum": "git",
-  "n": 6,
-  "kisa": "Spawner'lı, dev tarlalı asıl base",
-  "var": "Cehennem taşı kaplı depo ve büyü odası, Nether portalı, uzun havuç ve buğday salonu, kabak tarlası, köylü bölmeleri, nether wart salonu ve odada duran bir spawner.",
-  "sence": "Spawner, farm, depo ve köylüler tek yerde. Sandıkların içini görmedik.",
-  "kanit": "40 blokla bulundu; aramaya katılmayan 72 bloğun 72'si de bu yerde tuttu, rastgele yerlerde en iyi 35. Koordinat depo odasının ortası.",
-  "yayin": "soslu krep, 27 Aralık, 8:40",
-  "ikon": "spawner",
-  "tur": "spawner farm depo",
-  "gun": "2026-12-27",
-  "puan": 8,
-  "deger": "Değer",
-  "nedir": "Normal dünyada, duvarları Nether taşıyla kaplı büyük bir asıl base. Depo odasında sandık duvarları, büyü masası ve kitaplıklar, iksir standları, fırınlar, ender sandığı ve Nether portalı var. Yanında uzun havuç ve buğday salonu, kabak tarlası, köylü bölmeleri ve büyük bir nether wart salonu bulunuyor.",
-  "ganimet": "Asıl base ve odada bir oyuncu spawner'ı duruyordu. Sahibi yayıncıya Koruma IV'lü netherit set, netherit kılıç ve 2 totem hediye etti, yani eli bol. Yayında hiç sandık açılmadı, içlerinde ne olduğunu bilmiyoruz. Spawner sonradan alınmış ya da yeri değişmiş olabilir.",
-  "cikar": "Bir oyuncu spawner'ı ve sandık duvarları. Sandıklar açılmadı.",
-  "risk": "Sahibi tam netherit setli, elinde totem taşıyor, 38 bin parası var. Yayında yanında arkadaşları da vardı. Yalnız girmeyin.",
-  "spawner_not": "Depo odasında, çalışma masasının yanında duruyordu. Bir oyuncu elinde taşıyıp koymuş, yani doğal değil. Türü okunmuyor.",
-  "ss": [
-   "Depo ve büyü odası, solda netherit zırhlı sahibi",
-   "Sandıklar ve Nether portalı",
-   "Uzun havuç ve buğday salonu",
-   "Nether wart salonu",
-   "Odadaki spawner, çalışma masasının sağında",
-   "Sahibi hediye netherit seti yere atıyor"
-  ],
-  "spawner": true,
-  "buyukluk": "Dev",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "soslu krep",
-    "yer": "YouTube",
-    "tarih": "27 Aralık",
-    "dk": "8:40",
-    "url": "https://youtu.be/WU2cLs4oLQM?t=520"
-   }
-  ]
- },
- {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -190,13 +145,15 @@
   "x": 66819,
   "y": -20,
   "z": -25942,
-  "durum": "git",
+  "durum": "gidildi",
   "n": 6,
   "kisa": "İkilinin asıl base’i: etiketli depo, su salonu, arı koridoru",
   "var": "Kayraktaşına oyulmuş etiketli depo (x 66815-66823, z -25948..-25935, ayak y -20): zırh, alet, maden, büyü, yemek ve blok sandıkları. Güneybatısındaki kısa koridor yüksek tavanlı ana salona çıkıyor (66810 -20 -25954 çevresi): 5 kat fırın, örsler, fıçılar, cam arkasında su. Salona bağlı iki yanı kovanlı arı koridoru var.",
-  "sence": "Asıl yaşanan base, sandıkları açıldı ve içi görüldü. Koordinat etiketli deponun ortası.",
+  "sence": "",
   "kanit": "223 bloğun 221'i tuttu: 99 blokla arandı, tek yer çıktı. Rastgele 20 bin yerde en çok 107'si tutuyor.",
   "yayin": "Capyyman (YouTube), 27 Aralık, 13:18-17:50, 39:00-40:55 ve 51:40-52:30",
+  "damga": "Gidildi",
+  "sonuc": "29 Aralık’ta gidildi.",
   "ikon": "sandik",
   "tur": "farm depo",
   "gun": "2026-12-27",
@@ -217,6 +174,7 @@
   ],
   "spawner": false,
   "buyukluk": "Büyük",
+  "degerlendir": "29 Aralık'ta gidildi, patlatılmadı; base duruyor.",
   "kesin": "Kesin",
   "kaynak": [
    {
@@ -239,58 +197,6 @@
     "tarih": "27 Aralık",
     "dk": "51:40",
     "url": "https://youtu.be/ufkn4f6n9T8?t=3100"
-   }
-  ]
- },
- {
-  "id": "em12in34",
-  "ad": "em12in34 ve Kadir01ka",
-  "para": "60–70K",
-  "x": 3951,
-  "y": 41,
-  "z": -74514,
-  "durum": "git",
-  "n": 6,
-  "kisa": "Deniz dibinden kuyuyla inilen mor tavanlı depo",
-  "var": "Deniz üstünde cam platform, altında deniz dibinde taş tuğla yapı. Oradan 1x1 kuyuyla inilir, dibi yaklaşık 0 yükseklikte. Aşağıda koridor, sonra ametist tavanlı büyük oda: iki duvar boyu sandık, fırınlar, büyü masası, örs, en az 6 iksir standı.",
-  "sence": "İkisinin birlikte yaşadığı base. Koordinat giriş kuyusu; oda kuyunun dibinden koridorla birkaç saniye uzakta, yönünü ölçemedik.",
-  "kanit": "140 bloğun 140'ı tuttu: 60 blokla arandı, tek yer çıktı. Aramaya girmeyen 80 bloğun 80'i de tuttu, rastgele yerlerde en çok 58.",
-  "yayin": "iMortaluz (Kick), 28 Aralık, 1:35:05",
-  "ikon": "sandik",
-  "tur": "depo",
-  "gun": "2026-12-28",
-  "puan": 7,
-  "deger": "Değer",
-  "nedir": "Deniz dibinden dar bir kuyuyla inilen, özenle yapılmış ortak base. Ametist tavanlı büyük odada iki duvar boyu sandık, fırınlar, büyü masası, örs ve iksir köşesi var.",
-  "ganimet": "Açılan normal sandıkta 9 parça elmas eşya vardı: 1 pantolon, 2 kask, 2 balta, 2 kürek, 2 kazma. Öbürlerinde demir, kızıltaş, 7 yankı parçası, 4 iksir ve yığınla çiğ domuz eti görüldü. Duvardaki sandıkların çoğu açılmadı.",
-  "cikar": "9 parça elmas eşya görüldü. İki duvar boyu sandığın çoğu açılmadı.",
-  "risk": "em12in34 tam netherit setli, Kadir01ka elmas kask ve pantolon giyiyor. Tek giriş dar kuyu. Son görüntü 28 Aralık 21:52.",
-  "spawner_not": "Görüntülerde spawner görünmedi.",
-  "ss": [
-   "Sandık duvarı ve em12in34",
-   "Açılan sandık: elmas eşyalar",
-   "Oda: büyü masası, em12in34 ve Kadir01ka",
-   "İksir standları ve koridor kapısı",
-   "Deniz üstündeki cam platform",
-   "Deniz dibindeki giriş kuyusu"
-  ],
-  "spawner": false,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "imortaluz",
-    "yer": "Kick",
-    "tarih": "28 Aralık",
-    "dk": "1:33:46",
-    "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=5626"
-   },
-   {
-    "kanal": "imortaluz",
-    "yer": "Kick",
-    "tarih": "28 Aralık",
-    "dk": "1:35:04",
-    "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=5704"
    }
   ]
  },
@@ -2075,6 +1981,37 @@
   ]
  },
  {
+  "id": "fmgfmg",
+  "ad": "FMGFMG0602",
+  "para": "38.3K",
+  "x": 44396,
+  "y": 55,
+  "z": 22130,
+  "durum": "gidildi",
+  "n": 6,
+  "kisa": "Spawner'lı, dev tarlalı asıl base",
+  "var": "Cehennem taşı kaplı depo ve büyü odası, Nether portalı, uzun havuç ve buğday salonu, kabak tarlası, köylü bölmeleri, nether wart salonu ve odada duran bir spawner.",
+  "sence": "",
+  "kanit": "40 blokla bulundu; aramaya katılmayan 72 bloğun 72'si de bu yerde tuttu, rastgele yerlerde en iyi 35. Koordinat depo odasının ortası.",
+  "yayin": "soslu krep, 27 Aralık, 8:40",
+  "damga": "Patladı",
+  "sonuc": "29 Aralık’ta patlatıldı.",
+  "ikon": "spawner",
+  "tur": "spawner farm depo",
+  "gun": "2026-12-27",
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "soslu krep",
+    "yer": "YouTube",
+    "tarih": "27 Aralık",
+    "dk": "8:40",
+    "url": "https://youtu.be/WU2cLs4oLQM?t=520"
+   }
+  ]
+ },
+ {
   "id": "dragmi",
   "ad": "Dragmi ve onurATS",
   "para": "19.2K",
@@ -2109,6 +2046,44 @@
     "tarih": "28 Aralık",
     "dk": "12:37:52",
     "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=45472"
+   }
+  ]
+ },
+ {
+  "id": "em12in34",
+  "ad": "em12in34 ve Kadir01ka",
+  "para": "60–70K",
+  "x": 3951,
+  "y": 41,
+  "z": -74514,
+  "durum": "gidildi",
+  "n": 6,
+  "kisa": "Deniz dibinden kuyuyla inilen mor tavanlı depo",
+  "var": "Deniz üstünde cam platform, altında deniz dibinde taş tuğla yapı. Oradan 1x1 kuyuyla inilir, dibi yaklaşık 0 yükseklikte. Aşağıda koridor, sonra ametist tavanlı büyük oda: iki duvar boyu sandık, fırınlar, büyü masası, örs, en az 6 iksir standı.",
+  "sence": "",
+  "kanit": "140 bloğun 140'ı tuttu: 60 blokla arandı, tek yer çıktı. Aramaya girmeyen 80 bloğun 80'i de tuttu, rastgele yerlerde en çok 58.",
+  "yayin": "iMortaluz (Kick), 28 Aralık, 1:35:05",
+  "damga": "Patladı",
+  "sonuc": "29 Aralık’ta patlatıldı.",
+  "ikon": "sandik",
+  "tur": "depo",
+  "gun": "2026-12-28",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "imortaluz",
+    "yer": "Kick",
+    "tarih": "28 Aralık",
+    "dk": "1:33:46",
+    "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=5626"
+   },
+   {
+    "kanal": "imortaluz",
+    "yer": "Kick",
+    "tarih": "28 Aralık",
+    "dk": "1:35:04",
+    "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=5704"
    }
   ]
  },
