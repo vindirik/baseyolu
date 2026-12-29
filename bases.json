@@ -1,5 +1,49 @@
 [
  {
+  "id": "ozerr6",
+  "ad": "OzerR6 ve _wuzy",
+  "para": "924K",
+  "x": -52728,
+  "y": -58,
+  "z": 46349,
+  "durum": "git",
+  "n": 5,
+  "kisa": "İki spawner’lı, kamış farmlı, büyük sandıklı salon",
+  "var": "Kayraktaşı içinde uzun salon: sandık yığını, iki spawner kafesi, büyü köşesi, fırın duvarı, şeker kamışı ve nether wart farmı.",
+  "sence": "Eldeki en güçlü hedef. Spawner’lar X -52726, Z 46353 civarında.",
+  "kanit": "151 bloğun hepsi tuttu: 121 blokla arandı, ayrılan 30 bloğun 30’u da tuttu. Bu 26 Aralık salonu; 28-29 Aralık’taki spawner’lı salonla plan ölçüsünden eşlendi (sandık yığını, çalışma masası ve Maden etiketli sandık aynı yerde).",
+  "yayin": "Capyyman (YouTube), 26 Aralık yayını, 26:35–28:05",
+  "ikon": "spawner",
+  "tur": "spawner farm depo",
+  "gun": "2026-12-29",
+  "puan": 9,
+  "deger": "Değer",
+  "nedir": "Yer altında büyük salon: 30'dan çok sandık, iki spawner, büyü köşesi, kamış ve nether wart farmı.",
+  "ganimet": "Tahmin: iki spawner, büyülü elmas zırh ve sandık yığını. Açılan çift sandıkta Koruma IV elmas pantolon görüldü.",
+  "cikar": "İki spawner ve 30'dan çok sandık. Açılan sandıkta büyülü elmas zırh.",
+  "risk": "OzerR6 tam netherit setli, yanında _wuzy oluyor. TNT ve obsidyen kullanıyorlar. Son görüntü 29 Aralık 17:27, ikisi de içerideydi. Girişi bilinmiyor.",
+  "spawner_not": "İki spawner kafesi yan yana, biri iskelet. X -52726, Y -58, Z 46353 ve hemen doğusu.",
+  "ss": [
+   "Salon: sandıklar, kamış ve iki spawner (29 Aralık)",
+   "Nether wart tarlası ve depo (29 Aralık)",
+   "Maden etiketli sandık ve büyü köşesi (28 Aralık)",
+   "Kamış tarlası ve salon (26 Aralık)",
+   "Sandık duvarı ve fırınlar (26 Aralık)"
+  ],
+  "spawner": true,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Capyyman",
+    "yer": "YouTube",
+    "tarih": "26 Aralık",
+    "dk": "26:35",
+    "url": "https://youtu.be/Kn7MKk4D5Ho?t=1595"
+   }
+  ]
+ },
+ {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -160,6 +204,49 @@
   ]
  },
  {
+  "id": "cr7furki",
+  "ad": "cr7furki",
+  "para": "202.4K",
+  "x": -1448,
+  "y": -41,
+  "z": -31100,
+  "durum": "git",
+  "n": 4,
+  "kisa": "Uzun sandıklı salon, dev buğday tarlası, kamış ve köylü",
+  "var": "Kayraktaşı içinde uzun salon, sıra sıra çift sandıklar, dev buğday tarlası, şeker kamışı, su odası ve köylü köşesi var.",
+  "sence": "Dolu ve büyük ama spawner görülmedi. OzerR6 önce gelir.",
+  "kanit": "150 bloğun hepsi tuttu: 119 blokla arandı, ayrılan 31 bloğun 31’i de tuttu. Rastgele yerlerde en çok 50 ve 26.",
+  "yayin": "Eypxvl (Kick), 27 Aralık yayını; 28 Aralık’ta OzerR6 ziyareti",
+  "gun": "2026-12-28",
+  "ikon": "sandik",
+  "tur": "farm depo",
+  "puan": 6,
+  "deger": "Fena değil",
+  "nedir": "cr7furki'nin yer altındaki base'i: sandıklı uzun salon, dev buğday tarlası, kamış, su odası ve köylüler.",
+  "ganimet": "28 Aralık'ta açılan sandıkların birinde 5 parça büyülü elmas zırh, birinde 6 elmas vardı. Diğerleri neredeyse boştu.",
+  "cikar": "Büyülü elmas zırh parçaları, çok sayıda çift sandık ve büyük farm.",
+  "risk": "Son görüntü 28 Aralık 19:01. O sırada içeride OzerR6 vardı ve elinde bir an TNT göründü; sonrası bilinmiyor. Yanında 81Nightingale81 oluyor.",
+  "spawner_not": "Görüntüde spawner görünmedi.",
+  "ss": [
+   "Sandıklı salon ve kamış",
+   "Dev buğday tarlası",
+   "Şeker kamışı",
+   "Salon, uzaktan"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "eypxvl",
+    "yer": "Kick",
+    "tarih": "27 Aralık",
+    "dk": "1:30:38",
+    "url": "https://kick.com/eypxvl/videos/01a2b856-01b0-7cc3-ad21-08cdc65bd478?t=5438"
+   }
+  ]
+ },
+ {
   "id": "mrkoston",
   "ad": "MrKoston",
   "para": "103.9K",
@@ -204,6 +291,47 @@
     "tarih": "27 Aralık",
     "dk": "2:20",
     "url": "https://youtu.be/7fKGlHGGV6U?t=140"
+   }
+  ]
+ },
+ {
+  "id": "malakaq",
+  "ad": "Malakaq",
+  "para": "109K",
+  "x": -69042,
+  "y": -56,
+  "z": -70688,
+  "durum": "git",
+  "n": 2,
+  "kisa": "Yeraltında dev otomatik bal kabağı farmı ve sandıklı salon",
+  "var": "Kayraktaşı karolu büyük salon, dev otomatik bal kabağı farmı, 10’dan fazla çift sandık ve fırınlar var.",
+  "sence": "Büyük bir base ama ganimeti belirsiz. OzerR6 önce gelir.",
+  "kanit": "63 bloğun hepsi tuttu: 34 blokla arandı, ayrılan 29 bloğun 29’u da tuttu. Rastgele yerlerde en çok 31.",
+  "yayin": "Malakaq (YouTube, 2sHZUToOfnU), 29 Aralık’ta yüklendi, 1:56–2:31",
+  "gun": "2026-12-25",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 5,
+  "deger": "Fena değil",
+  "nedir": "Malakaq'ın yeraltındaki bal kabağı farmı ve yanındaki sandıklı salon.",
+  "ganimet": "Sandıkların içi görülmedi. Malakaq'ın 28 Aralık'ta 395 bin parası vardı.",
+  "cikar": "10'dan fazla çift sandık, içleri bilinmiyor.",
+  "risk": "Çekim 24-26 Aralık arası, sonrası görülmedi. Yanındaki Pates_tavuk_sad büyülü zırhlı.",
+  "spawner_not": "Videoda spawner görünmedi.",
+  "ss": [
+   "Dev bal kabağı farmı",
+   "Sandıklı salon"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Malakaq",
+    "yer": "YouTube",
+    "tarih": "29 Aralık",
+    "dk": "1:56",
+    "url": "https://youtu.be/2sHZUToOfnU?t=116"
    }
   ]
  },
@@ -437,6 +565,47 @@
     "tarih": "27 Aralık",
     "dk": "31:20",
     "url": "https://youtu.be/6FflGrhTNYU?t=1880"
+   }
+  ]
+ },
+ {
+  "id": "umutwein",
+  "ad": "UmutWein inci odası",
+  "para": "7.2M",
+  "x": -60286,
+  "y": -46,
+  "z": -16837,
+  "durum": "git",
+  "n": 2,
+  "kisa": "UmutWein ekibinin sculk kaplı inci odası, depo değil",
+  "var": "Sculk kaplı 7 x 9 kapalı oda. İçinde ekip üyelerinin tabelalı inci yuvaları, bir sandık ve bir ender sandığı var.",
+  "sence": "Ganimet yeri değil, ekibin kaçış odası. Asıl evi büyük ihtimalle başka yerde; öncelik verme.",
+  "kanit": "157 bloğun hepsi tuttu: 40 blokla arandı, ayrılan 117 bloğun 117’si de tuttu. Rastgele yerlerde en çok 76.",
+  "yayin": "UmutWein (YouTube), 29 Aralık yayını, 60:24–62:14",
+  "ikon": "sandik",
+  "tur": "depo",
+  "gun": "2026-12-29",
+  "puan": 4,
+  "deger": "Fena değil",
+  "nedir": "UmutWein ekibinin kaçış odası: savaşta sıkışınca arkadaşları incisini tetikliyor, buraya ışınlanıyor.",
+  "ganimet": "Dev sandık koridoru (ev2) burada görünmüyor. Odada kapı ya da tünel de görünmedi.",
+  "cikar": "Bir sandık ve bir ender sandığı, içleri görülmedi.",
+  "risk": "İnci yuvaları yüzünden ekip bir anda oraya ışınlanabilir. UmutWein tam netherit setli. 29 Aralık akşamı odayı kullanıyorlardı.",
+  "spawner_not": "Odada spawner görünmedi.",
+  "ss": [
+   "İnci yuvaları: LlordVoldi ve UmutDrein",
+   "Sculk kaplı oda, poniks içeride"
+  ],
+  "spawner": false,
+  "buyukluk": "Küçük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "UmutWein",
+    "yer": "YouTube",
+    "tarih": "29 Aralık",
+    "dk": "60:24",
+    "url": "https://youtu.be/KbfcI6AACRk?t=3624"
    }
   ]
  },
