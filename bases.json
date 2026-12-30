@@ -510,74 +510,6 @@
   ]
  },
  {
-  "id": "mavisalon",
-  "ad": "SiracMelik ve INeilas (mavi salon)",
-  "para": "183.5K",
-  "x": -72108,
-  "y": -57,
-  "z": -26108,
-  "durum": "git",
-  "n": 8,
-  "kisa": "Mavi salon, gizli odasında inek spawner’ı",
-  "var": "Mavi beton duvarlı, kum zeminli geniş salon. Batı duvarının arkasında gizli oda: iki sıra fırın, iki çift sandık, ender sandığı ve zemine gömülü inek spawner’ı.",
-  "sence": "Gizli odayı bilmeyen burayı boş sanır. Kapı yaklaşık -72125 / -57 / -26113, açık mavi betonla kapatılıyor, 1 blok oynayabilir.",
-  "kanit": "246 bloğun hepsi tuttu: 34 blokla arandı, ayrılan 212'si de tuttu. Rastgele 20 bin yerde en çok 90'ı tutuyor.",
-  "yayin": "Revy (YouTube), 28 Aralık, 4:09:00 ve 5:09:15; 29 Aralık, 4:45:40 ve 4:52:33",
-  "ikon": "spawner",
-  "tur": "spawner depo",
-  "gun": "2026-12-29",
-  "puan": 6,
-  "deger": "Fena değil",
-  "nedir": "Duvarları gökyüzü gibi süslenmiş mavi bir salon, zemini kum. Salonda 3-4 sandık, fırın ve kaktüsler var. Asıl depo batı duvarının arkasındaki küçük gizli odada; inek spawner’ı da orada. SiracMelik, INeilas ve Revy kullanıyor; sahibinin hangisi olduğunu bilmiyoruz.",
-  "ganimet": "Gizli odadaki sandıkta 29 Aralık 23:32’de 7 parça elmas zırh (1 miğfer, 1 göğüslük, 3 pantolon, 2 bot), 10’dan fazla elmas alet ve 51 ok duruyordu. Zeminde inek spawner’ı var, eti ve derisi burada birikiyor. Salondaki sandıklarda çoğunlukla yapı malzemesi görüldü.",
-  "cikar": "1 inek spawner’ı, 7 parça elmas zırh ve 10’dan fazla elmas alet.",
-  "risk": "Revy 29 Aralık 23:40’ta hâlâ buradaydı ve üstünde elmas zırh vardı. SiracMelik ve INeilas da kullanıyor.",
-  "spawner_not": "1 inek spawner’ı, gizli odanın zeminine gömülü, tezgâhın dibinde. Sunucunun süreli spawner’ı: Revy 29 Aralık’ta koydu, 28 Ocak 2027’ye kadar çalışıyor.",
-  "ss": [
-   "Mavi salonun geneli",
-   "Salondaki sandıklar ve fırın",
-   "Duvarın arkasındaki gizli odanın girişi",
-   "Gizli oda: INeilas ve SiracMelik",
-   "Gizli odadaki sandık: elmas zırh ve aletler",
-   "Gizli odanın zeminindeki inek spawner’ı (29 Aralık)",
-   "Spawner menüsü: 28 Ocak 2027’ye kadar geçerli",
-   "Aynı sandık bir gün sonra: zırhlar yerinde"
-  ],
-  "spawner": true,
-  "buyukluk": "Orta",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "Revy",
-    "yer": "YouTube",
-    "tarih": "28 Aralık",
-    "dk": "4:09:00",
-    "url": "https://youtu.be/tprBzQp44Zo?t=14940"
-   },
-   {
-    "kanal": "Revy",
-    "yer": "YouTube",
-    "tarih": "28 Aralık",
-    "dk": "5:09:15",
-    "url": "https://youtu.be/tprBzQp44Zo?t=18555"
-   },
-   {
-    "kanal": "Revy",
-    "yer": "YouTube",
-    "tarih": "29 Aralık",
-    "dk": "4:45:40",
-    "url": "https://youtu.be/DEY96yFCGyk?t=17140"
-   },
-   {
-    "kanal": "Revy",
-    "yer": "YouTube",
-    "tarih": "29 Aralık",
-    "dk": "4:52:33",
-    "url": "https://youtu.be/DEY96yFCGyk?t=17553"
-   }
-  ]
- },
- {
   "id": "kingobey1",
   "ad": "kingobey1 (MrsLucky0_0 ile)",
   "para": "4.2K",
@@ -2886,6 +2818,68 @@
    "Yan odadaki spawner’lar, yanda Tam_maT",
    "Sandıkların arası, çerçevelerde elmas ve netherit",
    "Salonda Tam_maT"
+  ]
+ },
+ {
+  "id": "mavisalon",
+  "ad": "SiracMelik ve INeilas (mavi salon)",
+  "para": "183.5K",
+  "x": -72108,
+  "y": -57,
+  "z": -26108,
+  "durum": "gidildi",
+  "n": 8,
+  "kisa": "Mavi salon, gizli odasında inek spawner’ı",
+  "var": "Mavi beton duvarlı, kum zeminli geniş salon. Batı duvarının arkasında gizli oda: iki sıra fırın, iki çift sandık, ender sandığı ve zemine gömülü inek spawner’ı.",
+  "sence": "",
+  "kanit": "246 bloğun hepsi tuttu: 34 blokla arandı, ayrılan 212'si de tuttu. Rastgele 20 bin yerde en çok 90'ı tutuyor.",
+  "yayin": "Revy (YouTube), 28 Aralık, 4:09:00 ve 5:09:15; 29 Aralık, 4:45:40 ve 4:52:33",
+  "damga": "Patladı",
+  "sonuc": "30 Aralık’ta patlatıldı.",
+  "ikon": "spawner",
+  "tur": "spawner depo",
+  "gun": "2026-12-29",
+  "buyukluk": "Orta",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Revy",
+    "yer": "YouTube",
+    "tarih": "28 Aralık",
+    "dk": "4:09:00",
+    "url": "https://youtu.be/tprBzQp44Zo?t=14940"
+   },
+   {
+    "kanal": "Revy",
+    "yer": "YouTube",
+    "tarih": "28 Aralık",
+    "dk": "5:09:15",
+    "url": "https://youtu.be/tprBzQp44Zo?t=18555"
+   },
+   {
+    "kanal": "Revy",
+    "yer": "YouTube",
+    "tarih": "29 Aralık",
+    "dk": "4:45:40",
+    "url": "https://youtu.be/DEY96yFCGyk?t=17140"
+   },
+   {
+    "kanal": "Revy",
+    "yer": "YouTube",
+    "tarih": "29 Aralık",
+    "dk": "4:52:33",
+    "url": "https://youtu.be/DEY96yFCGyk?t=17553"
+   }
+  ],
+  "ss": [
+   "Mavi salonun geneli",
+   "Salondaki sandıklar ve fırın",
+   "Duvarın arkasındaki gizli odanın girişi",
+   "Gizli oda: INeilas ve SiracMelik",
+   "Gizli odadaki sandık: elmas zırh ve aletler",
+   "Gizli odanın zeminindeki inek spawner’ı (29 Aralık)",
+   "Spawner menüsü: 28 Ocak 2027’ye kadar geçerli",
+   "Aynı sandık bir gün sonra: zırhlar yerinde"
   ]
  },
  {
