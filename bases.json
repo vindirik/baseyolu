@@ -103,6 +103,57 @@
   ]
  },
  {
+  "id": "bebecinar",
+  "ad": "bebececinar",
+  "para": "112.5K",
+  "x": 45809,
+  "y": -12,
+  "z": 45521,
+  "durum": "git",
+  "n": 5,
+  "kisa": "En az 5 domuz spawner’ı, kasap köylüler, 45 deste domuz eti",
+  "var": "Kayraktaşına oyulmuş büyük salon, spawner sırası, kasap köylüler, uzun sandık sıraları, dumanlıklar.",
+  "sence": "Yazan yer salonun tavanına yakın bir oyuk. Köylüler, sandıklar ve spawner’lar aynı salonda, biraz aşağıda.",
+  "kanit": "Tavandaki kayraktaşından bulundu: 49 bloğun 49’u tuttu.",
+  "yayin": "hyperte-fan (Kick), 30 Aralık, 55:34 ve 1:18:28",
+  "gun": "2026-12-30",
+  "ikon": "spawner",
+  "tur": "spawner depo",
+  "puan": 9,
+  "deger": "Çok değer",
+  "nedir": "hyperte-fan’ın yayında oynadığı kendi ana base’i. Kayraktaşına oyulmuş kocaman bir salon. İki yanda kasap köylüler ve üstlerinde sandık sıraları var, domuz spawner’ları köylülerin hemen önünde. Eti köylülere satıp zümrüt yapıyor.",
+  "ganimet": "Bir geniş sandıkta 45 deste çiğ domuz eti vardı. Üstünde 4 desteye yakın zümrüt taşıyordu. Başka bir sandıkta da 2 deste zümrüt ve kızıltaş duruyordu.",
+  "cikar": "En az 5 domuz spawner’ı, 45 deste domuz eti, zümrütler, uzun sandık sıraları, dumanlıklar.",
+  "risk": "Kendisi aktif, görüntü 30 Aralık saat 17 civarından, yani çok taze.",
+  "spawner_not": "Köylü duvarının önünde, dumanlıkların arasında en az 5 spawner sayılıyor. Birinin içini açtı, Domuz Spawner yazıyor.",
+  "ss": [
+   "Ana salon",
+   "Yakından: dumanlıkların arasında spawner sırası",
+   "Kasap köylüler ve üstlerindeki sandıklar",
+   "Açılan sandık: 45 deste çiğ domuz eti",
+   "Yeri bulduran kayraktaşı tavan"
+  ],
+  "spawner": true,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "hyperte-fan",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "55:34",
+    "url": "https://kick.com/hyperte-fan/videos/01a2c70f-d7d0-7c15-9779-19fe348cfd06?t=3334"
+   },
+   {
+    "kanal": "hyperte-fan",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "1:18:28",
+    "url": "https://kick.com/hyperte-fan/videos/01a2c70f-d7d0-7c15-9779-19fe348cfd06?t=4708"
+   }
+  ]
+ },
+ {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -2340,7 +2391,7 @@
   "y": 110,
   "z": -65684,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "Elmas zırh dolu gizli sandık odası",
   "var": "Taşa oyulmuş küçük oda: 6 çift sandık, ender sandığı, altı fıçı. Tünelle bağlı ikinci odada köylüler var; silahtar elmas kılıç ve balta satıyor.",
   "sence": "",
@@ -2366,8 +2417,7 @@
    "Gizli oda: çift sandıklar ve ender sandığı",
    "CatHero_1903 ve sandık duvarı",
    "Açılan sandık: elmas zırh, kılıç ve aletler",
-   "Açılan ikinci sandık",
-   "Sandık odasının tavanı ve duvarı"
+   "Açılan ikinci sandık"
   ]
  },
  {
@@ -2416,7 +2466,7 @@
   "y": -22,
   "z": 68177,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "Lavlı dev salon, 60 kadar sandık, 2 domuz spawner'ı",
   "var": "Damalı zeminli, yaklaşık 22x26 büyük salon. İki yanda aralarından lav akan sandık duvarları, bitişik beyaz odada fırın duvarı, fıçılar, örs ve 2 domuz spawner'ı.",
   "sence": "",
@@ -2443,8 +2493,7 @@
    "Salonun geneli: iki yanda lavlı sandık duvarları",
    "Salona öbür uçtan bakış",
    "Beyaz oda: fırın duvarı, fıçılar, örs ve ender sandığı",
-   "Köşedeki domuz spawner'ı",
-   "Açılan normal sandık: 9 büyülü kitap"
+   "Köşedeki domuz spawner'ı"
   ]
  },
  {
@@ -2528,7 +2577,7 @@
   "y": -56,
   "z": 34545,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "Sandıklar dolusu Koruma IV elmas zırh",
   "var": "İki duvarında üç kat etiketli çift sandık olan uzun depo koridoru, kum zeminli iksir salonu (onlarca iksir standı), nether yumrusu tarlası, köylüler, kitaplıklı geçit ve ayrı bir sandık odası. Spawner görünmedi.",
   "sence": "",
@@ -2561,8 +2610,7 @@
    "Depo koridoru: iki duvarda etiketli sandıklar",
    "Dört sandık: Koruma IV elmas miğfer, göğüslük, tozluk ve çizme",
    "Dört sandık: Onarım ve Koruma IV kitapları, son sandıkta karışık eşya",
-   "Kum zeminli iksir salonu",
-   "Nether yumrusu tarlası ve köylü"
+   "Kum zeminli iksir salonu"
   ]
  },
  {
@@ -2612,7 +2660,7 @@
   "y": 55,
   "z": 22130,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "Spawner'lı, dev tarlalı asıl base",
   "var": "Cehennem taşı kaplı depo ve büyü odası, Nether portalı, uzun havuç ve buğday salonu, kabak tarlası, köylü bölmeleri, nether wart salonu ve odada duran bir spawner.",
   "sence": "",
@@ -2638,8 +2686,7 @@
    "Depo ve büyü odası, solda netherit zırhlı sahibi",
    "Sandıklar ve Nether portalı",
    "Uzun havuç ve buğday salonu",
-   "Nether wart salonu",
-   "Odadaki spawner, çalışma masasının sağında"
+   "Nether wart salonu"
   ]
  },
  {
@@ -2650,7 +2697,7 @@
   "y": 40,
   "z": 35187,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "Fıçı duvarlı uzun koridor, sandık duvarı, spawner ve lav çiftliği",
   "var": "İki yanı fıçı duvarlı uzun koridor, çift sandık duvarı, spawner, köylüler, büyü masası ve damlataşlı lav çiftliği var.",
   "sence": "",
@@ -2683,8 +2730,7 @@
    "Sandık duvarı, spawner ve cemfol1337",
    "Fıçı duvarlı koridor, Na6Ron önde",
    "Lav çiftliği",
-   "Lav çiftliğinde cemfol1337 ve Na6Ron",
-   "Lav çiftliği, kapı tarafı"
+   "Lav çiftliğinde cemfol1337 ve Na6Ron"
   ]
  },
  {
@@ -2695,7 +2741,7 @@
   "y": 279,
   "z": -14110,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "Gökyüzünde dev sandık duvarlı platform, içi dolu",
   "var": "Gökte, 279-281 yükseklikte platform: netherrack zemin, üstünde ray ve toprak. Çok katlı uzun sandık ve huni duvarları, dört sütun fırın, çalışma masası, ender sandığı ve çitli yolla bağlı küçük bir süs adası var.",
   "sence": "",
@@ -2728,8 +2774,7 @@
    "Sandık duvarları, çalışma masası ve ender sandığı",
    "Açılan sandık: elmas, demir ve kızıltaş blokları",
    "Yandaki sandık: piston, sandık ve huni",
-   "Fırın duvarı, koordinat buradan",
-   "Raylı zemin ve sandık duvarları"
+   "Fırın duvarı, koordinat buradan"
   ]
  },
  {
