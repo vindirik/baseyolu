@@ -988,6 +988,56 @@
   ]
  },
  {
+  "id": "mianery",
+  "ad": "Mianery",
+  "para": "150.2K",
+  "x": 73909,
+  "y": -15,
+  "z": -74324,
+  "durum": "gitme",
+  "n": 5,
+  "kisa": "Yer altında küçük oda: sniffer, çiçek koleksiyonu, iki sandık",
+  "var": "Kırık kayraktaşı oda, sniffer, çerçeveli çiçek koleksiyonu, iki geniş sandık, iki fırın.",
+  "sence": "İki geniş sandık var, ikisi de videoda açıldı: çiçekler, yapı malzemesi, bir elmas miğfer, 8 altın külçe, 1 zümrüt. Asıl eşyaları ender sandığında, o alınamaz.",
+  "kanit": "Toprak blokların yönünden bulundu: 42 bloğun 42’si tuttu.",
+  "yayin": "Mianery (YouTube), 29 Aralık, 2:35 ve 11:41",
+  "gun": "2026-12-26",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 2,
+  "deger": "Boşa gitme",
+  "nedir": "Mianery’nin yerin altındaki küçük base’i. Kırık kayraktaşından iki bölüm: sniffer’ın durduğu çimenli oda ve çerçeveli çiçek koleksiyonu bahçesi. Farm yok.",
+  "cikar": "Çok az: bir elmas miğfer, biraz altın ve sniffer. Yalnız yakına düşersen uğra.",
+  "risk": "Mianery sunucuda yardımcı, yani yetkili. Üstünde tam elmas zırh ve totem var. Sandıklar Noel görünümünde, yani görüntü en geç 26 Aralık’tan; video 29 Aralık’ta çıktı.",
+  "spawner_not": "Görüntülerde spawner görünmedi.",
+  "ss": [
+   "Sniffer’ın durduğu oda, sandıklar ve fırınlar",
+   "Çerçeveli çiçek koleksiyonu",
+   "Çiçek bahçesi",
+   "Açılan sandık: çoğu çiçek",
+   "Yeri bulduran toprak bloklar"
+  ],
+  "spawner": false,
+  "buyukluk": "Küçük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Mianery",
+    "yer": "YouTube",
+    "tarih": "29 Aralık",
+    "dk": "2:35",
+    "url": "https://youtu.be/I7mdzJC6PMQ?t=155"
+   },
+   {
+    "kanal": "Mianery",
+    "yer": "YouTube",
+    "tarih": "29 Aralık",
+    "dk": "11:41",
+    "url": "https://youtu.be/I7mdzJC6PMQ?t=701"
+   }
+  ]
+ },
+ {
   "id": "portakal",
   "ad": "Portakallll",
   "para": "164",
