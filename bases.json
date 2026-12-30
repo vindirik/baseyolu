@@ -774,47 +774,6 @@
   ]
  },
  {
-  "id": "malakaq",
-  "ad": "Malakaq",
-  "para": "109K",
-  "x": -69042,
-  "y": -56,
-  "z": -70688,
-  "durum": "git",
-  "n": 2,
-  "kisa": "Yeraltında dev otomatik bal kabağı farmı ve sandıklı salon",
-  "var": "Kayraktaşı karolu büyük salon, dev otomatik bal kabağı farmı, 10’dan fazla çift sandık ve fırınlar var.",
-  "sence": "Büyük bir base ama ganimeti belirsiz. OzerR6 önce gelir.",
-  "kanit": "63 bloğun hepsi tuttu: 34 blokla arandı, ayrılan 29 bloğun 29’u da tuttu. Rastgele yerlerde en çok 31.",
-  "yayin": "Malakaq (YouTube, 2sHZUToOfnU), 29 Aralık’ta yüklendi, 1:56–2:31",
-  "gun": "2026-12-25",
-  "ikon": "sandik",
-  "tur": "depo",
-  "puan": 5,
-  "deger": "Fena değil",
-  "nedir": "Malakaq'ın yeraltındaki bal kabağı farmı ve yanındaki sandıklı salon.",
-  "ganimet": "Sandıkların içi görülmedi. Malakaq'ın 28 Aralık'ta 395 bin parası vardı.",
-  "cikar": "10'dan fazla çift sandık, içleri bilinmiyor.",
-  "risk": "Çekim 24-26 Aralık arası, sonrası görülmedi. Yanındaki Pates_tavuk_sad büyülü zırhlı.",
-  "spawner_not": "Videoda spawner görünmedi.",
-  "ss": [
-   "Dev bal kabağı farmı",
-   "Sandıklı salon"
-  ],
-  "spawner": false,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "Malakaq",
-    "yer": "YouTube",
-    "tarih": "29 Aralık",
-    "dk": "1:56",
-    "url": "https://youtu.be/2sHZUToOfnU?t=116"
-   }
-  ]
- },
- {
   "id": "section2",
   "ad": "SectionMC ekibi, yeni base",
   "para": "40.1K",
@@ -2532,6 +2491,41 @@
   "ss": [
    "İnci yuvaları: LlordVoldi ve UmutDrein",
    "Sculk kaplı oda, poniks içeride"
+  ]
+ },
+ {
+  "id": "malakaq",
+  "ad": "Malakaq",
+  "para": "109K",
+  "x": -69042,
+  "y": -56,
+  "z": -70688,
+  "durum": "gidildi",
+  "n": 2,
+  "kisa": "Yeraltında dev otomatik bal kabağı farmı ve sandıklı salon",
+  "var": "Kayraktaşı karolu büyük salon, dev otomatik bal kabağı farmı, 10’dan fazla çift sandık ve fırınlar var.",
+  "sence": "",
+  "kanit": "63 bloğun hepsi tuttu: 34 blokla arandı, ayrılan 29 bloğun 29’u da tuttu. Rastgele yerlerde en çok 31.",
+  "yayin": "Malakaq (YouTube, 2sHZUToOfnU), 29 Aralık’ta yüklendi, 1:56–2:31",
+  "gun": "2026-12-25",
+  "damga": "Patladı",
+  "sonuc": "30 Aralık’ta patlatıldı.",
+  "ikon": "sandik",
+  "tur": "depo",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Malakaq",
+    "yer": "YouTube",
+    "tarih": "29 Aralık",
+    "dk": "1:56",
+    "url": "https://youtu.be/2sHZUToOfnU?t=116"
+   }
+  ],
+  "ss": [
+   "Dev bal kabağı farmı",
+   "Sandıklı salon"
   ]
  },
  {
