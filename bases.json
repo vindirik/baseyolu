@@ -209,6 +209,57 @@
   ]
  },
  {
+  "id": "apexxlt",
+  "ad": "Apexxlt",
+  "para": "2.9K",
+  "x": -20035,
+  "y": -12,
+  "z": -40973,
+  "durum": "git",
+  "n": 5,
+  "kisa": "Ametist kaplı dev sandık koridoru, büyülü elmas zırhlar",
+  "var": "İki yanı çerçeveli çift sandık dolu ametist-kuvars koridor, yanında fırın salonu, ender sandığı, örs.",
+  "sence": "Yazan yer fırın salonunun zemini. Depo koridoru hemen bitişiğinde.",
+  "kanit": "Zemindeki kayraktaşından bulundu: 43 taşın 39’u tuttu, kalan 4’ü dönmeyen cilalı taş.",
+  "yayin": "HallowBullet (YouTube), 30 Aralık, 11:42 ve 13:10",
+  "gun": "2026-12-30",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 7,
+  "deger": "Değer",
+  "nedir": "Apexxlt’in ana base’i. Ametist ve kuvarstan yapılmış uzun bir depo koridoru: iki yanda üçer sıra çift sandık var, çoğunun önünde içindekini gösteren çerçeve asılı. Yanında sıra sıra fırın, maden fırını ve dumanlık dolu bir kayraktaşı salonu var.",
+  "ganimet": "Açılan bir sandıkta 12 kadar büyülü elmas zırh parçası vardı. Başka bir sandıkta 63 lapis ve biraz bakır görüldü. Çerçevelerde büyülü kitap, elmas zırh, elmas alet, obsidyen ve altın elma asılı.",
+  "cikar": "Büyülü elmas zırhlar, 40’tan fazla geniş sandık, ender sandığı, örs, uzun fırın sıraları.",
+  "risk": "Sandıkların çoğu açılmadı, içleri belli değil. Görüntü 30 Aralık akşamından, Apexxlt içerideydi.",
+  "spawner_not": "Görüntülerde spawner görünmedi.",
+  "ss": [
+   "Depo koridoru: iki yanı çerçeveli sandık",
+   "Açılan sandıklardan biri: lapis ve bakır",
+   "Üç sıra çift sandık",
+   "Yanındaki fırın salonu",
+   "Yeri bulduran zemin: kayraktaşının yönleri okundu"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "HallowBullet",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "11:42",
+    "url": "https://youtu.be/JU0P0guQxxw?t=702"
+   },
+   {
+    "kanal": "HallowBullet",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "13:10",
+    "url": "https://youtu.be/JU0P0guQxxw?t=790"
+   }
+  ]
+ },
+ {
   "id": "lorescantwinish",
   "ad": "LoresCantWinish ve IamNazz",
   "para": "7–31K",
@@ -1155,6 +1206,55 @@
     "tarih": "26 Aralık",
     "dk": "1:33:02",
     "url": "https://youtu.be/Kn7MKk4D5Ho?t=5582"
+   }
+  ]
+ },
+ {
+  "id": "tuyku",
+  "ad": "Tuyku",
+  "para": "132.4K",
+  "x": -5340,
+  "y": -51,
+  "z": 6692,
+  "durum": "git",
+  "n": 3,
+  "kisa": "Yeni kurulan salon: havuç tarlası, iki köylü, tek sandık",
+  "var": "Kayraktaşı salon, havuç tarlası, iki köylü, geniş sandık, üretim masası.",
+  "sence": "Yazan yer salonun zemini.",
+  "kanit": "Zemindeki kayraktaşından bulundu: 41 taşın 41’i tuttu.",
+  "yayin": "HallowBullet (YouTube), 30 Aralık, 39:05 ve 41:06",
+  "gun": "2026-12-30",
+  "ikon": "kamis",
+  "tur": "farm koylu",
+  "puan": 4,
+  "deger": "Fena değil",
+  "nedir": "Tuyku’nun yeni kurduğu base. Kayraktaşına oyulmuş geniş bir salon: ortada yeni açılmış havuç tarlası, kenarda teknede iki köylü, bir sandık ve üretim masası var.",
+  "ganimet": "Sandık açılmadı, içi belli değil.",
+  "cikar": "Tuyku’nun üstünde tam elmas set ve 132 bin parası vardı. Salonda tek geniş sandık görüldü.",
+  "risk": "Base daha yeni kuruluyor, depo görünmedi. Büyük ganimet bekleme.",
+  "spawner_not": "Görüntülerde spawner görünmedi.",
+  "ss": [
+   "Salon ve Tuyku",
+   "Yeni açılan havuç tarlası, sandık ve üretim masası",
+   "Salonun öbür ucu: iki köylü"
+  ],
+  "spawner": false,
+  "buyukluk": "Orta",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "HallowBullet",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "39:05",
+    "url": "https://youtu.be/JU0P0guQxxw?t=2345"
+   },
+   {
+    "kanal": "HallowBullet",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "41:06",
+    "url": "https://youtu.be/JU0P0guQxxw?t=2466"
    }
   ]
  },
@@ -2173,7 +2273,7 @@
   "y": -58,
   "z": 57080,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Doğal zindan spawner’ı, base değil",
   "var": "Gerçek bir spawner var; zindanın altı kazılıp suyla dolduruldu, canavarlar suyla toplama odasına akıyor. Koordinat toplama odasının içini gösterir, spawner kısa bir tünelle hemen yanında.",
   "sence": "Spawner doğal olduğu için kırılıp alınamıyor. Elinize bir şey geçmez, en fazla orada durup canavar kesersiniz.",
@@ -2190,8 +2290,7 @@
   "ss": [
    "Yosunlu kırıktaş zindan odası ve ortadaki tek spawner",
    "Altı kazılmış oda: üstünde meşaleler olan spawner, altta su",
-   "Toplama odasına giden dar tünel",
-   "Boş toplama odası"
+   "Toplama odasına giden dar tünel"
   ],
   "spawner": false,
   "buyukluk": "Küçük",
@@ -2416,7 +2515,7 @@
   "y": 110,
   "z": -65684,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Elmas zırh dolu gizli sandık odası",
   "var": "Taşa oyulmuş küçük oda: 6 çift sandık, ender sandığı, altı fıçı. Tünelle bağlı ikinci odada köylüler var; silahtar elmas kılıç ve balta satıyor.",
   "sence": "",
@@ -2441,8 +2540,7 @@
   "ss": [
    "Gizli oda: çift sandıklar ve ender sandığı",
    "CatHero_1903 ve sandık duvarı",
-   "Açılan sandık: elmas zırh, kılıç ve aletler",
-   "Açılan ikinci sandık"
+   "Açılan sandık: elmas zırh, kılıç ve aletler"
   ]
  },
  {
@@ -2600,7 +2698,7 @@
   "y": -36,
   "z": -60657,
   "durum": "gidildi",
-  "n": 6,
+  "n": 4,
   "kisa": "4 spawner yan yana, 60’tan fazla geniş sandıklı dev depo",
   "var": "Yan yana 4 spawner, iki yanı sandık dolu turuncu depo binası, fırın ve sandık duvarı, dev kazılmış boşluk.",
   "sence": "",
@@ -2633,9 +2731,7 @@
    "Sandıkların önünde yan yana 4 spawner",
    "Turuncu depo: iki yanda sıra sıra geniş sandık",
    "Deponun öteki ucu",
-   "FreakyEfe ve Cinar459 depoda",
-   "Dışarıdaki dev kazılmış boşluk",
-   "Yeri bulduran kayraktaşı bloklar"
+   "FreakyEfe ve Cinar459 depoda"
   ]
  },
  {
@@ -2771,7 +2867,7 @@
   "y": -12,
   "z": 45521,
   "durum": "gidildi",
-  "n": 5,
+  "n": 3,
   "kisa": "En az 5 domuz spawner’ı, kasap köylüler, 45 deste domuz eti",
   "var": "Kayraktaşına oyulmuş büyük salon, spawner sırası, kasap köylüler, uzun sandık sıraları, dumanlıklar.",
   "sence": "",
@@ -2803,9 +2899,7 @@
   "ss": [
    "Ana salon",
    "Yakından: dumanlıkların arasında spawner sırası",
-   "Kasap köylüler ve üstlerindeki sandıklar",
-   "Açılan sandık: 45 deste çiğ domuz eti",
-   "Yeri bulduran kayraktaşı tavan"
+   "Kasap köylüler ve üstlerindeki sandıklar"
   ]
  },
  {
@@ -2816,7 +2910,7 @@
   "y": 32,
   "z": -48546,
   "durum": "gidildi",
-  "n": 6,
+  "n": 4,
   "kisa": "En az 5 spawner, dev salon, uzun sandık duvarı",
   "var": "Taşa oyulmuş dev salon, iki yüzlü sandık duvarı, spawner odası, ender sandığı, ikinci boş salon.",
   "sence": "",
@@ -2849,9 +2943,7 @@
    "Sandık duvarı ve dev salon",
    "Yan odadaki spawner’lar, yanda Tam_maT",
    "Sandıkların arası, çerçevelerde elmas ve netherit",
-   "Salonda Tam_maT",
-   "Arkadaki kapıdan spawner odası görünüyor",
-   "Yeri bulduran zemin: çerçeveli taşların dönüşü okundu"
+   "Salonda Tam_maT"
   ]
  },
  {
@@ -3284,7 +3376,7 @@
   "y": 71,
   "z": 35624,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Dev kamış tarlası, kakao ve kaktüs",
   "var": "Raylı dev şeker kamışı tarlası, uzun kakao koridoru ve kaktüs farmı. Mantar adasının üstünde.",
   "sence": "",
@@ -3309,8 +3401,7 @@
   "ss": [
    "Raylı dev şeker kamışı tarlası",
    "Kamış tarlasının üstten görünümü",
-   "Kakao koridoru",
-   "Kaktüs farmı"
+   "Kakao koridoru"
   ]
  },
  {
@@ -3321,7 +3412,7 @@
   "y": 11,
   "z": 19760,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Üç netherit setlinin dolu deposu",
   "var": "Eşya çerçeveli, etiketli sandık duvarı, fırın duvarı, örs, ender sandığı, büyük salon, altında su doldurulan taş oda. SectionMC, morpanda711 ve MiracAlt'ın üçü de netherit setli.",
   "sence": "",
@@ -3346,8 +3437,7 @@
   "ss": [
    "Eşya çerçeveli, etiketli sandık duvarı",
    "Depo girişi ve morpanda711",
-   "Alttaki taş oda",
-   "Ender sandığının içi"
+   "Alttaki taş oda"
   ]
  },
  {
