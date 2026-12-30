@@ -1,5 +1,57 @@
 [
  {
+  "id": "saregoss",
+  "ad": "saregoss ve Lave00",
+  "para": "196.1K",
+  "x": 50960,
+  "y": -50,
+  "z": -18968,
+  "durum": "git",
+  "n": 6,
+  "kisa": "Dev sandık deposu, otomatik su yosunu farmı, elmas setli ekip",
+  "var": "Dev kayraktaşı salon, onlarca çift sandık, yosun farmı, raylı toplama, oto-üretici.",
+  "sence": "Yazan yer yosun tünelinin batı ucu. Tünel oradan doğuya uzanıyor, depo salonu tünele bağlı.",
+  "kanit": "Yer, yosun tünelinin toprak zemininden bulundu.",
+  "yayin": "eren01ee (Kick), 30 Aralık, 1:04:44 ve 1:08:44",
+  "gun": "2026-12-30",
+  "ikon": "sandik",
+  "tur": "depo farm",
+  "puan": 8,
+  "deger": "Değer",
+  "nedir": "saregoss ile ekibinin (Lave00, MrBaran_) ana base’i. Cilalı kayraktaşından dev bir salon: onlarca çift sandıklık uzun depo sıraları, tünel boyunca uzanan otomatik su yosunu farmı, raylı toplama ve oto-üretici var.",
+  "ganimet": "Açılan iki sandıkta 9,5 deste kurutulmuş yosun bloğu ve deste deste kırık taş vardı. Diğer onlarca sandığın içi yayında açılmadı, ne olduğunu bilmiyoruz.",
+  "cikar": "Dev depo, su yosunu farmı, huniler, elektrikli raylar, fırıncılar. saregoss ile MrBaran_ tam elmas setliydi.",
+  "risk": "Son görüntü 30 Aralık akşamı, üç kişi içerideydi. Sandıkların çoğunun içi görülmedi. Farm su dolu bir tünelde, içeride yüzerek ilerlenir.",
+  "spawner_not": "Spawner görülmedi.",
+  "ss": [
+   "Uzun sandık sıraları, dev kayraktaşı salon",
+   "saregoss (196.1K) ve Lave00 deponun ortasında",
+   "Raylı toplama, hunili düzenek ve sandıklar",
+   "Açılan sandık: 9,5 deste kurutulmuş yosun bloğu",
+   "Su dolu yosun farmı tüneli, yer buradan bulundu",
+   "Deponun öbür kolu, duvar boyu sandık"
+  ],
+  "spawner": false,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "eren01ee",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "1:04:44",
+    "url": "https://kick.com/eren01ee/videos/01a2c7f0-6430-749c-9230-89387c6b3ee8?t=3884"
+   },
+   {
+    "kanal": "eren01ee",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "1:08:44",
+    "url": "https://kick.com/eren01ee/videos/01a2c7f0-6430-749c-9230-89387c6b3ee8?t=4124"
+   }
+  ]
+ },
+ {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -2637,7 +2689,7 @@
   "y": 45,
   "z": 7393,
   "durum": "gidildi",
-  "n": 5,
+  "n": 3,
   "kisa": "Kat kat otomatik kamış farmı, yumru farmı, sandıkta 22 deste yumru bloğu",
   "var": "Taşa kazılmış yüksek salon, duvar boyu otomatik kamış katları, su kanallı yumru farmı, sandık katları, fırın duvarı.",
   "sence": "",
@@ -2669,9 +2721,7 @@
   "ss": [
    "Salon: solda kamış katları, ortada su kanallı farm",
    "Duvar boyu otomatik kamış farmı",
-   "Fırın duvarı ve gutsv4",
-   "Açılan sandık: 22 deste yumru bloğu",
-   "Yeri bulduran taş duvar"
+   "Fırın duvarı ve gutsv4"
   ]
  },
  {
@@ -2682,7 +2732,7 @@
   "y": -57,
   "z": 12542,
   "durum": "gidildi",
-  "n": 6,
+  "n": 4,
   "kisa": "İskelet spawner’ı, 28 deste altın, 3 deste elmas, dev salon",
   "var": "Dev kayraktaşı salon, iskelet spawner’ı, sandık duvarı, fırınlar, örs, ender sandığı.",
   "sence": "",
@@ -2715,9 +2765,7 @@
    "İskelet spawner’ı, ender sandığı ve sandık duvarı",
    "Spawner’ın menüsü: İskelet Spawner",
    "Açılan sandık: 28 deste altın külçesi",
-   "Açılan sandık: elmas, demir ve lapis",
-   "Sandık duvarı ve DOKSAN yazılı duvar",
-   "Kurmaya hazırlandıkları dev farmın taslağı"
+   "Açılan sandık: elmas, demir ve lapis"
   ]
  },
  {
@@ -2728,7 +2776,7 @@
   "y": -12,
   "z": -40973,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Ametist kaplı dev sandık koridoru, büyülü elmas zırhlar",
   "var": "İki yanı çerçeveli çift sandık dolu ametist-kuvars koridor, yanında fırın salonu, ender sandığı, örs.",
   "sence": "",
@@ -2760,8 +2808,7 @@
   "ss": [
    "Depo koridoru: iki yanı çerçeveli sandık",
    "Açılan sandıklardan biri: lapis ve bakır",
-   "Üç sıra çift sandık",
-   "Yanındaki fırın salonu"
+   "Üç sıra çift sandık"
   ]
  },
  {
@@ -2772,7 +2819,7 @@
   "y": 13,
   "z": 43143,
   "durum": "gidildi",
-  "n": 5,
+  "n": 3,
   "kisa": "Dev şeker kamışı tarlası, buğday ve bambu farmı",
   "var": "Şeker kamışı tarlası, kızıltaşlı buğday tarlası, gözlemcili bambu farmı, hunili sandıklar.",
   "sence": "",
@@ -2804,9 +2851,7 @@
   "ss": [
    "Şeker kamışı tarlası",
    "Buğday tarlası",
-   "Hunili toplama sandıkları",
-   "ali3842",
-   "Yeri bulduran zemin: çerçeveli taşların dönüşü okundu"
+   "Hunili toplama sandıkları"
   ]
  },
  {
@@ -3202,7 +3247,7 @@
   "y": -58,
   "z": 55453,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Etiketli depo odası ve dev bambu farmı",
   "var": "Ham kayraktaşı içinde depo odası: iki sıra etiketli büyük sandık duvarı, fırınlar, ender sandığı, iksir standları, yatak. Güney kapısından dev otomatik bambu farmına çıkılıyor.",
   "sence": "",
@@ -3234,8 +3279,7 @@
   "ss": [
    "Depo odası: sandık duvarı, fırınlar ve yatak",
    "Etiketli iki sıra büyük sandık",
-   "Sandıkta elmas zırhlar, aletler ve büyülü kitaplar",
-   "Sandıkta elmas bloğu, 19 elmas ve elmas set"
+   "Sandıkta elmas zırhlar, aletler ve büyülü kitaplar"
   ]
  },
  {
