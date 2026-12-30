@@ -103,6 +103,58 @@
   ]
  },
  {
+  "id": "tammat",
+  "ad": "Tam_maT",
+  "para": "159.1K",
+  "x": -675,
+  "y": 32,
+  "z": -48546,
+  "durum": "git",
+  "n": 6,
+  "kisa": "En az 5 spawner, dev salon, uzun sandık duvarı",
+  "var": "Taşa oyulmuş dev salon, iki yüzlü sandık duvarı, spawner odası, ender sandığı, ikinci boş salon.",
+  "sence": "Yazan yer sandık duvarının yanındaki salon zemini. Spawner odası aynı salona açılıyor.",
+  "kanit": "Zemindeki taşlardan bulundu: 139 taşın 139’u tuttu.",
+  "yayin": "Zarindaycr (YouTube), 30 Aralık, 1:51:39 ve 2:13:53",
+  "gun": "2026-12-30",
+  "ikon": "spawner",
+  "tur": "spawner depo",
+  "puan": 9,
+  "deger": "Değer",
+  "nedir": "Tam_maT’ın depo base’i. Taşın içine açılmış dev bir salon, ortada iki yüzlü uzun sandık duvarı var. Sandıkların önündeki çerçevelerde zümrüt, elmas, netherit gibi eşyalar asılı. Yan odada spawner’lar duruyor, uzun bir tünelle ikinci boş salona geçiliyor.",
+  "ganimet": "Sandıkların içi yayında açılmadı, ne kadar dolu olduğunu bilmiyoruz. Çerçevelerde zümrüt, elmas ve netherit asılı.",
+  "cikar": "En az 5 spawner, onlarca büyük sandık, ender sandığı.",
+  "risk": "Adam aktif, boyalı tam zırh giyiyor. Yayıncıya hediye dağıtmak için kendisi çağırdı, base’i başkaları da görmüş olabilir.",
+  "spawner_not": "Salonun yanındaki odada üst üste ve yan yana en az 5 spawner sayılıyor. Oyunun gerçek spawner kafesi olduğu dokusundan doğrulandı.",
+  "ss": [
+   "Sandık duvarı ve dev salon",
+   "Yan odadaki spawner’lar, yanda Tam_maT",
+   "Sandıkların arası, çerçevelerde elmas ve netherit",
+   "Salonda Tam_maT",
+   "Arkadaki kapıdan spawner odası görünüyor",
+   "Yeri bulduran zemin: çerçeveli taşların dönüşü okundu"
+  ],
+  "spawner": true,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Zarindaycr",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "1:51:39",
+    "url": "https://youtu.be/7Ceec-makP8?t=6699"
+   },
+   {
+    "kanal": "Zarindaycr",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "2:13:53",
+    "url": "https://youtu.be/7Ceec-makP8?t=8033"
+   }
+  ]
+ },
+ {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -2488,7 +2540,7 @@
   "y": -58,
   "z": 46349,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "İki spawner’lı, kamış farmlı, büyük sandıklı salon",
   "var": "Kayraktaşı içinde uzun salon: sandık yığını, iki spawner kafesi, büyü köşesi, fırın duvarı, şeker kamışı ve nether wart farmı.",
   "sence": "",
@@ -2514,8 +2566,7 @@
    "Salon: sandıklar, kamış ve iki spawner (29 Aralık)",
    "Nether wart tarlası ve depo (29 Aralık)",
    "Maden etiketli sandık ve büyü köşesi (28 Aralık)",
-   "Kamış tarlası ve salon (26 Aralık)",
-   "Sandık duvarı ve fırınlar (26 Aralık)"
+   "Kamış tarlası ve salon (26 Aralık)"
   ]
  },
  {
@@ -2526,7 +2577,7 @@
   "y": -40,
   "z": 41550,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "Dev bambu farmı, duvar boyu geniş sandıklar, altın ve demir dolu sandık",
   "var": "Kayraktaşına kazılmış dev salon, sıra sıra bambu farmı, duvar boyu hunili geniş sandıklar, fırınlar.",
   "sence": "",
@@ -2559,8 +2610,7 @@
    "Dev bambu farmı ve salon",
    "Duvar boyu hunili geniş sandıklar",
    "Farmın içi",
-   "Açılan sandık: altın ve demir",
-   "Yeri bulduran bambular"
+   "Açılan sandık: altın ve demir"
   ]
  },
  {
@@ -2779,7 +2829,7 @@
   "y": 41,
   "z": -74514,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "Deniz dibinden kuyuyla inilen mor tavanlı depo",
   "var": "Deniz üstünde cam platform, altında deniz dibinde taş tuğla yapı. Oradan 1x1 kuyuyla inilir, dibi yaklaşık 0 yükseklikte. Aşağıda koridor, sonra ametist tavanlı büyük oda: iki duvar boyu sandık, fırınlar, büyü masası, örs, en az 6 iksir standı.",
   "sence": "",
@@ -2812,8 +2862,7 @@
    "Sandık duvarı ve em12in34",
    "Açılan sandık: elmas eşyalar",
    "Oda: büyü masası, em12in34 ve Kadir01ka",
-   "İksir standları ve koridor kapısı",
-   "Deniz üstündeki cam platform"
+   "İksir standları ve koridor kapısı"
   ]
  },
  {
@@ -2824,7 +2873,7 @@
   "y": 17,
   "z": -42689,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "Domuz spawner'lı köylü ve kamış salonu",
   "var": "Oyuncunun koyduğu domuz spawner'ı, camlı pistonlu kamış farmı, köylü ticaret koridoru, en az 6 çift sandık.",
   "sence": "",
@@ -2850,8 +2899,7 @@
    "Köylü yatakları, demir golem ve camlı kamış farmı",
    "hopliter3712; sağda domuz spawner'ı, arkada kamış farmı",
    "Köşedeki üst üste çift sandıklar",
-   "Solda domuz spawner'ı, sağda köylüler",
-   "Açılan sandık: 64 zümrüt, 8 elmas, elmas zırh parçaları"
+   "Solda domuz spawner'ı, sağda köylüler"
   ]
  },
  {
@@ -2901,7 +2949,7 @@
   "y": 86,
   "z": -5220,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "Zombi piglin spawner'lı dev mağara, sahibi boşaltıyor olabilir",
   "var": "Kocaman bir mağara salonu, tünelle bağlı taş depo odası, uzun fırın dizisi, büyü masası ve kitaplıklar, Nether portalı. Portalın arkasında kamış ve nether wart farmı, zombi piglin spawner'ı.",
   "sence": "",
@@ -2918,8 +2966,7 @@
    "Dev mağara salonu: havuzlar, meşaleler, ortada sandık",
    "Salonun öbür yanı, damlataşlı bölüm",
    "Depo odası: yatak, çalışma masası, arkada büyü masası ve kitaplıklar",
-   "Uzun fırın dizisi, demirci masası ve sandıklar",
-   "Açılan çift sandık: kamış, kitap, kızıltaş"
+   "Uzun fırın dizisi, demirci masası ve sandıklar"
   ]
  },
  {
@@ -3119,7 +3166,7 @@
   "y": 11,
   "z": 19760,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "Üç netherit setlinin dolu deposu",
   "var": "Eşya çerçeveli, etiketli sandık duvarı, fırın duvarı, örs, ender sandığı, büyük salon, altında su doldurulan taş oda. SectionMC, morpanda711 ve MiracAlt'ın üçü de netherit setli.",
   "sence": "",
@@ -3145,8 +3192,7 @@
    "Eşya çerçeveli, etiketli sandık duvarı",
    "Depo girişi ve morpanda711",
    "Alttaki taş oda",
-   "Ender sandığının içi",
-   "Taş odada MiracAlt ve morpanda711"
+   "Ender sandığının içi"
   ]
  },
  {
