@@ -158,6 +158,37 @@
   ]
  },
  {
+  "id": "whynotyouu",
+  "ad": "WhyNotYouu",
+  "para": "336.5K",
+  "x": -71305,
+  "y": -53,
+  "z": 24686,
+  "durum": "git",
+  "n": 1,
+  "kisa": "Yüzlerce kabak ve karpuzluk dev farm, sahibi 336.5K",
+  "var": "Dama düzeninde dev kabak ve karpuz tarlası, ışık taşlı aydınlatma.",
+  "sence": "Yazan yer tarlanın içinde bir toprak blok. Depo görülmedi, çevresine bak.",
+  "kanit": "Yer, tarladaki toprak bloklardan bulundu.",
+  "yayin": "Ekran görüntüsü, 31 Aralık",
+  "gun": "2026-12-31",
+  "ikon": "kamis",
+  "tur": "farm",
+  "puan": 7,
+  "deger": "Değer",
+  "nedir": "WhyNotYouu’nun dev kabak ve karpuz farmı. Dama düzeninde toprak ve ekili toprak, aralarda ışık taşı var. Yüzlerce kabak ve karpuz yetişmiş, tarla karenin sonuna kadar uzanıyor.",
+  "ganimet": "Sandık bu karede görünmüyor, ne olduğunu bilmiyoruz.",
+  "cikar": "Yüzlerce kabak ve karpuz, ışık taşı blokları. Asıl umut yakındaki depoda: sahibinin 336.5K parası var, üstünde büyülü koyu renk set görünüyor.",
+  "risk": "Elimizde tek ekran görüntüsü var, 31 Aralık gecesi geldi. Çekildiği an belli değil. Depo görülmediği için önce farmın çevresine bak.",
+  "spawner_not": "Spawner görülmedi.",
+  "ss": [
+   "WhyNotYouu (336.5K) kabak ve karpuz tarlasında"
+  ],
+  "spawner": false,
+  "buyukluk": "Dev",
+  "kesin": "Kesin"
+ },
+ {
   "id": "lorescantwinish",
   "ad": "LoresCantWinish ve IamNazz",
   "para": "7–31K",
@@ -3297,7 +3328,7 @@
   "y": 86,
   "z": -5220,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Zombi piglin spawner'lı dev mağara, sahibi boşaltıyor olabilir",
   "var": "Kocaman bir mağara salonu, tünelle bağlı taş depo odası, uzun fırın dizisi, büyü masası ve kitaplıklar, Nether portalı. Portalın arkasında kamış ve nether wart farmı, zombi piglin spawner'ı.",
   "sence": "",
@@ -3313,8 +3344,7 @@
   "ss": [
    "Dev mağara salonu: havuzlar, meşaleler, ortada sandık",
    "Salonun öbür yanı, damlataşlı bölüm",
-   "Depo odası: yatak, çalışma masası, arkada büyü masası ve kitaplıklar",
-   "Uzun fırın dizisi, demirci masası ve sandıklar"
+   "Depo odası: yatak, çalışma masası, arkada büyü masası ve kitaplıklar"
   ]
  },
  {
