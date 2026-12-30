@@ -1,57 +1,5 @@
 [
  {
-  "id": "saregoss",
-  "ad": "saregoss ve Lave00",
-  "para": "196.1K",
-  "x": 50960,
-  "y": -50,
-  "z": -18968,
-  "durum": "git",
-  "n": 6,
-  "kisa": "Dev sandık deposu, otomatik su yosunu farmı, elmas setli ekip",
-  "var": "Dev kayraktaşı salon, onlarca çift sandık, yosun farmı, raylı toplama, oto-üretici.",
-  "sence": "Yazan yer yosun tünelinin batı ucu. Tünel oradan doğuya uzanıyor, depo salonu tünele bağlı.",
-  "kanit": "Yer, yosun tünelinin toprak zemininden bulundu.",
-  "yayin": "eren01ee (Kick), 30 Aralık, 1:04:44 ve 1:08:44",
-  "gun": "2026-12-30",
-  "ikon": "sandik",
-  "tur": "depo farm",
-  "puan": 8,
-  "deger": "Değer",
-  "nedir": "saregoss ile ekibinin (Lave00, MrBaran_) ana base’i. Cilalı kayraktaşından dev bir salon: onlarca çift sandıklık uzun depo sıraları, tünel boyunca uzanan otomatik su yosunu farmı, raylı toplama ve oto-üretici var.",
-  "ganimet": "Açılan iki sandıkta 9,5 deste kurutulmuş yosun bloğu ve deste deste kırık taş vardı. Diğer onlarca sandığın içi yayında açılmadı, ne olduğunu bilmiyoruz.",
-  "cikar": "Dev depo, su yosunu farmı, huniler, elektrikli raylar, fırınlar. saregoss ile MrBaran_ tam elmas setliydi.",
-  "risk": "Son görüntü 30 Aralık akşamı, üç kişi içerideydi. Sandıkların çoğunun içi görülmedi. Farm su dolu bir tünelde, içeride yüzerek ilerlenir.",
-  "spawner_not": "Spawner görülmedi.",
-  "ss": [
-   "Uzun sandık sıraları, dev kayraktaşı salon",
-   "saregoss (196.1K) ve Lave00 deponun ortasında",
-   "Raylı toplama, hunili düzenek ve sandıklar",
-   "Açılan sandık: 9,5 deste kurutulmuş yosun bloğu",
-   "Su dolu yosun farmı tüneli, yer buradan bulundu",
-   "Deponun öbür kolu, duvar boyu sandık"
-  ],
-  "spawner": false,
-  "buyukluk": "Dev",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "eren01ee",
-    "yer": "Kick",
-    "tarih": "30 Aralık",
-    "dk": "1:04:44",
-    "url": "https://kick.com/eren01ee/videos/01a2c7f0-6430-749c-9230-89387c6b3ee8?t=3884"
-   },
-   {
-    "kanal": "eren01ee",
-    "yer": "Kick",
-    "tarih": "30 Aralık",
-    "dk": "1:08:44",
-    "url": "https://kick.com/eren01ee/videos/01a2c7f0-6430-749c-9230-89387c6b3ee8?t=4124"
-   }
-  ]
- },
- {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -359,6 +307,65 @@
     "tarih": "30 Aralık",
     "dk": "2:48:10",
     "url": "https://youtu.be/7Ceec-makP8?t=10090"
+   }
+  ]
+ },
+ {
+  "id": "saregoss",
+  "ad": "saregoss ve Lave00",
+  "para": "$458",
+  "x": 50960,
+  "y": -50,
+  "z": -18968,
+  "durum": "git",
+  "n": 6,
+  "kisa": "Dev depo ve otomatik yosun farmı; açılan sandıklar zayıf",
+  "var": "Dev kayraktaşı salon, onlarca çift sandık, yosun farmı, raylı toplama, oto-üretici.",
+  "sence": "Yazan yer yosun tünelinin batı ucu. Tünel oradan doğuya uzanıyor, depo salonu tünele bağlı.",
+  "kanit": "Yer, yosun tünelinin toprak zemininden bulundu.",
+  "yayin": "eren01ee (Kick), 30 Aralık, 1:04:44, 1:08:44 ve 2:49:58",
+  "gun": "2026-12-30",
+  "ikon": "sandik",
+  "tur": "depo farm",
+  "puan": 6,
+  "deger": "Fena değil",
+  "nedir": "saregoss ile ekibinin (Lave00, MrBaran_) ana base’i. Cilalı kayraktaşından dev bir yer: onlarca çift sandıklık uzun depo sıraları, tünel boyunca uzanan otomatik su yosunu farmı, raylı toplama ve oto-üretici var. Akşam bir salonun zeminini de toprakla kaplamışlardı, yeni farm kuruyorlar.",
+  "ganimet": "Açılan dört sandıktan pek bir şey çıkmadı: 9,5 deste kurutulmuş yosun bloğu, deste deste kırık taş, biraz taş ve ufak tefek; biri boştu. Diğer onlarca sandığın içi yayında görülmedi.",
+  "cikar": "Yosun farmı, huniler, elektrikli raylar, dolu olabilecek büyük depo. saregoss ile MrBaran_ tam elmas setliydi.",
+  "risk": "Son görüntü 30 Aralık 23:05, saregoss içerideydi. Parası aynı akşam 196.1K’dan $458’a düştü, neye harcadığı görülmedi. Sandıklar beklediğinden boş çıkabilir.",
+  "spawner_not": "Spawner görülmedi.",
+  "ss": [
+   "Uzun sandık sıraları, dev kayraktaşı salon",
+   "saregoss (196.1K) ve Lave00 deponun ortasında",
+   "Raylı toplama, hunili düzenek ve sandıklar",
+   "Açılan sandık: 9,5 deste kurutulmuş yosun bloğu",
+   "Su dolu yosun farmı tüneli, yer buradan bulundu",
+   "30 Aralık 23:05: zemini toprakla kaplanan salon ve saregoss"
+  ],
+  "spawner": false,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "eren01ee",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "2:49:58",
+    "url": "https://kick.com/eren01ee/videos/01a2c7f0-6430-749c-9230-89387c6b3ee8?t=10198"
+   },
+   {
+    "kanal": "eren01ee",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "1:04:44",
+    "url": "https://kick.com/eren01ee/videos/01a2c7f0-6430-749c-9230-89387c6b3ee8?t=3884"
+   },
+   {
+    "kanal": "eren01ee",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "1:08:44",
+    "url": "https://kick.com/eren01ee/videos/01a2c7f0-6430-749c-9230-89387c6b3ee8?t=4124"
    }
   ]
  },
