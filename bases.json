@@ -1,5 +1,57 @@
 [
  {
+  "id": "cinar459",
+  "ad": "Cinar459 (FreakyEfe ile)",
+  "para": "205.5K",
+  "x": 16004,
+  "y": -36,
+  "z": -60657,
+  "durum": "git",
+  "n": 6,
+  "kisa": "4 spawner yan yana, 60’tan fazla geniş sandıklı dev depo",
+  "var": "Yan yana 4 spawner, iki yanı sandık dolu turuncu depo binası, fırın ve sandık duvarı, dev kazılmış boşluk.",
+  "sence": "",
+  "kanit": "Zemindeki kayraktaşının yönünden bulundu: 35 bloğun 35’i tuttu.",
+  "yayin": "Peach funny moments (YouTube), 26 Aralık, 39:09 ve 40:38",
+  "gun": "2026-12-26",
+  "ikon": "spawner",
+  "tur": "spawner depo",
+  "puan": 9,
+  "deger": "Değer",
+  "nedir": "Cinar459 ile FreakyEfe’nin asıl base’i. Kayraktaşına kazılmış dev bir boşluğun ortasında turuncu reçineden uzun bir depo binası var. Deponun iki yanı boydan boya geniş sandık, 60’tan fazla. Dışarıda 4 spawner, sandık ve fırın duvarı, çalışma alanı var.",
+  "ganimet": "4 spawner ve 60’tan fazla geniş sandık. Depodaki sandıkların içi videoda gösterilmedi. Açılan tek geniş sandık boştu, yani depo yeni kurulmuş olabilir.",
+  "cikar": "Önce 4 spawner. Sonra sandıklar. Netherit alet veriyorlardı: Servet 3, Verimlilik 5 netherit balta ve kazma.",
+  "risk": "İkisinin de üstünde tam zırh ve elinde totem var. Tabelada “mapart yapılınca gizli çıkış yapacağız” yazıyor, yani giriş değişebilir. Kayıt 26 Aralık’tan.",
+  "spawner_not": "Sandıkların önünde yan yana 4 spawner duruyor, dördü de yanıyor. Hangi canavar oldukları seçilmiyor. Elle dizilmişler, yani doğal değil.",
+  "ss": [
+   "Sandıkların önünde yan yana 4 spawner",
+   "Turuncu depo: iki yanda sıra sıra geniş sandık",
+   "Deponun öteki ucu",
+   "FreakyEfe ve Cinar459 depoda",
+   "Dışarıdaki dev kazılmış boşluk",
+   "Yeri bulduran kayraktaşı bloklar"
+  ],
+  "spawner": true,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Peach funny moments",
+    "yer": "YouTube",
+    "tarih": "26 Aralık",
+    "dk": "39:09",
+    "url": "https://youtu.be/616CdPzgsgQ?t=2349"
+   },
+   {
+    "kanal": "Peach funny moments",
+    "yer": "YouTube",
+    "tarih": "26 Aralık",
+    "dk": "40:38",
+    "url": "https://youtu.be/616CdPzgsgQ?t=2438"
+   }
+  ]
+ },
+ {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -97,6 +149,65 @@
     "tarih": "28 Aralık",
     "dk": "5:07:15",
     "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=18435"
+   }
+  ]
+ },
+ {
+  "id": "cilek2894",
+  "ad": "cilek2894",
+  "para": "101.1K",
+  "x": 54113,
+  "y": 5,
+  "z": -13349,
+  "durum": "git",
+  "n": 6,
+  "kisa": "Çok büyük yer altı base’i: tarlalar, siğil, kamış, köylüler, arı bahçesi",
+  "var": "Nether siğili, kamış, buğday ve havuç farmları, 20 kadar köylü, arı bahçesi, fırın duvarı, sandıklar.",
+  "sence": "",
+  "kanit": "Çiçeklerin kaymasından ve zemindeki kayraktaşından bulundu: 5 çiçek ve 19 bloğun hepsi tuttu.",
+  "yayin": "Peach funny moments (YouTube), 26 Aralık, 24:14, 25:10 ve 25:46",
+  "gun": "2026-12-26",
+  "ikon": "kamis",
+  "tur": "depo koylu farm",
+  "puan": 7,
+  "deger": "Değer",
+  "nedir": "cilek2894’ün yaşadığı asıl base. Yer altında kat kat kazılmış çok büyük bir yer: nether siğili, şeker kamışı, buğday ve havuç tarlası, arı bahçesi, köylü çukuru, çimenli büyük salon ve fırın duvarı olan oda.",
+  "ganimet": "Açılan sandıkta elmas kılıç, elmas kazma, elmas miğfer, büyülü balta, yay ve arbalet, 11 demir külçe vardı. Öteki sandıklar açılmadı.",
+  "cikar": "20 kadar köylü, büyük tarlalar ve elmas aletler. Farmlar değerli, tek seferde alınacak ganimet orta.",
+  "risk": "cilek2894’ün üstünde tam netherit zırh var. Farmlar su kanalıyla inilen alt katta, üst katta oda ve sandıklar var. Kayıt 26 Aralık’tan.",
+  "spawner_not": "Görüntülerde spawner görünmedi.",
+  "ss": [
+   "Alt kat: kamış ve nether siğili farmları",
+   "Büyük buğday ve havuç tarlası",
+   "Sandıklı su düzeneği ve arı bahçesi",
+   "Köylü çukuru",
+   "Açılan sandık: elmas aletler",
+   "Yeri bulduran çiçekler ve kayraktaşı bloklar"
+  ],
+  "spawner": false,
+  "buyukluk": "Dev",
+  "kesin": "Büyük ihtimalle",
+  "kaynak": [
+   {
+    "kanal": "Peach funny moments",
+    "yer": "YouTube",
+    "tarih": "26 Aralık",
+    "dk": "24:14",
+    "url": "https://youtu.be/616CdPzgsgQ?t=1454"
+   },
+   {
+    "kanal": "Peach funny moments",
+    "yer": "YouTube",
+    "tarih": "26 Aralık",
+    "dk": "25:10",
+    "url": "https://youtu.be/616CdPzgsgQ?t=1510"
+   },
+   {
+    "kanal": "Peach funny moments",
+    "yer": "YouTube",
+    "tarih": "26 Aralık",
+    "dk": "25:46",
+    "url": "https://youtu.be/616CdPzgsgQ?t=1546"
    }
   ]
  },
