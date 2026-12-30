@@ -208,7 +208,7 @@
   "y": -58,
   "z": -60365,
   "durum": "gidildi",
-  "n": 6,
+  "n": 4,
   "kisa": "Bahçeli, köylü salonlu, çok odalı yer altı base'i",
   "var": "Birbirine açık altı bölüm: iki yanı sandık duvarı olan ahşap ana salon, köylü ticaret salonu, yer altı bahçesi, kuvars oda, pembe zeminli sandık odası, büyü masası ile şeker kamışı ve ekin farmı.",
   "sence": "",
@@ -230,9 +230,7 @@
    "Ana salon: sandıklar, iksir köşesi ve aakiff42",
    "Ana salondaki sandık duvarı",
    "Pembe odadaki 15 sandık",
-   "Köylü ticaret salonu",
-   "Yer altı bahçesi",
-   "Büyü masası, kitaplıklar ve farm"
+   "Köylü ticaret salonu"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -373,7 +371,7 @@
   "y": -20,
   "z": -25942,
   "durum": "gidildi",
-  "n": 6,
+  "n": 4,
   "kisa": "İkilinin asıl base’i: etiketli depo, su salonu, arı koridoru",
   "var": "Kayraktaşına oyulmuş etiketli depo (x 66815-66823, z -25948..-25935, ayak y -20): zırh, alet, maden, büyü, yemek ve blok sandıkları. Güneybatısındaki kısa koridor yüksek tavanlı ana salona çıkıyor (66810 -20 -25954 çevresi): 5 kat fırın, örsler, fıçılar, cam arkasında su. Salona bağlı iki yanı kovanlı arı koridoru var.",
   "sence": "",
@@ -395,9 +393,7 @@
    "Ana salon: cam arkasında su ve tabelalar",
    "Etiketli depo",
    "Açılan zırh sandığı: netherit ve elmas parçalar",
-   "Açılan maden sandığı: 74 elmas, 48 altın",
-   "Açılan büyü sandığı: 16 kitap",
-   "Arı koridoru"
+   "Açılan maden sandığı: 74 elmas, 48 altın"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -523,6 +519,108 @@
   ]
  },
  {
+  "id": "irelixna",
+  "ad": "irelixna",
+  "para": "209.6K",
+  "x": -56267,
+  "y": 118,
+  "z": -20660,
+  "durum": "git",
+  "n": 5,
+  "kisa": "Karlı dağın içinde büyük salon, altında kalabalık keçi sürüsü",
+  "var": "Dağın içinde taş salon, altında dev keçi odası, zırh askıları, sandık.",
+  "sence": "Yazan yer üst salonun zemini. Keçi odasına salondaki kapıdan iniliyor.",
+  "kanit": "Zemindeki taşlardan bulundu: 58 taşın 58’i tuttu.",
+  "yayin": "Zarindaycr (YouTube), 30 Aralık, 1:36:19 ve 1:36:53",
+  "gun": "2026-12-30",
+  "ikon": "sandik",
+  "tur": "farm",
+  "puan": 6,
+  "deger": "Fena değil",
+  "nedir": "irelixna’nın karlı dağın içindeki base’i. Taştan oyulmuş büyük bir salon var, salonun altında kapıyla girilen derin bir odada çok kalabalık bir keçi sürüsü tutuyor.",
+  "ganimet": "Görüntüde tek büyük sandık var, içi açılmadı. Asıl değerli şey üstündeki altın süslü tam netherit takım.",
+  "cikar": "Keçi sürüsü. Sandıklarda ne olduğunu bilmiyoruz, büyük depo görülmedi.",
+  "risk": "209 bin parası var ve tam netherit giyiyor, evdeyken gitmek riskli.",
+  "spawner_not": "Görüntülerde spawner görünmedi.",
+  "ss": [
+   "Keçi sürüsü",
+   "irelixna sürünün içinde",
+   "irelixna, tam netherit",
+   "Üst salon",
+   "Yeri bulduran zemin: çerçeveli taşların dönüşü okundu"
+  ],
+  "spawner": false,
+  "buyukluk": "Orta",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Zarindaycr",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "1:36:19",
+    "url": "https://youtu.be/7Ceec-makP8?t=5779"
+   },
+   {
+    "kanal": "Zarindaycr",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "1:36:53",
+    "url": "https://youtu.be/7Ceec-makP8?t=5813"
+   }
+  ]
+ },
+ {
+  "id": "ali3842",
+  "ad": "ali3842",
+  "para": "29.1K",
+  "x": -66667,
+  "y": 13,
+  "z": 43143,
+  "durum": "git",
+  "n": 5,
+  "kisa": "Dev şeker kamışı tarlası, buğday ve bambu farmı",
+  "var": "Şeker kamışı tarlası, kızıltaşlı buğday tarlası, gözlemcili bambu farmı, hunili sandıklar.",
+  "sence": "Yazan yer kamış tarlasının yanındaki koridor.",
+  "kanit": "Zemindeki taşlardan bulundu: 46 taşın 46’sı tuttu.",
+  "yayin": "Zarindaycr (YouTube), 30 Aralık, 1:20:15 ve 1:21:40",
+  "gun": "2026-12-30",
+  "ikon": "kamis",
+  "tur": "farm",
+  "puan": 6,
+  "deger": "Fena değil",
+  "nedir": "ali3842’nin farm base’i. Cam arkasında kocaman bir şeker kamışı tarlası, yanında kızıltaşlı buğday tarlası ve gözlemcili bambu farmı var. Ürünler hunilerle sandıklara akıyor.",
+  "ganimet": "Hunilerin altında iki sıra toplama sandığı var. İçleri yayında açılmadı.",
+  "cikar": "Farm sandıklarında biriken kamış, buğday ve bambu. Elmas ya da netherit deposu görülmedi.",
+  "risk": "Tam elmas zırhlı. Parası az, 29 bin.",
+  "spawner_not": "Görüntülerde spawner görünmedi.",
+  "ss": [
+   "Şeker kamışı tarlası",
+   "Buğday tarlası",
+   "Hunili toplama sandıkları",
+   "ali3842",
+   "Yeri bulduran zemin: çerçeveli taşların dönüşü okundu"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Zarindaycr",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "1:20:15",
+    "url": "https://youtu.be/7Ceec-makP8?t=4815"
+   },
+   {
+    "kanal": "Zarindaycr",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "1:21:40",
+    "url": "https://youtu.be/7Ceec-makP8?t=4900"
+   }
+  ]
+ },
+ {
   "id": "mrkoston",
   "ad": "MrKoston",
   "para": "103.9K",
@@ -530,7 +628,7 @@
   "y": 76,
   "z": 59373,
   "durum": "gidildi",
-  "n": 6,
+  "n": 4,
   "kisa": "Göl üstünde taş ve cam kubbe, duvar boyu çift sandıklar",
   "var": "Gölün üstünde havada duran, düz taş ve camdan yuvarlak büyük bina. İçinde çimenli bahçe zemini, duvar boyunca üç sıra yüksekliğinde çift sandıklar (görünen 30'dan çok), uzun fırın duvarı, 8 kadar iksir standı, büyü ve çalışma masaları, plak çalar. Girişte \"emektar setlerim\" tabelalı zırh askısında elmas setler var.",
   "sence": "",
@@ -552,9 +650,7 @@
    "Göl üstündeki bina, dışarıdan",
    "Girişteki zırh askısı: \"emektar setlerim\"",
    "Bahçeli salon ve arkada sandık duvarı",
-   "Giriş, gece",
-   "MrKoston ve sandıklı duvar",
-   "Salonun öbür yanı: fırınlar ve masalar"
+   "Giriş, gece"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -1605,7 +1701,7 @@
   "y": -6,
   "z": -64452,
   "durum": "gitme",
-  "n": 8,
+  "n": 4,
   "kisa": "Duvar boyu sandıklı köylü salonu",
   "var": "Kırmızı halılı uzun salon; ucunda üç sıra büyük sandık duvarı, ender sandığı, iksir standları, fırınlar, usta köylüler.",
   "sence": "Tek salon, spawner ve farm yok. Açılan 5-6 sandıktan birinde 6 elmas alet ve 4 büyülü kitap, birinde 74 zümrüt vardı; kalanı boş ya da inşaat malzemesiydi. Duvardaki öbür sandıkların içini görmedik.",
@@ -1623,11 +1719,7 @@
    "Kırmızı halılı salon; sol üstte koordinat yazıyor",
    "BayDonerr, MiracAlt ve Syntrafee",
    "Ender sandığı ve salonun ucu",
-   "Köylü bölmeleri",
-   "Duvar boyu sandıklar",
-   "Sandık duvarı ve BayDonerr",
-   "Açılan sandığın içi",
-   "BayDonerr’in netherit seti, ender sandığı"
+   "Köylü bölmeleri"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -2665,7 +2757,7 @@
   "y": -35,
   "z": 55136,
   "durum": "gidildi",
-  "n": 6,
+  "n": 4,
   "kisa": "Fıçı duvarlı büyük salon, kitap dolu fıçılar, altta köylü salonu",
   "var": "Üstte duvarları baştan başa fıçı olan büyük bir salon: ortada zemine gömülü çalışma masası ve fıçılar, iki yatak, demir golem. Merdivenle inilen kayraktaşı salonda 10’dan çok kütüphaneci köylü var.",
   "sence": "",
@@ -2691,9 +2783,7 @@
    "Üst salon: fıçı duvarlar, YurtSev3r ve demir golem",
    "Zemindeki fıçı: 27 büyülü kitap",
    "Fıçı duvarı ve sahibi",
-   "Alt salon: YurtSev3r ve köylü kürsüsü",
-   "Alt salondaki merdiven, koordinat burası",
-   "Yataktaki kütüphaneci köylüler"
+   "Alt salon: YurtSev3r ve köylü kürsüsü"
   ]
  },
  {
