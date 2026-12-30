@@ -645,6 +645,57 @@
   ]
  },
  {
+  "id": "gutsv4",
+  "ad": "gutsv4",
+  "para": "154.5K",
+  "x": 65053,
+  "y": -49,
+  "z": -39745,
+  "durum": "git",
+  "n": 5,
+  "kisa": "Yeni base: dev cehennem yumrusu tarlası, altında şeker kamışı katı",
+  "var": "Kayraktaşına kazılmış geniş salon, boydan boya cehennem yumrusu tarlası, altında kamış katı, geniş sandıklar.",
+  "sence": "Yazan yer tarlanın yanındaki yürüyüş yolu. Kamış katına yanındaki merdivenle iniliyor.",
+  "kanit": "Tavandaki kayraktaşının yönünden bulundu: 37 bloğun 37’si tuttu.",
+  "yayin": "hyperte-fan (Kick), 30 Aralık, 18:33 ve 20:20",
+  "gun": "2026-12-30",
+  "ikon": "nether",
+  "tur": "farm",
+  "puan": 6,
+  "deger": "Fena değil",
+  "nedir": "gutsv4’ün yeni ana base’i. Kendisi yayıncıyı “yeni base gel” diye çağırıyor. Kayraktaşına kazılmış geniş bir salonda boydan boya cehennem yumrusu tarlası, onun altında da şeker kamışı katı var.",
+  "ganimet": "Bir geniş sandıkta 14 desteye yakın koyu taş blok, 13 altın ve 5 kömür vardı. Öbür sandıkta birkaç parça zırh, bir kazma ve bloklar duruyordu. Yani sandıklar şimdilik zengin değil.",
+  "cikar": "Büyük yumru ve kamış tarlası. Base yeni kurulduğu için gün geçtikçe dolabilir.",
+  "risk": "Para tablosunda 154 bin görünüyor. Görüntü 30 Aralık saat 16.26’dan, yani çok taze. Eski base’i başka yerde.",
+  "spawner_not": "Görüntülerde spawner görünmedi.",
+  "ss": [
+   "Boydan boya cehennem yumrusu tarlası",
+   "Üstte yumru, altta şeker kamışı katı",
+   "Kamış kanalı ve salonun genişliği",
+   "Açılan sandık: desteyle blok, biraz altın",
+   "Yeri bulduran tavandaki kayraktaşı bloklar"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "hyperte-fan",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "18:33",
+    "url": "https://kick.com/hyperte-fan/videos/01a2c70f-d7d0-7c15-9779-19fe348cfd06?t=1113"
+   },
+   {
+    "kanal": "hyperte-fan",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "20:20",
+    "url": "https://kick.com/hyperte-fan/videos/01a2c70f-d7d0-7c15-9779-19fe348cfd06?t=1220"
+   }
+  ]
+ },
+ {
   "id": "mangraft",
   "ad": "Mangraft067 (TrapBlade ile)",
   "para": "165.9K",
@@ -2238,7 +2289,7 @@
   "y": 110,
   "z": -65684,
   "durum": "gidildi",
-  "n": 7,
+  "n": 5,
   "kisa": "Elmas zırh dolu gizli sandık odası",
   "var": "Taşa oyulmuş küçük oda: 6 çift sandık, ender sandığı, altı fıçı. Tünelle bağlı ikinci odada köylüler var; silahtar elmas kılıç ve balta satıyor.",
   "sence": "",
@@ -2265,9 +2316,7 @@
    "CatHero_1903 ve sandık duvarı",
    "Açılan sandık: elmas zırh, kılıç ve aletler",
    "Açılan ikinci sandık",
-   "Sandık odasının tavanı ve duvarı",
-   "Köylü odası: takas yapan köylüler",
-   "Fıçının içi: Koruma IV netherit miğfer"
+   "Sandık odasının tavanı ve duvarı"
   ]
  },
  {
@@ -2428,7 +2477,7 @@
   "y": -56,
   "z": 34545,
   "durum": "gidildi",
-  "n": 6,
+  "n": 5,
   "kisa": "Sandıklar dolusu Koruma IV elmas zırh",
   "var": "İki duvarında üç kat etiketli çift sandık olan uzun depo koridoru, kum zeminli iksir salonu (onlarca iksir standı), nether yumrusu tarlası, köylüler, kitaplıklı geçit ve ayrı bir sandık odası. Spawner görünmedi.",
   "sence": "",
@@ -2462,8 +2511,7 @@
    "Dört sandık: Koruma IV elmas miğfer, göğüslük, tozluk ve çizme",
    "Dört sandık: Onarım ve Koruma IV kitapları, son sandıkta karışık eşya",
    "Kum zeminli iksir salonu",
-   "Nether yumrusu tarlası ve köylü",
-   "erendgrryl31 sandıklarının başında"
+   "Nether yumrusu tarlası ve köylü"
   ]
  },
  {
@@ -2513,7 +2561,7 @@
   "y": 55,
   "z": 22130,
   "durum": "gidildi",
-  "n": 6,
+  "n": 5,
   "kisa": "Spawner'lı, dev tarlalı asıl base",
   "var": "Cehennem taşı kaplı depo ve büyü odası, Nether portalı, uzun havuç ve buğday salonu, kabak tarlası, köylü bölmeleri, nether wart salonu ve odada duran bir spawner.",
   "sence": "",
@@ -2540,8 +2588,7 @@
    "Sandıklar ve Nether portalı",
    "Uzun havuç ve buğday salonu",
    "Nether wart salonu",
-   "Odadaki spawner, çalışma masasının sağında",
-   "Sahibi hediye netherit seti yere atıyor"
+   "Odadaki spawner, çalışma masasının sağında"
   ]
  },
  {
@@ -2552,7 +2599,7 @@
   "y": 40,
   "z": 35187,
   "durum": "gidildi",
-  "n": 6,
+  "n": 5,
   "kisa": "Fıçı duvarlı uzun koridor, sandık duvarı, spawner ve lav çiftliği",
   "var": "İki yanı fıçı duvarlı uzun koridor, çift sandık duvarı, spawner, köylüler, büyü masası ve damlataşlı lav çiftliği var.",
   "sence": "",
@@ -2586,8 +2633,7 @@
    "Fıçı duvarlı koridor, Na6Ron önde",
    "Lav çiftliği",
    "Lav çiftliğinde cemfol1337 ve Na6Ron",
-   "Lav çiftliği, kapı tarafı",
-   "Damlataşlar ve lav kazanları"
+   "Lav çiftliği, kapı tarafı"
   ]
  },
  {
@@ -2598,7 +2644,7 @@
   "y": 279,
   "z": -14110,
   "durum": "gidildi",
-  "n": 6,
+  "n": 5,
   "kisa": "Gökyüzünde dev sandık duvarlı platform, içi dolu",
   "var": "Gökte, 279-281 yükseklikte platform: netherrack zemin, üstünde ray ve toprak. Çok katlı uzun sandık ve huni duvarları, dört sütun fırın, çalışma masası, ender sandığı ve çitli yolla bağlı küçük bir süs adası var.",
   "sence": "",
@@ -2632,8 +2678,7 @@
    "Açılan sandık: elmas, demir ve kızıltaş blokları",
    "Yandaki sandık: piston, sandık ve huni",
    "Fırın duvarı, koordinat buradan",
-   "Raylı zemin ve sandık duvarları",
-   "Son sağlam görüntü, 29 Aralık 08:52"
+   "Raylı zemin ve sandık duvarları"
   ]
  },
  {
@@ -2644,7 +2689,7 @@
   "y": 41,
   "z": -74514,
   "durum": "gidildi",
-  "n": 6,
+  "n": 5,
   "kisa": "Deniz dibinden kuyuyla inilen mor tavanlı depo",
   "var": "Deniz üstünde cam platform, altında deniz dibinde taş tuğla yapı. Oradan 1x1 kuyuyla inilir, dibi yaklaşık 0 yükseklikte. Aşağıda koridor, sonra ametist tavanlı büyük oda: iki duvar boyu sandık, fırınlar, büyü masası, örs, en az 6 iksir standı.",
   "sence": "",
@@ -2678,8 +2723,7 @@
    "Açılan sandık: elmas eşyalar",
    "Oda: büyü masası, em12in34 ve Kadir01ka",
    "İksir standları ve koridor kapısı",
-   "Deniz üstündeki cam platform",
-   "Deniz dibindeki giriş kuyusu"
+   "Deniz üstündeki cam platform"
   ]
  },
  {
