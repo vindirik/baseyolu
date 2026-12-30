@@ -1,5 +1,57 @@
 [
  {
+  "id": "wellnessl",
+  "ad": "Wellnessl ve Doksan5",
+  "para": "65.8K",
+  "x": 19021,
+  "y": -57,
+  "z": 12542,
+  "durum": "git",
+  "n": 6,
+  "kisa": "İskelet spawner’ı, 28 deste altın, 3 deste elmas, dev salon",
+  "var": "Dev kayraktaşı salon, iskelet spawner’ı, sandık duvarı, fırınlar, örs, ender sandığı.",
+  "sence": "Yazan yer salonun köşesindeki elmas bloğu. Sandıklar ve spawner birkaç blok yanında.",
+  "kanit": "Yer, yayın ekranındaki yazıdan okundu.",
+  "yayin": "wellnessl (Kick), 30 Aralık, 1:00:47 ve 48:18",
+  "gun": "2026-12-30",
+  "ikon": "spawner",
+  "tur": "spawner depo",
+  "puan": 9,
+  "deger": "Değer",
+  "nedir": "Wellnessl ile ekibinin (Doksan5, Dopollo, Dodo_g64) ana base’i. Kayraktaşına oyulmuş dev bir salon: duvarda netherrack’le DOKSAN yazıyor, köşede sandık duvarı, fırınlar, ender sandığı ve iskelet spawner’ı var. Ortasına pistonlu dev bir kabak ve karpuz farmı kurmaya hazırlanıyorlar.",
+  "ganimet": "Bir sandıkta 28 deste altın külçesi, bir sandıkta 3 deste elmas, 15 kadar deste demir ve 7 deste lapis görüldü. Ayrıca deste deste kızıl taş, huni ve kütük var.",
+  "cikar": "İskelet spawner’ı, altın, elmas, demir, lapis, kızıl taş. Üstlerinde tam elmas set var, netherit görülmedi.",
+  "risk": "Son görüntü 30 Aralık 22:05, dört beş kişi elmas setle içerideydi. Koordinat yayında ekranda yazdı, başkası da görmüş olabilir. Beklersen boş bulabilirsin.",
+  "spawner_not": "İskelet spawner’ı. Sandık duvarının yanında, üretim masası ile örsün arasında duruyor. Açılınca menüde “İskelet Spawner” yazıyordu.",
+  "ss": [
+   "İskelet spawner’ı, ender sandığı ve sandık duvarı",
+   "Spawner’ın menüsü: İskelet Spawner",
+   "Açılan sandık: 28 deste altın külçesi",
+   "Açılan sandık: elmas, demir ve lapis",
+   "Sandık duvarı ve DOKSAN yazılı duvar",
+   "Kurmaya hazırlandıkları dev farmın taslağı"
+  ],
+  "spawner": true,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "wellnessl",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "48:18",
+    "url": "https://kick.com/wellnessl/videos/01a2c803-7ed0-7778-96ca-eacc523278dd?t=2898"
+   },
+   {
+    "kanal": "wellnessl",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "1:00:47",
+    "url": "https://kick.com/wellnessl/videos/01a2c803-7ed0-7778-96ca-eacc523278dd?t=3647"
+   }
+  ]
+ },
+ {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -2428,7 +2480,7 @@
   "y": -22,
   "z": 68177,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Lavlı dev salon, 60 kadar sandık, 2 domuz spawner'ı",
   "var": "Damalı zeminli, yaklaşık 22x26 büyük salon. İki yanda aralarından lav akan sandık duvarları, bitişik beyaz odada fırın duvarı, fıçılar, örs ve 2 domuz spawner'ı.",
   "sence": "",
@@ -2454,8 +2506,7 @@
   "ss": [
    "Salonun geneli: iki yanda lavlı sandık duvarları",
    "Salona öbür uçtan bakış",
-   "Beyaz oda: fırın duvarı, fıçılar, örs ve ender sandığı",
-   "Köşedeki domuz spawner'ı"
+   "Beyaz oda: fırın duvarı, fıçılar, örs ve ender sandığı"
   ]
  },
  {
@@ -2573,7 +2624,7 @@
   "y": -36,
   "z": -60657,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "4 spawner yan yana, 60’tan fazla geniş sandıklı dev depo",
   "var": "Yan yana 4 spawner, iki yanı sandık dolu turuncu depo binası, fırın ve sandık duvarı, dev kazılmış boşluk.",
   "sence": "",
@@ -2605,8 +2656,7 @@
   "ss": [
    "Sandıkların önünde yan yana 4 spawner",
    "Turuncu depo: iki yanda sıra sıra geniş sandık",
-   "Deponun öteki ucu",
-   "FreakyEfe ve Cinar459 depoda"
+   "Deponun öteki ucu"
   ]
  },
  {
@@ -2617,7 +2667,7 @@
   "y": -40,
   "z": 41550,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Dev bambu farmı, duvar boyu geniş sandıklar, altın ve demir dolu sandık",
   "var": "Kayraktaşına kazılmış dev salon, sıra sıra bambu farmı, duvar boyu hunili geniş sandıklar, fırınlar.",
   "sence": "",
@@ -2649,8 +2699,7 @@
   "ss": [
    "Dev bambu farmı ve salon",
    "Duvar boyu hunili geniş sandıklar",
-   "Farmın içi",
-   "Açılan sandık: altın ve demir"
+   "Farmın içi"
   ]
  },
  {
@@ -2829,7 +2878,7 @@
   "y": 32,
   "z": -48546,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "En az 5 spawner, dev salon, uzun sandık duvarı",
   "var": "Taşa oyulmuş dev salon, iki yüzlü sandık duvarı, spawner odası, ender sandığı, ikinci boş salon.",
   "sence": "",
@@ -2861,8 +2910,7 @@
   "ss": [
    "Sandık duvarı ve dev salon",
    "Yan odadaki spawner’lar, yanda Tam_maT",
-   "Sandıkların arası, çerçevelerde elmas ve netherit",
-   "Salonda Tam_maT"
+   "Sandıkların arası, çerçevelerde elmas ve netherit"
   ]
  },
  {
@@ -3012,7 +3060,7 @@
   "y": 279,
   "z": -14110,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Gökyüzünde dev sandık duvarlı platform, içi dolu",
   "var": "Gökte, 279-281 yükseklikte platform: netherrack zemin, üstünde ray ve toprak. Çok katlı uzun sandık ve huni duvarları, dört sütun fırın, çalışma masası, ender sandığı ve çitli yolla bağlı küçük bir süs adası var.",
   "sence": "",
@@ -3044,8 +3092,7 @@
   "ss": [
    "Sandık duvarları, çalışma masası ve ender sandığı",
    "Açılan sandık: elmas, demir ve kızıltaş blokları",
-   "Yandaki sandık: piston, sandık ve huni",
-   "Fırın duvarı, koordinat buradan"
+   "Yandaki sandık: piston, sandık ve huni"
   ]
  },
  {
@@ -3056,7 +3103,7 @@
   "y": 41,
   "z": -74514,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Deniz dibinden kuyuyla inilen mor tavanlı depo",
   "var": "Deniz üstünde cam platform, altında deniz dibinde taş tuğla yapı. Oradan 1x1 kuyuyla inilir, dibi yaklaşık 0 yükseklikte. Aşağıda koridor, sonra ametist tavanlı büyük oda: iki duvar boyu sandık, fırınlar, büyü masası, örs, en az 6 iksir standı.",
   "sence": "",
@@ -3088,8 +3135,7 @@
   "ss": [
    "Sandık duvarı ve em12in34",
    "Açılan sandık: elmas eşyalar",
-   "Oda: büyü masası, em12in34 ve Kadir01ka",
-   "İksir standları ve koridor kapısı"
+   "Oda: büyü masası, em12in34 ve Kadir01ka"
   ]
  },
  {
@@ -3100,7 +3146,7 @@
   "y": 17,
   "z": -42689,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Domuz spawner'lı köylü ve kamış salonu",
   "var": "Oyuncunun koyduğu domuz spawner'ı, camlı pistonlu kamış farmı, köylü ticaret koridoru, en az 6 çift sandık.",
   "sence": "",
@@ -3125,8 +3171,7 @@
   "ss": [
    "Köylü yatakları, demir golem ve camlı kamış farmı",
    "hopliter3712; sağda domuz spawner'ı, arkada kamış farmı",
-   "Köşedeki üst üste çift sandıklar",
-   "Solda domuz spawner'ı, sağda köylüler"
+   "Köşedeki üst üste çift sandıklar"
   ]
  },
  {
