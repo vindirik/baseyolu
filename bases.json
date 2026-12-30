@@ -1,57 +1,5 @@
 [
  {
-  "id": "cinar459",
-  "ad": "Cinar459 (FreakyEfe ile)",
-  "para": "205.5K",
-  "x": 16004,
-  "y": -36,
-  "z": -60657,
-  "durum": "git",
-  "n": 6,
-  "kisa": "4 spawner yan yana, 60’tan fazla geniş sandıklı dev depo",
-  "var": "Yan yana 4 spawner, iki yanı sandık dolu turuncu depo binası, fırın ve sandık duvarı, dev kazılmış boşluk.",
-  "sence": "",
-  "kanit": "Zemindeki kayraktaşının yönünden bulundu: 35 bloğun 35’i tuttu.",
-  "yayin": "Peach funny moments (YouTube), 26 Aralık, 39:09 ve 40:38",
-  "gun": "2026-12-26",
-  "ikon": "spawner",
-  "tur": "spawner depo",
-  "puan": 9,
-  "deger": "Değer",
-  "nedir": "Cinar459 ile FreakyEfe’nin asıl base’i. Kayraktaşına kazılmış dev bir boşluğun ortasında turuncu reçineden uzun bir depo binası var. Deponun iki yanı boydan boya geniş sandık, 60’tan fazla. Dışarıda 4 spawner, sandık ve fırın duvarı, çalışma alanı var.",
-  "ganimet": "4 spawner ve 60’tan fazla geniş sandık. Depodaki sandıkların içi videoda gösterilmedi. Açılan tek geniş sandık boştu, yani depo yeni kurulmuş olabilir.",
-  "cikar": "Önce 4 spawner. Sonra sandıklar. Netherit alet veriyorlardı: Servet 3, Verimlilik 5 netherit balta ve kazma.",
-  "risk": "İkisinin de üstünde tam zırh ve elinde totem var. Tabelada “mapart yapılınca gizli çıkış yapacağız” yazıyor, yani giriş değişebilir. Kayıt 26 Aralık’tan.",
-  "spawner_not": "Sandıkların önünde yan yana 4 spawner duruyor, dördü de yanıyor. Hangi canavar oldukları seçilmiyor. Elle dizilmişler, yani doğal değil.",
-  "ss": [
-   "Sandıkların önünde yan yana 4 spawner",
-   "Turuncu depo: iki yanda sıra sıra geniş sandık",
-   "Deponun öteki ucu",
-   "FreakyEfe ve Cinar459 depoda",
-   "Dışarıdaki dev kazılmış boşluk",
-   "Yeri bulduran kayraktaşı bloklar"
-  ],
-  "spawner": true,
-  "buyukluk": "Dev",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "Peach funny moments",
-    "yer": "YouTube",
-    "tarih": "26 Aralık",
-    "dk": "39:09",
-    "url": "https://youtu.be/616CdPzgsgQ?t=2349"
-   },
-   {
-    "kanal": "Peach funny moments",
-    "yer": "YouTube",
-    "tarih": "26 Aralık",
-    "dk": "40:38",
-    "url": "https://youtu.be/616CdPzgsgQ?t=2438"
-   }
-  ]
- },
- {
   "id": "bebecinar",
   "ad": "bebececinar",
   "para": "47.3K",
@@ -2745,6 +2693,52 @@
    "Nether wart tarlası ve depo (29 Aralık)",
    "Maden etiketli sandık ve büyü köşesi (28 Aralık)",
    "Kamış tarlası ve salon (26 Aralık)"
+  ]
+ },
+ {
+  "id": "cinar459",
+  "ad": "Cinar459 (FreakyEfe ile)",
+  "para": "205.5K",
+  "x": 16004,
+  "y": -36,
+  "z": -60657,
+  "durum": "gidildi",
+  "n": 6,
+  "kisa": "4 spawner yan yana, 60’tan fazla geniş sandıklı dev depo",
+  "var": "Yan yana 4 spawner, iki yanı sandık dolu turuncu depo binası, fırın ve sandık duvarı, dev kazılmış boşluk.",
+  "sence": "",
+  "kanit": "Zemindeki kayraktaşının yönünden bulundu: 35 bloğun 35’i tuttu.",
+  "yayin": "Peach funny moments (YouTube), 26 Aralık, 39:09 ve 40:38",
+  "gun": "2026-12-26",
+  "damga": "Patladı",
+  "sonuc": "30 Aralık’ta patlatıldı.",
+  "ikon": "spawner",
+  "tur": "spawner depo",
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Peach funny moments",
+    "yer": "YouTube",
+    "tarih": "26 Aralık",
+    "dk": "39:09",
+    "url": "https://youtu.be/616CdPzgsgQ?t=2349"
+   },
+   {
+    "kanal": "Peach funny moments",
+    "yer": "YouTube",
+    "tarih": "26 Aralık",
+    "dk": "40:38",
+    "url": "https://youtu.be/616CdPzgsgQ?t=2438"
+   }
+  ],
+  "ss": [
+   "Sandıkların önünde yan yana 4 spawner",
+   "Turuncu depo: iki yanda sıra sıra geniş sandık",
+   "Deponun öteki ucu",
+   "FreakyEfe ve Cinar459 depoda",
+   "Dışarıdaki dev kazılmış boşluk",
+   "Yeri bulduran kayraktaşı bloklar"
   ]
  },
  {
