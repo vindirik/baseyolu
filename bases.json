@@ -52,6 +52,57 @@
   ]
  },
  {
+  "id": "cubzy",
+  "ad": "CubzyMC",
+  "para": "659.9K",
+  "x": 40195,
+  "y": -40,
+  "z": 41550,
+  "durum": "git",
+  "n": 5,
+  "kisa": "Y bilinmiyor (-40 geçici): Dev bambu farmı, duvar boyu geniş sandıklar, altın ve demir dolu sandık",
+  "var": "Kayraktaşına kazılmış dev salon, sıra sıra bambu farmı, duvar boyu hunili geniş sandıklar, fırınlar.",
+  "sence": "Yazan yer bambu farmının içindeki sıralardan biri. Sandıklar aynı salonun duvarında.",
+  "kanit": "Bambuların kaymasından bulundu: 17 bambunun 17’si bu yerde tuttu.",
+  "yayin": "CubzyMC (YouTube), 30 Aralık, 7:16 ve 13:08",
+  "gun": "2026-12-30",
+  "ikon": "kamis",
+  "tur": "depo farm",
+  "puan": 9,
+  "deger": "Değer",
+  "nedir": "CubzyMC’nin asıl base’i. Kayraktaşına kazılmış çok büyük bir salonun içinde sıra sıra dev bir bambu farmı var. Bir duvar boyunca hunili geniş sandıklar diziliyor.",
+  "ganimet": "Açılan bir geniş sandıkta 10 deste kadar altın ve 20 desteden fazla demir vardı. Depodaki sandıklar bambu bloğu topluyor.",
+  "cikar": "Duvar boyu geniş sandıklar, külçe dolu sandık, farmdaki yüzlerce piston ve kızıltaş. Üstünde desteyle elmas ve 3x3 kazan Shard Kazması taşıyordu.",
+  "risk": "Yanında birkaç yardımcısı var, bir de AFK hesabı duruyor. Video 30 Aralık’ta yüklendi, çekimi birkaç gün eski olabilir. Yükseklik bilinmiyor ama her yer kayraktaşı, yani derinde.",
+  "spawner_not": "Görüntülerde spawner görünmedi.",
+  "ss": [
+   "Dev bambu farmı ve salon",
+   "Duvar boyu hunili geniş sandıklar",
+   "Farmın içi",
+   "Açılan sandık: altın ve demir",
+   "Yeri bulduran bambular"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "CubzyMC",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "7:16",
+    "url": "https://youtu.be/NKs8ql-yP_Q?t=436"
+   },
+   {
+    "kanal": "CubzyMC",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "13:08",
+    "url": "https://youtu.be/NKs8ql-yP_Q?t=788"
+   }
+  ]
+ },
+ {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
