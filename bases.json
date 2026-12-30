@@ -433,6 +433,58 @@
   ]
  },
  {
+  "id": "mangraft",
+  "ad": "Mangraft067 (TrapBlade ile)",
+  "para": "165.9K",
+  "x": -26375,
+  "y": 40,
+  "z": 34986,
+  "durum": "git",
+  "n": 6,
+  "kisa": "Y bilinmiyor (40 geçici): Dev kayraktaşı salon: kamış farmı, köylü tezgâhları, arı bahçesi ve sandık duvarı",
+  "var": "Uzun camlı şeker kamışı farmı, 10’dan çok köylü tezgâhı, arı ve bal bahçesi, sandık duvarı, fırın duvarı ve aksolot havuzu var.",
+  "sence": "",
+  "kanit": "Çiçek kaymasından bulundu: arı bahçesindeki 5 çiçeğin 5’i de bu yere uydu. Çiçek az olduğu için yer kesin değil, büyük ihtimalle doğru.",
+  "yayin": "Mangraft067 (YouTube), 29 Aralık, 0:01 ve 0:25",
+  "gun": "2026-12-29",
+  "ikon": "kamis",
+  "tur": "depo koylu farm",
+  "puan": 6,
+  "deger": "Fena değil",
+  "nedir": "Mangraft067 ile TrapBlade’in birlikte yaşadığı asıl base. Kayraktaşına kazılmış dev bir salon: uzun camlı şeker kamışı farmı, 10’dan çok köylü tezgâhı, arı ve bal bahçesi, sandık duvarı, fırın duvarı ve aksolot havuzu var.",
+  "ganimet": "Açılan tek geniş sandıkta yapı malzemesi ve ıvır zıvır vardı. Sandık duvarı hiç açılmadı, içini bilmiyoruz. Büyülü kitaplar, zırhlar ve totemler ender sandığında, onlar alınamaz.",
+  "cikar": "Kitapçı ve öteki köylüler, kamış farmı ve sandık duvarı. Elmas deposu görülmedi.",
+  "risk": "Yer büyük ihtimalle doğru ama kesin değil: 5 çiçekten bulundu. Yükseklik de bilinmiyor, oraya varınca aşağı doğru aramak gerekir. İkisi de tam elmas zırhlı, üstlerinde çok totem var; kayıt 29 Aralık.",
+  "spawner_not": "Görüntülerde spawner görünmedi.",
+  "ss": [
+   "Ana salon: sandık duvarı, arı bahçesi ve kamış farmı",
+   "Köylü tezgâhları",
+   "Kamış farmı ve aksolot havuzu",
+   "Yeri bulduran çiçekler, arı bahçesinde",
+   "Açılan sandık: karışık malzeme",
+   "Fırın duvarı ve köylü bölmeleri"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Büyük ihtimalle",
+  "kaynak": [
+   {
+    "kanal": "Mangraft067",
+    "yer": "YouTube",
+    "tarih": "29 Aralık",
+    "dk": "0:01",
+    "url": "https://youtu.be/UOiOfFaQz14?t=1"
+   },
+   {
+    "kanal": "Mangraft067",
+    "yer": "YouTube",
+    "tarih": "29 Aralık",
+    "dk": "0:25",
+    "url": "https://youtu.be/UOiOfFaQz14?t=25"
+   }
+  ]
+ },
+ {
   "id": "malakaq",
   "ad": "Malakaq",
   "para": "109K",
