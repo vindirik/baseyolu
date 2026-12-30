@@ -519,6 +519,56 @@
   ]
  },
  {
+  "id": "xbwasx",
+  "ad": "xbwasx (Nether’in içinde)",
+  "para": "8.9K",
+  "x": -32816,
+  "y": 109,
+  "z": -2152,
+  "durum": "git",
+  "n": 4,
+  "kisa": "NETHER’İN İÇİNDE: X -4102 Y 109 Z -269. Dev arı farmı",
+  "var": "Netherrack salon, cam altında kovan sıraları, yüzlerce arı, kızıltaşlı toplama, sandıklar.",
+  "sence": "Bu base Nether’in içinde. Nether’de X -4102, Y 109, Z -269 noktasına git, portaldan çıkma. Üstte yazan sayı bunun üst dünya karşılığı.",
+  "kanit": "Zemindeki netherrack’ten bulundu: 53 bloğun 53’ü tuttu.",
+  "yayin": "Zarindaycr (YouTube), 30 Aralık, 2:47:48 ve 2:48:10",
+  "gun": "2026-12-30",
+  "ikon": "nether",
+  "tur": "farm depo",
+  "puan": 6,
+  "deger": "Fena değil",
+  "nedir": "Nether’in içine kurulmuş dev bir arı farmı. Netherrack’ten oyulmuş büyük salonda, cam altında sıra sıra kovanlar ve yüzlerce arı var. Şişe ve bal toplama işi kızıltaşla otomatik. Yayıncı buraya 10 üzerinden 10 verdi.",
+  "ganimet": "Açılan geniş sandıkta tek bir çiçek vardı. Yanında üst üste duran öbür sandıklar açılmadı.",
+  "cikar": "Bal ve petek stoğu, kovanlar, arılar. Elmas ya da netherit deposu görülmedi.",
+  "risk": "Base üst dünyada değil, Nether’in içinde. Sahibinin parası az, 9 bin; yanında bir arkadaşı daha vardı.",
+  "spawner_not": "Görüntülerde spawner görünmedi.",
+  "ss": [
+   "Cam altında kovan sıraları ve arılar",
+   "Farmın öbür ucu",
+   "xbwasx",
+   "Yeri bulduran zemin: çerçeveli netherrack’lerin dönüşü okundu"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Zarindaycr",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "2:47:48",
+    "url": "https://youtu.be/7Ceec-makP8?t=10068"
+   },
+   {
+    "kanal": "Zarindaycr",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "2:48:10",
+    "url": "https://youtu.be/7Ceec-makP8?t=10090"
+   }
+  ]
+ },
+ {
   "id": "irelixna",
   "ad": "irelixna",
   "para": "209.6K",
@@ -1413,7 +1463,7 @@
   "y": 49,
   "z": 2231,
   "durum": "gitme",
-  "n": 6,
+  "n": 4,
   "kisa": "Dev kumtaşı salon, karpuz tarlası, onlarca köylü, iskelet spawner'ı",
   "var": "Çok büyük kumtaşı salon: pistonlu karpuz ve balkabağı tarlası, vagonlu toplama, onlarca çiftçi, iksirci ve kütüphaneci köylü, çift sandık duvarları, kitaplık, örs, yüksek fırınlar, su asansörü. Duvarda kumtaşıyla gizlenmiş kısa tünelin ucunda iskelet spawner'ı var.",
   "sence": "Sahibi 27 Aralık gecesi sökmeye başladı: fenerin zümrüt bloklarını ve tarlanın pistonlarını aldı, bir spawner'ı ender sandığına koydu. Köylüler ve birkaç sandık kalmış olabilir, bu tahmin. Daha önce burada 2.300 kadar zümrüt ve 40 kadar büyülü kitap görülmüştü.",
@@ -1432,9 +1482,7 @@
    "Karpuz tarlası ve köylüler",
    "İskelet spawner'ının menüsü",
    "Zümrüt sandığı: 37 yığın kadar",
-   "Büyülü kitap sandığı",
-   "Salon, sandık duvarı ve kitaplık",
-   "İksirci köylü koridoru, koordinat burası"
+   "Büyülü kitap sandığı"
   ],
   "spawner": false,
   "buyukluk": "Dev",
@@ -1457,7 +1505,7 @@
   "y": -15,
   "z": -74324,
   "durum": "gitme",
-  "n": 5,
+  "n": 4,
   "kisa": "Yer altında küçük oda: sniffer, çiçek koleksiyonu, iki sandık",
   "var": "Kırık kayraktaşı oda, sniffer, çerçeveli çiçek koleksiyonu, iki geniş sandık, iki fırın.",
   "sence": "İki geniş sandık var, ikisi de videoda açıldı: çiçekler, yapı malzemesi, bir elmas miğfer, 8 altın külçe, 1 zümrüt. Asıl eşyaları ender sandığında, o alınamaz.",
@@ -1476,8 +1524,7 @@
    "Sniffer’ın durduğu oda, sandıklar ve fırınlar",
    "Çerçeveli çiçek koleksiyonu",
    "Çiçek bahçesi",
-   "Açılan sandık: çoğu çiçek",
-   "Yeri bulduran toprak bloklar"
+   "Açılan sandık: çoğu çiçek"
   ],
   "spawner": false,
   "buyukluk": "Küçük",
@@ -1905,7 +1952,7 @@
   "y": 30,
   "z": 26295,
   "durum": "gitme",
-  "n": 6,
+  "n": 4,
   "kisa": "Köylü dükkânlı, büyü odalı, portallı düzenli taş base",
   "var": "Geniş bir taş salon ve ona açılan odalar: iki yanı köylü dolu bir ticaret koridoru, kitaplıklı büyü odası, fırın duvarı ve Nether portalı. Fırınların yanındaki büyük sandıklar açıldı, biri ağzına kadar doluydu. Çerçevelerde büyülü elmas zırh asılı.",
   "sence": "Açılan büyük sandığın çoğu taştı, sahibinin parası da az.",
@@ -1923,9 +1970,7 @@
    "Ana salon; sağda sandıklar ve fırınlar, arkada portal",
    "Yan yana dizili köylüler ve iş masaları",
    "savasci7685 fırınların ve üst üste iki sandığın önünde",
-   "Açılan büyük sandık: dolu ama çoğu taş, biraz lapis ve kazma",
-   "Salonun öbür ucu; önde eşya çerçevesi, arkada fırınlar",
-   "Köşedeki Nether portalı"
+   "Açılan büyük sandık: dolu ama çoğu taş, biraz lapis ve kazma"
   ],
   "spawner": false,
   "buyukluk": "Orta",
