@@ -362,6 +362,58 @@
   ]
  },
  {
+  "id": "karanez",
+  "ad": "karanez",
+  "para": "90.8K",
+  "x": 23105,
+  "y": 40,
+  "z": 67801,
+  "durum": "git",
+  "n": 6,
+  "kisa": "Y bilinmiyor (40 geçici): Pistonlu ve gözlemcili kamış farmı, kamış tarlası, sandık duvarı",
+  "var": "Camlı otomatik şeker kamışı farmı, ayrı kamış tarlası, çerçeveli sandık duvarı, fırın, örs, üretim masası.",
+  "sence": "Yazan yer salonun ortası. Yükseklik bilinmiyor.",
+  "kanit": "Tavandaki kükürt dikitlerinin kaymasından bulundu: 13 dikitin 13’ü bu yerde tuttu. Bütün haritada bu dizilişe uyan başka yer çıkmadı.",
+  "yayin": "UmutWein (YouTube), 30 Aralık, 1:10:14 ve 1:13:23",
+  "gun": "2026-12-30",
+  "ikon": "kamis",
+  "tur": "farm depo",
+  "puan": 6,
+  "deger": "Fena değil",
+  "nedir": "karanez’in base’i. Huş ve akasya tahtasından satranç desenli uzun bir salon: bir yanda camın arkasında pistonlu ve gözlemcili şeker kamışı farmı, dipte ayrı bir kamış tarlası, girişte çerçeveli sandık duvarı var. Kapının arkasındaki merdiven başka bir yere iniyor ya da çıkıyor, orası gezilmedi.",
+  "ganimet": "Üç sandık açıldı: birinde 5 zümrüt, huni ve inşaat blokları, birinde 8 deste odun, birinde büyü masası, 55 deri ve 2 fırın vardı. Öbür sandıklar açılmadı.",
+  "cikar": "karanez’in üstünde süslemeli elmas zırh vardı. Otomatik kamış farmının pistonları, gözlemcileri ve hunileri, bir de büyü masası ve örs.",
+  "risk": "Açılan sandıklar zengin değildi, netherit görülmedi. Base 30 Aralık 21:15 civarında UmutWein’in yayınında gösterildi, başkası da bulabilir. Yükseklik bilinmiyor, oraya varınca aşağı doğru aramak gerekir.",
+  "spawner_not": "Görüntülerde spawner görünmedi.",
+  "ss": [
+   "Salon: sağda pistonlu kamış farmı, dipte kamış tarlası",
+   "Farm ve giriş kapısı, sağda sandık duvarı",
+   "Girişten sandıklar, fırın ve örs",
+   "Açılan sandık: zümrüt, huni, inşaat blokları",
+   "Açılan sandık: büyü masası ve 55 deri",
+   "Yeri bulduran tavan: sarkan kükürt dikitleri"
+  ],
+  "spawner": false,
+  "buyukluk": "Orta",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "UmutWein",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "1:10:14",
+    "url": "https://youtu.be/LoBMBy_Y77M?t=4214"
+   },
+   {
+    "kanal": "UmutWein",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "1:13:23",
+    "url": "https://youtu.be/LoBMBy_Y77M?t=4403"
+   }
+  ]
+ },
+ {
   "id": "irelixna",
   "ad": "irelixna",
   "para": "209.6K",
@@ -2696,7 +2748,7 @@
   "y": -12,
   "z": -40973,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "Ametist kaplı dev sandık koridoru, büyülü elmas zırhlar",
   "var": "İki yanı çerçeveli çift sandık dolu ametist-kuvars koridor, yanında fırın salonu, ender sandığı, örs.",
   "sence": "",
@@ -2729,8 +2781,7 @@
    "Depo koridoru: iki yanı çerçeveli sandık",
    "Açılan sandıklardan biri: lapis ve bakır",
    "Üç sıra çift sandık",
-   "Yanındaki fırın salonu",
-   "Yeri bulduran zemin: kayraktaşının yönleri okundu"
+   "Yanındaki fırın salonu"
   ]
  },
  {
@@ -2828,7 +2879,7 @@
   "y": -57,
   "z": -26108,
   "durum": "gidildi",
-  "n": 8,
+  "n": 4,
   "kisa": "Mavi salon, gizli odasında inek spawner’ı",
   "var": "Mavi beton duvarlı, kum zeminli geniş salon. Batı duvarının arkasında gizli oda: iki sıra fırın, iki çift sandık, ender sandığı ve zemine gömülü inek spawner’ı.",
   "sence": "",
@@ -2875,11 +2926,7 @@
    "Mavi salonun geneli",
    "Salondaki sandıklar ve fırın",
    "Duvarın arkasındaki gizli odanın girişi",
-   "Gizli oda: INeilas ve SiracMelik",
-   "Gizli odadaki sandık: elmas zırh ve aletler",
-   "Gizli odanın zeminindeki inek spawner’ı (29 Aralık)",
-   "Spawner menüsü: 28 Ocak 2027’ye kadar geçerli",
-   "Aynı sandık bir gün sonra: zırhlar yerinde"
+   "Gizli oda: INeilas ve SiracMelik"
   ]
  },
  {
@@ -3134,7 +3181,7 @@
   "y": -58,
   "z": 55453,
   "durum": "gidildi",
-  "n": 6,
+  "n": 4,
   "kisa": "Etiketli depo odası ve dev bambu farmı",
   "var": "Ham kayraktaşı içinde depo odası: iki sıra etiketli büyük sandık duvarı, fırınlar, ender sandığı, iksir standları, yatak. Güney kapısından dev otomatik bambu farmına çıkılıyor.",
   "sence": "",
@@ -3167,9 +3214,7 @@
    "Depo odası: sandık duvarı, fırınlar ve yatak",
    "Etiketli iki sıra büyük sandık",
    "Sandıkta elmas zırhlar, aletler ve büyülü kitaplar",
-   "Sandıkta elmas bloğu, 19 elmas ve elmas set",
-   "Bambu farmının üst katı",
-   "Farm salonunun alt katı ve .Muratgxx"
+   "Sandıkta elmas bloğu, 19 elmas ve elmas set"
   ]
  },
  {
