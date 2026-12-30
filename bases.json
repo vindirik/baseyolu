@@ -51,58 +51,6 @@
   ]
  },
  {
-  "id": "tammat",
-  "ad": "Tam_maT",
-  "para": "159.1K",
-  "x": -675,
-  "y": 32,
-  "z": -48546,
-  "durum": "git",
-  "n": 6,
-  "kisa": "En az 5 spawner, dev salon, uzun sandık duvarı",
-  "var": "Taşa oyulmuş dev salon, iki yüzlü sandık duvarı, spawner odası, ender sandığı, ikinci boş salon.",
-  "sence": "Yazan yer sandık duvarının yanındaki salon zemini. Spawner odası aynı salona açılıyor.",
-  "kanit": "Zemindeki taşlardan bulundu: 139 taşın 139’u tuttu.",
-  "yayin": "Zarindaycr (YouTube), 30 Aralık, 1:51:39 ve 2:13:53",
-  "gun": "2026-12-30",
-  "ikon": "spawner",
-  "tur": "spawner depo",
-  "puan": 9,
-  "deger": "Değer",
-  "nedir": "Tam_maT’ın depo base’i. Taşın içine açılmış dev bir salon, ortada iki yüzlü uzun sandık duvarı var. Sandıkların önündeki çerçevelerde zümrüt, elmas, netherit gibi eşyalar asılı. Yan odada spawner’lar duruyor, uzun bir tünelle ikinci boş salona geçiliyor.",
-  "ganimet": "Sandıkların içi yayında açılmadı, ne kadar dolu olduğunu bilmiyoruz. Çerçevelerde zümrüt, elmas ve netherit asılı.",
-  "cikar": "En az 5 spawner, onlarca büyük sandık, ender sandığı.",
-  "risk": "Adam aktif, boyalı tam zırh giyiyor. Yayıncıya hediye dağıtmak için kendisi çağırdı, base’i başkaları da görmüş olabilir.",
-  "spawner_not": "Salonun yanındaki odada üst üste ve yan yana en az 5 spawner sayılıyor. Oyunun gerçek spawner kafesi olduğu dokusundan doğrulandı.",
-  "ss": [
-   "Sandık duvarı ve dev salon",
-   "Yan odadaki spawner’lar, yanda Tam_maT",
-   "Sandıkların arası, çerçevelerde elmas ve netherit",
-   "Salonda Tam_maT",
-   "Arkadaki kapıdan spawner odası görünüyor",
-   "Yeri bulduran zemin: çerçeveli taşların dönüşü okundu"
-  ],
-  "spawner": true,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "Zarindaycr",
-    "yer": "YouTube",
-    "tarih": "30 Aralık",
-    "dk": "1:51:39",
-    "url": "https://youtu.be/7Ceec-makP8?t=6699"
-   },
-   {
-    "kanal": "Zarindaycr",
-    "yer": "YouTube",
-    "tarih": "30 Aralık",
-    "dk": "2:13:53",
-    "url": "https://youtu.be/7Ceec-makP8?t=8033"
-   }
-  ]
- },
- {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -2864,6 +2812,52 @@
    "Zemindeki fıçı: 27 büyülü kitap",
    "Fıçı duvarı ve sahibi",
    "Alt salon: YurtSev3r ve köylü kürsüsü"
+  ]
+ },
+ {
+  "id": "tammat",
+  "ad": "Tam_maT",
+  "para": "159.1K",
+  "x": -675,
+  "y": 32,
+  "z": -48546,
+  "durum": "gidildi",
+  "n": 6,
+  "kisa": "En az 5 spawner, dev salon, uzun sandık duvarı",
+  "var": "Taşa oyulmuş dev salon, iki yüzlü sandık duvarı, spawner odası, ender sandığı, ikinci boş salon.",
+  "sence": "",
+  "kanit": "Zemindeki taşlardan bulundu: 139 taşın 139’u tuttu.",
+  "yayin": "Zarindaycr (YouTube), 30 Aralık, 1:51:39 ve 2:13:53",
+  "gun": "2026-12-30",
+  "damga": "Patladı",
+  "sonuc": "30 Aralık’ta patlatıldı.",
+  "ikon": "spawner",
+  "tur": "spawner depo",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Zarindaycr",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "1:51:39",
+    "url": "https://youtu.be/7Ceec-makP8?t=6699"
+   },
+   {
+    "kanal": "Zarindaycr",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "2:13:53",
+    "url": "https://youtu.be/7Ceec-makP8?t=8033"
+   }
+  ],
+  "ss": [
+   "Sandık duvarı ve dev salon",
+   "Yan odadaki spawner’lar, yanda Tam_maT",
+   "Sandıkların arası, çerçevelerde elmas ve netherit",
+   "Salonda Tam_maT",
+   "Arkadaki kapıdan spawner odası görünüyor",
+   "Yeri bulduran zemin: çerçeveli taşların dönüşü okundu"
   ]
  },
  {
