@@ -2316,7 +2316,7 @@
   "y": -22,
   "z": 68177,
   "durum": "gidildi",
-  "n": 8,
+  "n": 5,
   "kisa": "Lavlı dev salon, 60 kadar sandık, 2 domuz spawner'ı",
   "var": "Damalı zeminli, yaklaşık 22x26 büyük salon. İki yanda aralarından lav akan sandık duvarları, bitişik beyaz odada fırın duvarı, fıçılar, örs ve 2 domuz spawner'ı.",
   "sence": "",
@@ -2344,10 +2344,7 @@
    "Salona öbür uçtan bakış",
    "Beyaz oda: fırın duvarı, fıçılar, örs ve ender sandığı",
    "Köşedeki domuz spawner'ı",
-   "Açılan normal sandık: 9 büyülü kitap",
-   "28 Aralık: salon hâlâ sağlam",
-   "28 Aralık: açılan sandık, karışık blok ve eşya",
-   "27 Aralık: köşede yan yana iki domuz spawner'ı"
+   "Açılan normal sandık: 9 büyülü kitap"
   ]
  },
  {
@@ -2693,7 +2690,7 @@
   "y": 17,
   "z": -42689,
   "durum": "gidildi",
-  "n": 7,
+  "n": 6,
   "kisa": "Domuz spawner'lı köylü ve kamış salonu",
   "var": "Oyuncunun koyduğu domuz spawner'ı, camlı pistonlu kamış farmı, köylü ticaret koridoru, en az 6 çift sandık.",
   "sence": "",
@@ -2721,8 +2718,7 @@
    "Köşedeki üst üste çift sandıklar",
    "Solda domuz spawner'ı, sağda köylüler",
    "Açılan sandık: 64 zümrüt, 8 elmas, elmas zırh parçaları",
-   "Açılan sandık: 30 elmas (alttaki Envanter yayıncının)",
-   "Domuz spawner'ının menüsü"
+   "Açılan sandık: 30 elmas (alttaki Envanter yayıncının)"
   ]
  },
  {
@@ -2772,7 +2768,7 @@
   "y": 86,
   "z": -5220,
   "durum": "gidildi",
-  "n": 7,
+  "n": 6,
   "kisa": "Zombi piglin spawner'lı dev mağara, sahibi boşaltıyor olabilir",
   "var": "Kocaman bir mağara salonu, tünelle bağlı taş depo odası, uzun fırın dizisi, büyü masası ve kitaplıklar, Nether portalı. Portalın arkasında kamış ve nether wart farmı, zombi piglin spawner'ı.",
   "sence": "",
@@ -2791,8 +2787,7 @@
    "Depo odası: yatak, çalışma masası, arkada büyü masası ve kitaplıklar",
    "Uzun fırın dizisi, demirci masası ve sandıklar",
    "Açılan çift sandık: kamış, kitap, kızıltaş",
-   "Zombi piglin spawner'ı, üstünde nether wart",
-   "Farmda kalan spawner; söktükleri alttaki çubukta"
+   "Zombi piglin spawner'ı, üstünde nether wart"
   ]
  },
  {
