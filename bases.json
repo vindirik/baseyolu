@@ -210,57 +210,6 @@
   ]
  },
  {
-  "id": "gutsv4b",
-  "ad": "gutsv4 (eski base)",
-  "para": "154.5K",
-  "x": -8276,
-  "y": 45,
-  "z": 7393,
-  "durum": "git",
-  "n": 5,
-  "kisa": "Kat kat otomatik kamış farmı, yumru farmı, sandıkta 22 deste yumru bloğu",
-  "var": "Taşa kazılmış yüksek salon, duvar boyu otomatik kamış katları, su kanallı yumru farmı, sandık katları, fırın duvarı.",
-  "sence": "Yazan yer taş duvarın dibindeki çıkıntı. Farmlar ve sandıklar aynı salonda, hemen önünde.",
-  "kanit": "Duvardaki ve tavandaki taşlardan bulundu: 74 bloğun 74’ü tuttu.",
-  "yayin": "hyperte-fan (Kick), 30 Aralık, 17:09 ve 24:01",
-  "gun": "2026-12-30",
-  "ikon": "kamis",
-  "tur": "farm depo",
-  "puan": 7,
-  "deger": "Değer",
-  "nedir": "gutsv4’ün eski ama hâlâ kullandığı base’i. Taşa kazılmış yüksek bir salonun bir duvarı kat kat otomatik şeker kamışı farmı. Ortada su kanallı büyük bir cehennem yumrusu farmı var. “Gece bunu da AFK bırakıyorum” diyor.",
-  "ganimet": "Bir geniş sandıkta 22 deste yumru bloğu vardı. Başka bir sandıkta elmas aletler, elmas botlar ve kızıltaş duruyordu. Yanında sandık katları ve fırın duvarı var.",
-  "cikar": "Sandıktaki yumru blokları, kamış farmındaki onlarca piston ve gözlemci, sandık katları, 20’den fazla fırın.",
-  "risk": "Gece burada AFK durabildiğini kendisi yazıyor. Görüntü 30 Aralık saat 16.24-16.31 arasından, yani çok taze.",
-  "spawner_not": "Görüntülerde spawner görünmedi.",
-  "ss": [
-   "Salon: solda kamış katları, ortada su kanallı farm",
-   "Duvar boyu otomatik kamış farmı",
-   "Fırın duvarı ve gutsv4",
-   "Açılan sandık: 22 deste yumru bloğu",
-   "Yeri bulduran taş duvar"
-  ],
-  "spawner": false,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "hyperte-fan",
-    "yer": "Kick",
-    "tarih": "30 Aralık",
-    "dk": "17:09",
-    "url": "https://kick.com/hyperte-fan/videos/01a2c70f-d7d0-7c15-9779-19fe348cfd06?t=1029"
-   },
-   {
-    "kanal": "hyperte-fan",
-    "yer": "Kick",
-    "tarih": "30 Aralık",
-    "dk": "24:01",
-    "url": "https://kick.com/hyperte-fan/videos/01a2c70f-d7d0-7c15-9779-19fe348cfd06?t=1441"
-   }
-  ]
- },
- {
   "id": "lorescantwinish",
   "ad": "LoresCantWinish ve IamNazz",
   "para": "7–31K",
@@ -2730,6 +2679,51 @@
    "Zemindeki fıçı: 27 büyülü kitap",
    "Fıçı duvarı ve sahibi",
    "Alt salon: YurtSev3r ve köylü kürsüsü"
+  ]
+ },
+ {
+  "id": "gutsv4b",
+  "ad": "gutsv4 (eski base)",
+  "para": "154.5K",
+  "x": -8276,
+  "y": 45,
+  "z": 7393,
+  "durum": "gidildi",
+  "n": 5,
+  "kisa": "Kat kat otomatik kamış farmı, yumru farmı, sandıkta 22 deste yumru bloğu",
+  "var": "Taşa kazılmış yüksek salon, duvar boyu otomatik kamış katları, su kanallı yumru farmı, sandık katları, fırın duvarı.",
+  "sence": "",
+  "kanit": "Duvardaki ve tavandaki taşlardan bulundu: 74 bloğun 74’ü tuttu.",
+  "yayin": "hyperte-fan (Kick), 30 Aralık, 17:09 ve 24:01",
+  "gun": "2026-12-30",
+  "damga": "Patladı",
+  "sonuc": "30 Aralık’ta patlatıldı.",
+  "ikon": "kamis",
+  "tur": "farm depo",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "hyperte-fan",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "17:09",
+    "url": "https://kick.com/hyperte-fan/videos/01a2c70f-d7d0-7c15-9779-19fe348cfd06?t=1029"
+   },
+   {
+    "kanal": "hyperte-fan",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "24:01",
+    "url": "https://kick.com/hyperte-fan/videos/01a2c70f-d7d0-7c15-9779-19fe348cfd06?t=1441"
+   }
+  ],
+  "ss": [
+   "Salon: solda kamış katları, ortada su kanallı farm",
+   "Duvar boyu otomatik kamış farmı",
+   "Fırın duvarı ve gutsv4",
+   "Açılan sandık: 22 deste yumru bloğu",
+   "Yeri bulduran taş duvar"
   ]
  },
  {
