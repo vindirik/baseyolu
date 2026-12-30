@@ -485,6 +485,56 @@
   ]
  },
  {
+  "id": "kingobey1",
+  "ad": "kingobey1 (MrsLucky0_0 ile)",
+  "para": "4.2K",
+  "x": 23870,
+  "y": -54,
+  "z": -52786,
+  "durum": "git",
+  "n": 4,
+  "kisa": "Beyaz salon, 20 kadar geniş sandık, dev şeker kamışı tarlası",
+  "var": "Beyaz ana salon, 20 kadar geniş sandık, fırınlar, dev kamış tarlası, kakao duvarı, kabak ve ekin tarlası.",
+  "sence": "Yazan yer kamış tarlasının yanındaki kumlu alan. Sandıklı salon aynı katta, tarlanın öbür yanında.",
+  "kanit": "Zemindeki kayraktaşının yönünden bulundu: 31 bloğun 31’i tuttu.",
+  "yayin": "Peach funny moments (YouTube), 26 Aralık, 1:10:46 ve 1:12:32",
+  "gun": "2026-12-26",
+  "ikon": "kamis",
+  "tur": "depo farm",
+  "puan": 6,
+  "deger": "Fena değil",
+  "nedir": "kingobey1 ile MrsLucky0_0’ın yaşadığı base. Kayraktaşı derinliğinde beyaz bir ana salon, yanında dev şeker kamışı tarlası, kakao duvarı, kabak ve ekin tarlası var.",
+  "ganimet": "Salonun duvarı boyunca 20 kadar geniş sandık var ama hiçbiri açılmadı. Yalnız ender sandığı açıldı, onu alamazsın.",
+  "cikar": "20 kadar geniş sandık ve üstlerindeki elmas setler. İçleri görülmediği için garanti değil.",
+  "risk": "İkisi de tam elmas. Tabelalarda birkaç oyuncunun adı var, yani kalabalık bir ekip olabilir. Kayıt 26 Aralık’tan.",
+  "spawner_not": "Görüntülerde spawner görünmedi.",
+  "ss": [
+   "Beyaz ana salon: sandıklar ve ender sandığı",
+   "Kumlu alan ve arkada kamış tarlası",
+   "Ekin ve kabak tarlası",
+   "Yeri bulduran kayraktaşı bloklar"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Peach funny moments",
+    "yer": "YouTube",
+    "tarih": "26 Aralık",
+    "dk": "1:10:46",
+    "url": "https://youtu.be/616CdPzgsgQ?t=4246"
+   },
+   {
+    "kanal": "Peach funny moments",
+    "yer": "YouTube",
+    "tarih": "26 Aralık",
+    "dk": "1:12:32",
+    "url": "https://youtu.be/616CdPzgsgQ?t=4352"
+   }
+  ]
+ },
+ {
   "id": "cakici",
   "ad": "cakiciyusuf1903 (nawi10izbest ile)",
   "para": "141K",
