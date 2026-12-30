@@ -320,58 +320,6 @@
   ]
  },
  {
-  "id": "muratgxx",
-  "ad": ".Muratgxx",
-  "para": "11.2K",
-  "x": -58213,
-  "y": -58,
-  "z": 55453,
-  "durum": "git",
-  "n": 6,
-  "kisa": "Etiketli depo odası ve dev bambu farmı",
-  "var": "Ham kayraktaşı içinde depo odası: iki sıra etiketli büyük sandık duvarı, fırınlar, ender sandığı, iksir standları, yatak. Güney kapısından dev otomatik bambu farmına çıkılıyor.",
-  "sence": "Yaşanan, düzenli bir base. Koordinat depo odasının içi, güney kapısının yanı; sandık duvarı odanın doğusunda.",
-  "kanit": "93 bloğun hepsi tuttu: 46 blokla arandı, ayrılan 47'si de tuttu. Rastgele 20 bin yerde en çok 53'ü tutuyor. Odanın başka dakikada okunan 165 bloğu da, farm salonunda okunan 22 blok da hatasız tuttu.",
-  "yayin": "eypxvl (Kick), 29 Aralık 21:42 kaydı, 2:33:40-2:37:20",
-  "ikon": "sandik",
-  "tur": "depo farm",
-  "gun": "2026-12-30",
-  "puan": 7,
-  "deger": "Değer",
-  "nedir": ".Muratgxx’in yaşadığı base. Ham kayraktaşının içine kazılmış düzenli bir depo odası ve hemen yanında çok katlı, gözlemcili ve pistonlu dev bambu farmı var. Bambular huniyle toplanıp kendiliğinden bambu bloğuna çevriliyor.",
-  "ganimet": "Bir sandıkta 1 elmas bloğu, 19 elmas ve tam elmas set duruyordu; setin göğüslüğü, miğferi, pantolonu ve botu Koruma IV ve Onarım’lı. Başka bir sandıkta 4 elmas göğüslük, 2 elmas miğfer, 10 kadar elmas alet ve kılıç, 3 büyülü kitap ve 8 obsidyen vardı. Ayrıca 2 altın elma ve bir netherit yükseltme şablonu görüldü.",
-  "cikar": "Koruma IV elmas set, 4 elmas göğüslük, 10 kadar elmas alet, 1 elmas bloğu ve 19 elmas.",
-  "risk": "30 Aralık 00:15’te sahibi içerideydi. EyupBJK de base’i gezdi, yani yeri bilen başkası var.",
-  "spawner_not": "Görüntülerde spawner görünmedi.",
-  "ss": [
-   "Depo odası: sandık duvarı, fırınlar ve yatak",
-   "Etiketli iki sıra büyük sandık",
-   "Sandıkta elmas zırhlar, aletler ve büyülü kitaplar",
-   "Sandıkta elmas bloğu, 19 elmas ve elmas set",
-   "Bambu farmının üst katı",
-   "Farm salonunun alt katı ve .Muratgxx"
-  ],
-  "spawner": false,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "eypxvl",
-    "yer": "Kick",
-    "tarih": "29 Aralık",
-    "dk": "2:33:40",
-    "url": "https://kick.com/eypxvl/videos/01a2c31c-8178-76f9-be3c-7b343704bcb7?t=9220"
-   },
-   {
-    "kanal": "eypxvl",
-    "yer": "Kick",
-    "tarih": "29 Aralık",
-    "dk": "2:37:20",
-    "url": "https://kick.com/eypxvl/videos/01a2c31c-8178-76f9-be3c-7b343704bcb7?t=9440"
-   }
-  ]
- },
- {
   "id": "cr7furki",
   "ad": "cr7furki",
   "para": "202.4K",
@@ -3188,6 +3136,52 @@
    "6x3 sandık duvarı ve fırınlar",
    "Geçitteki elmas zırhlı arkadaşı, solda domuz spawner'ı",
    "Domuz spawner'ı yakından"
+  ]
+ },
+ {
+  "id": "muratgxx",
+  "ad": ".Muratgxx",
+  "para": "11.2K",
+  "x": -58213,
+  "y": -58,
+  "z": 55453,
+  "durum": "gidildi",
+  "n": 6,
+  "kisa": "Etiketli depo odası ve dev bambu farmı",
+  "var": "Ham kayraktaşı içinde depo odası: iki sıra etiketli büyük sandık duvarı, fırınlar, ender sandığı, iksir standları, yatak. Güney kapısından dev otomatik bambu farmına çıkılıyor.",
+  "sence": "",
+  "kanit": "93 bloğun hepsi tuttu: 46 blokla arandı, ayrılan 47'si de tuttu. Rastgele 20 bin yerde en çok 53'ü tutuyor. Odanın başka dakikada okunan 165 bloğu da, farm salonunda okunan 22 blok da hatasız tuttu.",
+  "yayin": "eypxvl (Kick), 29 Aralık 21:42 kaydı, 2:33:40-2:37:20",
+  "damga": "Gidildi",
+  "sonuc": "30 Aralık’ta gidildi.",
+  "ikon": "sandik",
+  "tur": "depo farm",
+  "gun": "2026-12-30",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "eypxvl",
+    "yer": "Kick",
+    "tarih": "29 Aralık",
+    "dk": "2:33:40",
+    "url": "https://kick.com/eypxvl/videos/01a2c31c-8178-76f9-be3c-7b343704bcb7?t=9220"
+   },
+   {
+    "kanal": "eypxvl",
+    "yer": "Kick",
+    "tarih": "29 Aralık",
+    "dk": "2:37:20",
+    "url": "https://kick.com/eypxvl/videos/01a2c31c-8178-76f9-be3c-7b343704bcb7?t=9440"
+   }
+  ],
+  "ss": [
+   "Depo odası: sandık duvarı, fırınlar ve yatak",
+   "Etiketli iki sıra büyük sandık",
+   "Sandıkta elmas zırhlar, aletler ve büyülü kitaplar",
+   "Sandıkta elmas bloğu, 19 elmas ve elmas set",
+   "Bambu farmının üst katı",
+   "Farm salonunun alt katı ve .Muratgxx"
   ]
  },
  {
