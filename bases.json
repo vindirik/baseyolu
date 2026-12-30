@@ -1,56 +1,5 @@
 [
  {
-  "id": "bebecinar",
-  "ad": "bebececinar",
-  "para": "47.3K",
-  "x": 45809,
-  "y": -12,
-  "z": 45521,
-  "durum": "git",
-  "n": 5,
-  "kisa": "En az 5 domuz spawner’ı, kasap köylüler, 45 deste domuz eti",
-  "var": "Kayraktaşına oyulmuş büyük salon, spawner sırası, kasap köylüler, uzun sandık sıraları, dumanlıklar.",
-  "sence": "Yazan yer salonun tavanına yakın bir oyuk. Köylüler, sandıklar ve spawner’lar aynı salonda, biraz aşağıda.",
-  "kanit": "Tavandaki kayraktaşından bulundu: 49 bloğun 49’u tuttu.",
-  "yayin": "hyperte-fan (Kick), 30 Aralık, 55:34 ve 1:18:28",
-  "gun": "2026-12-30",
-  "ikon": "spawner",
-  "tur": "spawner depo",
-  "puan": 9,
-  "deger": "Değer",
-  "nedir": "hyperte-fan’ın yayında oynadığı kendi ana base’i. Kayraktaşına oyulmuş kocaman bir salon. İki yanda kasap köylüler ve üstlerinde sandık sıraları var, domuz spawner’ları köylülerin hemen önünde. Eti köylülere satıp zümrüt yapıyor.",
-  "ganimet": "Bir geniş sandıkta 45 deste çiğ domuz eti vardı. Üstünde 4 desteye yakın zümrüt taşıyordu. Başka bir sandıkta da 2 deste zümrüt ve kızıltaş duruyordu.",
-  "cikar": "En az 5 domuz spawner’ı, 1 iskelet spawner’ı, 45 deste domuz eti, zümrütler, uzun sandık sıraları, dumanlıklar.",
-  "risk": "Kendisi aktif, görüntü 30 Aralık saat 17 civarından, yani çok taze.",
-  "spawner_not": "Köylü duvarının önünde, dumanlıkların arasında en az 5 domuz spawner’ı sayılıyor. Yayının sonunda ihaleden bir iskelet spawner’ı da alıp aynı sıraya koydu.",
-  "ss": [
-   "Ana salon",
-   "Yakından: dumanlıkların arasında spawner sırası",
-   "Kasap köylüler ve üstlerindeki sandıklar",
-   "Açılan sandık: 45 deste çiğ domuz eti",
-   "Yeri bulduran kayraktaşı tavan"
-  ],
-  "spawner": true,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "hyperte-fan",
-    "yer": "Kick",
-    "tarih": "30 Aralık",
-    "dk": "55:34",
-    "url": "https://kick.com/hyperte-fan/videos/01a2c70f-d7d0-7c15-9779-19fe348cfd06?t=3334"
-   },
-   {
-    "kanal": "hyperte-fan",
-    "yer": "Kick",
-    "tarih": "30 Aralık",
-    "dk": "1:18:28",
-    "url": "https://kick.com/hyperte-fan/videos/01a2c70f-d7d0-7c15-9779-19fe348cfd06?t=4708"
-   }
-  ]
- },
- {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -2812,6 +2761,51 @@
    "Zemindeki fıçı: 27 büyülü kitap",
    "Fıçı duvarı ve sahibi",
    "Alt salon: YurtSev3r ve köylü kürsüsü"
+  ]
+ },
+ {
+  "id": "bebecinar",
+  "ad": "bebececinar",
+  "para": "47.3K",
+  "x": 45809,
+  "y": -12,
+  "z": 45521,
+  "durum": "gidildi",
+  "n": 5,
+  "kisa": "En az 5 domuz spawner’ı, kasap köylüler, 45 deste domuz eti",
+  "var": "Kayraktaşına oyulmuş büyük salon, spawner sırası, kasap köylüler, uzun sandık sıraları, dumanlıklar.",
+  "sence": "",
+  "kanit": "Tavandaki kayraktaşından bulundu: 49 bloğun 49’u tuttu.",
+  "yayin": "hyperte-fan (Kick), 30 Aralık, 55:34 ve 1:18:28",
+  "gun": "2026-12-30",
+  "damga": "Patladı",
+  "sonuc": "30 Aralık’ta patlatıldı.",
+  "ikon": "spawner",
+  "tur": "spawner depo",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "hyperte-fan",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "55:34",
+    "url": "https://kick.com/hyperte-fan/videos/01a2c70f-d7d0-7c15-9779-19fe348cfd06?t=3334"
+   },
+   {
+    "kanal": "hyperte-fan",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "1:18:28",
+    "url": "https://kick.com/hyperte-fan/videos/01a2c70f-d7d0-7c15-9779-19fe348cfd06?t=4708"
+   }
+  ],
+  "ss": [
+   "Ana salon",
+   "Yakından: dumanlıkların arasında spawner sırası",
+   "Kasap köylüler ve üstlerindeki sandıklar",
+   "Açılan sandık: 45 deste çiğ domuz eti",
+   "Yeri bulduran kayraktaşı tavan"
   ]
  },
  {
