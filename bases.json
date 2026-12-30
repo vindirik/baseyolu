@@ -517,57 +517,6 @@
   ]
  },
  {
-  "id": "ali3842",
-  "ad": "ali3842",
-  "para": "29.1K",
-  "x": -66667,
-  "y": 13,
-  "z": 43143,
-  "durum": "git",
-  "n": 5,
-  "kisa": "Dev şeker kamışı tarlası, buğday ve bambu farmı",
-  "var": "Şeker kamışı tarlası, kızıltaşlı buğday tarlası, gözlemcili bambu farmı, hunili sandıklar.",
-  "sence": "Yazan yer kamış tarlasının yanındaki koridor.",
-  "kanit": "Zemindeki taşlardan bulundu: 46 taşın 46’sı tuttu.",
-  "yayin": "Zarindaycr (YouTube), 30 Aralık, 1:20:15 ve 1:21:40",
-  "gun": "2026-12-30",
-  "ikon": "kamis",
-  "tur": "farm",
-  "puan": 6,
-  "deger": "Fena değil",
-  "nedir": "ali3842’nin farm base’i. Cam arkasında kocaman bir şeker kamışı tarlası, yanında kızıltaşlı buğday tarlası ve gözlemcili bambu farmı var. Ürünler hunilerle sandıklara akıyor.",
-  "ganimet": "Hunilerin altında iki sıra toplama sandığı var. İçleri yayında açılmadı.",
-  "cikar": "Farm sandıklarında biriken kamış, buğday ve bambu. Elmas ya da netherit deposu görülmedi.",
-  "risk": "Tam elmas zırhlı. Parası az, 29 bin.",
-  "spawner_not": "Görüntülerde spawner görünmedi.",
-  "ss": [
-   "Şeker kamışı tarlası",
-   "Buğday tarlası",
-   "Hunili toplama sandıkları",
-   "ali3842",
-   "Yeri bulduran zemin: çerçeveli taşların dönüşü okundu"
-  ],
-  "spawner": false,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "Zarindaycr",
-    "yer": "YouTube",
-    "tarih": "30 Aralık",
-    "dk": "1:20:15",
-    "url": "https://youtu.be/7Ceec-makP8?t=4815"
-   },
-   {
-    "kanal": "Zarindaycr",
-    "yer": "YouTube",
-    "tarih": "30 Aralık",
-    "dk": "1:21:40",
-    "url": "https://youtu.be/7Ceec-makP8?t=4900"
-   }
-  ]
- },
- {
   "id": "mrkoston",
   "ad": "MrKoston",
   "para": "103.9K",
@@ -2825,6 +2774,51 @@
    "Açılan sandıklardan biri: lapis ve bakır",
    "Üç sıra çift sandık",
    "Yanındaki fırın salonu"
+  ]
+ },
+ {
+  "id": "ali3842",
+  "ad": "ali3842",
+  "para": "29.1K",
+  "x": -66667,
+  "y": 13,
+  "z": 43143,
+  "durum": "gidildi",
+  "n": 5,
+  "kisa": "Dev şeker kamışı tarlası, buğday ve bambu farmı",
+  "var": "Şeker kamışı tarlası, kızıltaşlı buğday tarlası, gözlemcili bambu farmı, hunili sandıklar.",
+  "sence": "",
+  "kanit": "Zemindeki taşlardan bulundu: 46 taşın 46’sı tuttu.",
+  "yayin": "Zarindaycr (YouTube), 30 Aralık, 1:20:15 ve 1:21:40",
+  "gun": "2026-12-30",
+  "damga": "Patladı",
+  "sonuc": "30 Aralık’ta patlatıldı.",
+  "ikon": "kamis",
+  "tur": "farm",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Zarindaycr",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "1:20:15",
+    "url": "https://youtu.be/7Ceec-makP8?t=4815"
+   },
+   {
+    "kanal": "Zarindaycr",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "1:21:40",
+    "url": "https://youtu.be/7Ceec-makP8?t=4900"
+   }
+  ],
+  "ss": [
+   "Şeker kamışı tarlası",
+   "Buğday tarlası",
+   "Hunili toplama sandıkları",
+   "ali3842",
+   "Yeri bulduran zemin: çerçeveli taşların dönüşü okundu"
   ]
  },
  {
