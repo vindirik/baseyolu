@@ -1,57 +1,5 @@
 [
  {
-  "id": "wellnessl",
-  "ad": "Wellnessl ve Doksan5",
-  "para": "65.8K",
-  "x": 19021,
-  "y": -57,
-  "z": 12542,
-  "durum": "git",
-  "n": 6,
-  "kisa": "İskelet spawner’ı, 28 deste altın, 3 deste elmas, dev salon",
-  "var": "Dev kayraktaşı salon, iskelet spawner’ı, sandık duvarı, fırınlar, örs, ender sandığı.",
-  "sence": "Yazan yer salonun köşesindeki elmas bloğu. Sandıklar ve spawner birkaç blok yanında.",
-  "kanit": "Yer, yayın ekranındaki yazıdan okundu.",
-  "yayin": "wellnessl (Kick), 30 Aralık, 1:00:47 ve 48:18",
-  "gun": "2026-12-30",
-  "ikon": "spawner",
-  "tur": "spawner depo",
-  "puan": 9,
-  "deger": "Değer",
-  "nedir": "Wellnessl ile ekibinin (Doksan5, Dopollo, Dodo_g64) ana base’i. Kayraktaşına oyulmuş dev bir salon: duvarda netherrack’le DOKSAN yazıyor, köşede sandık duvarı, fırınlar, ender sandığı ve iskelet spawner’ı var. Ortasına pistonlu dev bir kabak ve karpuz farmı kurmaya hazırlanıyorlar.",
-  "ganimet": "Bir sandıkta 28 deste altın külçesi, bir sandıkta 3 deste elmas, 15 kadar deste demir ve 7 deste lapis görüldü. Ayrıca deste deste kızıl taş, huni ve kütük var.",
-  "cikar": "İskelet spawner’ı, altın, elmas, demir, lapis, kızıl taş. Üstlerinde tam elmas set var, netherit görülmedi.",
-  "risk": "Son görüntü 30 Aralık 22:05, dört beş kişi elmas setle içerideydi. Koordinat yayında ekranda yazdı, başkası da görmüş olabilir. Beklersen boş bulabilirsin.",
-  "spawner_not": "İskelet spawner’ı. Sandık duvarının yanında, üretim masası ile örsün arasında duruyor. Açılınca menüde “İskelet Spawner” yazıyordu.",
-  "ss": [
-   "İskelet spawner’ı, ender sandığı ve sandık duvarı",
-   "Spawner’ın menüsü: İskelet Spawner",
-   "Açılan sandık: 28 deste altın külçesi",
-   "Açılan sandık: elmas, demir ve lapis",
-   "Sandık duvarı ve DOKSAN yazılı duvar",
-   "Kurmaya hazırlandıkları dev farmın taslağı"
-  ],
-  "spawner": true,
-  "buyukluk": "Dev",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "wellnessl",
-    "yer": "Kick",
-    "tarih": "30 Aralık",
-    "dk": "48:18",
-    "url": "https://kick.com/wellnessl/videos/01a2c803-7ed0-7778-96ca-eacc523278dd?t=2898"
-   },
-   {
-    "kanal": "wellnessl",
-    "yer": "Kick",
-    "tarih": "30 Aralık",
-    "dk": "1:00:47",
-    "url": "https://kick.com/wellnessl/videos/01a2c803-7ed0-7778-96ca-eacc523278dd?t=3647"
-   }
-  ]
- },
- {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -2724,6 +2672,52 @@
    "Fırın duvarı ve gutsv4",
    "Açılan sandık: 22 deste yumru bloğu",
    "Yeri bulduran taş duvar"
+  ]
+ },
+ {
+  "id": "wellnessl",
+  "ad": "Wellnessl ve Doksan5",
+  "para": "65.8K",
+  "x": 19021,
+  "y": -57,
+  "z": 12542,
+  "durum": "gidildi",
+  "n": 6,
+  "kisa": "İskelet spawner’ı, 28 deste altın, 3 deste elmas, dev salon",
+  "var": "Dev kayraktaşı salon, iskelet spawner’ı, sandık duvarı, fırınlar, örs, ender sandığı.",
+  "sence": "",
+  "kanit": "Yer, yayın ekranındaki yazıdan okundu.",
+  "yayin": "wellnessl (Kick), 30 Aralık, 1:00:47 ve 48:18",
+  "gun": "2026-12-30",
+  "damga": "Patladı",
+  "sonuc": "30 Aralık’ta patlatıldı.",
+  "ikon": "spawner",
+  "tur": "spawner depo",
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "wellnessl",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "48:18",
+    "url": "https://kick.com/wellnessl/videos/01a2c803-7ed0-7778-96ca-eacc523278dd?t=2898"
+   },
+   {
+    "kanal": "wellnessl",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "1:00:47",
+    "url": "https://kick.com/wellnessl/videos/01a2c803-7ed0-7778-96ca-eacc523278dd?t=3647"
+   }
+  ],
+  "ss": [
+   "İskelet spawner’ı, ender sandığı ve sandık duvarı",
+   "Spawner’ın menüsü: İskelet Spawner",
+   "Açılan sandık: 28 deste altın külçesi",
+   "Açılan sandık: elmas, demir ve lapis",
+   "Sandık duvarı ve DOKSAN yazılı duvar",
+   "Kurmaya hazırlandıkları dev farmın taslağı"
   ]
  },
  {
