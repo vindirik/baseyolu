@@ -1038,6 +1038,49 @@
   ]
  },
  {
+  "id": "section2",
+  "ad": "SectionMC ekibi, yeni base",
+  "para": "40.1K",
+  "x": -43600,
+  "y": -58,
+  "z": -64893,
+  "durum": "git",
+  "n": 4,
+  "kisa": "Eskisi patlayınca kurdukları dev salon, 12 çift sandık",
+  "var": "Dev kayraktaşı salon, üç kat çift sandık duvarı, ender sandığı, örs, ocak sırası.",
+  "sence": "Yazan yer salonun içi. Sandık duvarı bir köşede, ocakların yanında.",
+  "kanit": "Zemindeki kayraktaşından bulundu: 64 taşın 64’ü tuttu.",
+  "yayin": "syntrafe (Kick), 30 Aralık, yayının ilk 2 dakikası",
+  "gun": "2026-12-30",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 5,
+  "deger": "Fena değil",
+  "nedir": "SectionMC ekibinin (MiracAlt, Syntrafee, morpanda711) yeni ana base’i. Eskisi patlatılınca buraya taşındılar. Kayraktaşından oyulmuş dev bir salon; bir köşesinde üç kat çift sandık duvarı, ender sandığı, örs ve uzun ocak sırası var.",
+  "ganimet": "29 Aralık’ta açılan dört sandık kırık taşla doluydu ya da boştu. 30 Aralık’ta sandıklar açılmadı. Totem ve elmaslarını ender sandığında tutuyorlar, o alınamaz.",
+  "cikar": "12 kadar çift sandık, 8 ocak, örs. İçleri belli değil.",
+  "risk": "Üç kişilik ekip, üçü de iyi zırhlı ve sık sık burada. Sandıklarda değerli bir şey görülmedi, umudu yüksek tutma.",
+  "spawner_not": "Görüntülerde spawner görünmedi. Salon karanlık, içinde yaratıklar kendiliğinden çıkıyor.",
+  "ss": [
+   "Dev salon, ucu zor görünüyor",
+   "MiracAlt, sandık duvarı ve ocak sırası",
+   "Köşe: çift sandıklar, ender sandığı, örs",
+   "Yeri bulduran zemin: çerçeveli taşların dönüşü okundu"
+  ],
+  "spawner": false,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "syntrafe",
+    "yer": "Kick",
+    "tarih": "2026-12-30",
+    "dk": "0",
+    "url": "https://kick.com/syntrafe/videos/01a2c789-1ac8-7007-81fa-c0037a3a8081?t=0"
+   }
+  ]
+ },
+ {
   "id": "conibravo",
   "ad": "ConiBravo",
   "para": "38.2K",
@@ -1418,7 +1461,7 @@
   "y": -23,
   "z": -24457,
   "durum": "gitme",
-  "n": 5,
+  "n": 4,
   "kisa": "111 elmas ve 30 kitap görülen dev mağara",
   "var": "Kocaman bir mağaranın içi: sıra sıra çift sandık duvarı, çok büyük buğday tarlası, kaktüs farmı, fırınlar.",
   "sence": "Eskiden bir sandıkta 111 elmas ve 30 kadar büyülü kitap, bir başkasında totem vardı. 28 Aralık 23:52-23:59 arasında Revy'nin yayınında sandık duvarı görünmedi, tarla sökülmüştü. Sandıkları kimin aldığını bilmiyoruz.",
@@ -1439,8 +1482,7 @@
    "Solda sandık duvarı, arkada buğday tarlası; sahibi havuzun yanında",
    "Sandık yığını, ender sandığı ve çalışma masası; MehmetOzergg karşıda",
    "Üç kat çift sandık duvarı, önünde havuz",
-   "Kaktüs farmı ve yanındaki su",
-   "Açılan sandık: 111 elmas, 30 kadar büyülü kitap, netherit yükseltmesi"
+   "Kaktüs farmı ve yanındaki su"
   ],
   "spawner": false,
   "buyukluk": "Dev",
@@ -2566,7 +2608,7 @@
   "y": -42,
   "z": -44856,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "Dev kuvars salon, inek ve blaze spawner'ı",
   "var": "Kuvars ve ışıktaşlı dev salon, ortasında 2 inek spawner'ı, uzun sandık sıraları, fırın dizileri, demirci masası. Bitişikte dev sulu tarla, kabak ve karpuz farmı.",
   "sence": "",
@@ -2592,8 +2634,7 @@
    "Kuvars ve ışıktaşlı dev salon",
    "Salonun ortası, spawner'ın yanı",
    "İnek spawner'ının menüsü",
-   "Salonun yan duvarı, fırınlar ve sandıklar",
-   "Bitişikteki dev tarla"
+   "Salonun yan duvarı, fırınlar ve sandıklar"
   ]
  },
  {
@@ -3045,7 +3086,7 @@
   "y": -50,
   "z": -34193,
   "durum": "gidildi",
-  "n": 5,
+  "n": 4,
   "kisa": "Domuz spawner'lı köylü salonu ve depo",
   "var": "Domuz spawner'ı, sıra sıra köylü ticaret salonu, 6x3 sandık duvarı, fırınlar ve büyük buğday farmı.",
   "sence": "",
@@ -3072,8 +3113,7 @@
    "Köylü salonu, solda yataklar",
    "6x3 sandık duvarı ve fırınlar",
    "Geçitteki elmas zırhlı arkadaşı, solda domuz spawner'ı",
-   "Domuz spawner'ı yakından",
-   "Buğday farmına açılan geçit"
+   "Domuz spawner'ı yakından"
   ]
  },
  {
@@ -3112,7 +3152,7 @@
   "y": -39,
   "z": -44692,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "İskelet ve inek spawner’lı, köylü tünelli tam teçhizatlı base",
   "var": "Fırın ve sandık duvarlı büyük bir salon, içinde inek ve iskelet spawner’ı. Yan tarafta kocaman şeker kamışı tarlası, raylı uzun bir köylü takas tüneli, büyü masası ve kitaplıklar var.",
   "sence": "",
@@ -3137,8 +3177,7 @@
   "ss": [
    "Fırın duvarlı salon",
    "Şeker kamışı tarlası",
-   "Raylı köylü takas tüneli",
-   "Salonun taş duvarı ve kamışlar"
+   "Raylı köylü takas tüneli"
   ]
  },
  {
@@ -3183,7 +3222,7 @@
   "y": -56,
   "z": -50443,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "İki katlı sandık koridoru ve kamış tarlası",
   "var": "Mor ve beyaz bloklu uzun depo koridoru, iki yanında iki sıra çift sandık. Hemen yanında büyük şeker kamışı tarlası.",
   "sence": "",
@@ -3208,8 +3247,7 @@
   "ss": [
    "İki sıra sandıklı mor ve beyaz koridor",
    "Yandaki şeker kamışı tarlası",
-   "Koridorun boş hâli",
-   "Koridorun ucundan tarlaya geçiş"
+   "Koridorun boş hâli"
   ]
  },
  {
