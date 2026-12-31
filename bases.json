@@ -1,5 +1,63 @@
 [
  {
+  "id": "yuepgk",
+  "ad": "YuepGK + iQuakex",
+  "para": "681.3K",
+  "x": 5858,
+  "y": -57,
+  "z": -21000,
+  "durum": "git",
+  "n": 5,
+  "kisa": "Yer altında dev boşluk, çok katlı farm kulesi, 681K’lık oyuncu",
+  "var": "Çok katlı farm kulesi, 16 çift sandıklık depo duvarı, ocak duvarı, kulenin yanında iki sandık ve fıçı.",
+  "sence": "Yazan yer dev boşluğun zemini. Kulenin yanındaki sandıklar 12 blok doğuda, depo odası hemen kuzeyde.",
+  "kanit": "Yer, dev boşluğun doğal kayraktaşı zemininden bulundu.",
+  "yayin": "manamanrui (Kick), 31 Aralık, 2:15:15-2:27:50",
+  "gun": "2026-12-31",
+  "ikon": "sandik",
+  "tur": "farm",
+  "puan": 9,
+  "deger": "Değer",
+  "nedir": "YuepGK, iQuakex ve DEVOyet’in ana base’i. Yerin dibinde açılmış dev bir boşluk var, ortasında çok katlı bir farm kulesi yükseliyor. Kuzeyinde koridorla bağlı kırmızı nether tuğlalı bir depo odası duruyor.",
+  "ganimet": "Depo odasında 16 kadar çift sandıklık bir duvar, iki sandık daha ve bir ocak duvarı var. Kulenin yanında üst üste iki sandık ve bir fıçı duruyor. Hiçbiri yayında açılmadı, içleri bilinmiyor.",
+  "cikar": "YuepGK’nın 681K parası ve tam netherit seti var, listedeki en zengin oyunculardan. Çok katlı farmın ürünü büyük ihtimalle bu sandıklarda.",
+  "risk": "Üç kişi oynuyor, en az ikisi setli. O gece yayında base arandığını biliyorlardı, eşyayı taşımış olabilirler. Çabuk gidilmesi iyi olur.",
+  "spawner_not": "Yayında spawner görünmedi.",
+  "ss": [
+   "Dev boşluk ve farm kulesi, YuepGK 681K",
+   "Kule ve depo odasının kapısı",
+   "Depo odası",
+   "Sandık duvarı ve ocaklar",
+   "Kulenin yanındaki sandıklar"
+  ],
+  "spawner": false,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "manamanrui",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "2:17:20",
+    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=8240"
+   },
+   {
+    "kanal": "manamanrui",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "2:15:16",
+    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=8116"
+   },
+   {
+    "kanal": "manamanrui",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "2:17:06",
+    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=8226"
+   }
+  ]
+ },
+ {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -245,7 +303,8 @@
     "dk": "5:07:15",
     "url": "https://kick.com/imortaluz/videos/01a2bda5-ea68-7caa-aabf-a3348bceb88f?t=18435"
    }
-  ]
+  ],
+  "son": "2026-12-29-018"
  },
  {
   "id": "cilek2894",
@@ -470,7 +529,8 @@
     "dk": "51:40",
     "url": "https://youtu.be/ufkn4f6n9T8?t=3100"
    }
-  ]
+  ],
+  "son": "2026-12-29-009"
  },
  {
   "id": "cr7furki",
@@ -711,7 +771,8 @@
     "dk": "2:20",
     "url": "https://youtu.be/7fKGlHGGV6U?t=140"
    }
-  ]
+  ],
+  "son": "2026-12-29-006"
  },
  {
   "id": "kingobey1",
@@ -2436,7 +2497,8 @@
    "Kamış ve kavun hattı, karşılıklı",
    "yusuferdem107TE ve kavun hattı",
    "Ametistli oda, sandıklar ve etiketler"
-  ]
+  ],
+  "son": "2026-12-27-000"
  },
  {
   "id": "cathero",
@@ -2472,7 +2534,8 @@
    "Gizli oda: çift sandıklar ve ender sandığı",
    "CatHero_1903 ve sandık duvarı",
    "Açılan sandık: elmas zırh, kılıç ve aletler"
-  ]
+  ],
+  "son": "2026-12-28-001"
  },
  {
   "id": "siracmelik",
@@ -2508,7 +2571,8 @@
    "Kuvars ve ışıktaşlı dev salon",
    "Salonun ortası, spawner'ın yanı",
    "İnek spawner'ının menüsü"
-  ]
+  ],
+  "son": "2026-12-28-004"
  },
  {
   "id": "crowyzz",
@@ -2545,7 +2609,8 @@
    "Salonun geneli: iki yanda lavlı sandık duvarları",
    "Salona öbür uçtan bakış",
    "Beyaz oda: fırın duvarı, fıçılar, örs ve ender sandığı"
-  ]
+  ],
+  "son": "2026-12-29-013"
  },
  {
   "id": "umutwein",
@@ -2580,7 +2645,8 @@
   "ss": [
    "İnci yuvaları: LlordVoldi ve UmutDrein",
    "Sculk kaplı oda, poniks içeride"
-  ]
+  ],
+  "son": "2026-12-29-017"
  },
  {
   "id": "malakaq",
@@ -2615,7 +2681,8 @@
   "ss": [
    "Dev bal kabağı farmı",
    "Sandıklı salon"
-  ]
+  ],
+  "son": "2026-12-30-026"
  },
  {
   "id": "ozerr6",
@@ -2651,7 +2718,8 @@
    "Salon: sandıklar, kamış ve iki spawner (29 Aralık)",
    "Nether wart tarlası ve depo (29 Aralık)",
    "Maden etiketli sandık ve büyü köşesi (28 Aralık)"
-  ]
+  ],
+  "son": "2026-12-29-015"
  },
  {
   "id": "cinar459",
@@ -2694,7 +2762,8 @@
    "Sandıkların önünde yan yana 4 spawner",
    "Turuncu depo: iki yanda sıra sıra geniş sandık",
    "Deponun öteki ucu"
-  ]
+  ],
+  "son": "2026-12-30-020"
  },
  {
   "id": "cubzy",
@@ -2737,7 +2806,8 @@
    "Dev bambu farmı ve salon",
    "Duvar boyu hunili geniş sandıklar",
    "Farmın içi"
-  ]
+  ],
+  "son": "2026-12-30-019"
  },
  {
   "id": "luxermc",
@@ -2773,7 +2843,8 @@
    "Oda: sandıklar, köylüler ve fırınlar",
    "Açılan sandık: 54 elmas çizme",
    "Açılan sandık: 54 elmas miğfer"
-  ]
+  ],
+  "son": "2026-12-31-035"
  },
  {
   "id": "erendgrryl",
@@ -2816,7 +2887,8 @@
    "Depo koridoru: iki duvarda etiketli sandıklar",
    "Dört sandık: Koruma IV elmas miğfer, göğüslük, tozluk ve çizme",
    "Dört sandık: Onarım ve Koruma IV kitapları, son sandıkta karışık eşya"
-  ]
+  ],
+  "son": "2026-12-29-005"
  },
  {
   "id": "yurtsev3r",
@@ -2852,7 +2924,8 @@
    "Üst salon: fıçı duvarlar, YurtSev3r ve demir golem",
    "Zemindeki fıçı: 27 büyülü kitap",
    "Fıçı duvarı ve sahibi"
-  ]
+  ],
+  "son": "2026-12-29-007"
  },
  {
   "id": "gutsv4b",
@@ -2895,7 +2968,8 @@
    "Salon: solda kamış katları, ortada su kanallı farm",
    "Duvar boyu otomatik kamış farmı",
    "Fırın duvarı ve gutsv4"
-  ]
+  ],
+  "son": "2026-12-30-028"
  },
  {
   "id": "whynotyouu",
@@ -2920,7 +2994,8 @@
   "kesin": "Kesin",
   "ss": [
    "Kabak ve karpuz tarlası, üstünde WhyNotYouu (336.5K)"
-  ]
+  ],
+  "son": "2026-12-31-031"
  },
  {
   "id": "saregoss",
@@ -2970,7 +3045,8 @@
    "Uzun sandık sıraları, dev kayraktaşı salon",
    "saregoss (196.1K) ve Lave00 deponun ortasında",
    "Raylı toplama, hunili düzenek ve sandıklar"
-  ]
+  ],
+  "son": "2026-12-31-030"
  },
  {
   "id": "wellnessl",
@@ -3013,7 +3089,8 @@
    "İskelet spawner’ı, ender sandığı ve sandık duvarı",
    "Spawner’ın menüsü: İskelet Spawner",
    "Açılan sandık: 28 deste altın külçesi"
-  ]
+  ],
+  "son": "2026-12-30-029"
  },
  {
   "id": "apexxlt",
@@ -3056,7 +3133,8 @@
    "Depo koridoru: iki yanı çerçeveli sandık",
    "Açılan sandıklardan biri: lapis ve bakır",
    "Üç sıra çift sandık"
-  ]
+  ],
+  "son": "2026-12-30-024"
  },
  {
   "id": "ali3842",
@@ -3099,7 +3177,8 @@
    "Şeker kamışı tarlası",
    "Buğday tarlası",
    "Hunili toplama sandıkları"
-  ]
+  ],
+  "son": "2026-12-30-027"
  },
  {
   "id": "bebecinar",
@@ -3109,7 +3188,7 @@
   "y": -12,
   "z": 45521,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "En az 5 domuz spawner’ı, kasap köylüler, 45 deste domuz eti",
   "var": "Kayraktaşına oyulmuş büyük salon, spawner sırası, kasap köylüler, uzun sandık sıraları, dumanlıklar.",
   "sence": "",
@@ -3140,9 +3219,9 @@
   ],
   "ss": [
    "Ana salon",
-   "Yakından: dumanlıkların arasında spawner sırası",
-   "Kasap köylüler ve üstlerindeki sandıklar"
-  ]
+   "Yakından: dumanlıkların arasında spawner sırası"
+  ],
+  "son": "2026-12-30-022"
  },
  {
   "id": "tammat",
@@ -3185,7 +3264,8 @@
    "Sandık duvarı ve dev salon",
    "Yan odadaki spawner’lar, yanda Tam_maT",
    "Sandıkların arası, çerçevelerde elmas ve netherit"
-  ]
+  ],
+  "son": "2026-12-30-021"
  },
  {
   "id": "mavisalon",
@@ -3242,7 +3322,8 @@
    "Mavi salonun geneli",
    "Salondaki sandıklar ve fırın",
    "Duvarın arkasındaki gizli odanın girişi"
-  ]
+  ],
+  "son": "2026-12-30-025"
  },
  {
   "id": "fmgfmg",
@@ -3278,7 +3359,8 @@
    "Depo ve büyü odası, solda netherit zırhlı sahibi",
    "Sandıklar ve Nether portalı",
    "Uzun havuç ve buğday salonu"
-  ]
+  ],
+  "son": "2026-12-29-010"
  },
  {
   "id": "manamanrui",
@@ -3288,7 +3370,7 @@
   "y": -47,
   "z": -48367,
   "durum": "gidildi",
-  "n": 5,
+  "n": 3,
   "kisa": "Dev sandık salonu, 50 yığın balçık bloğu, İskelet Spawner",
   "var": "İki sıra çift sandıklı dev salon, balçık bloğu sandığı, İskelet Spawner, camlı su asansörü, sandık kulesi, pembe oda.",
   "sence": "",
@@ -3327,10 +3409,9 @@
   "ss": [
    "Salonun iki sıra sandık duvarı",
    "Salon yukarıdan, lambalı duvar",
-   "Balçık Bloğu dolu sandık",
-   "İskelet Spawner",
-   "Arkadaki iki doğal duvar (yer buradan bulundu)"
-  ]
+   "Balçık Bloğu dolu sandık"
+  ],
+  "son": "2027-01-01-036"
  },
  {
   "id": "xadl1",
@@ -3373,7 +3454,8 @@
    "Pistonlu farm ve köylü ticaret sırası",
    "Dev buğday tarlası, iki yanı kamış",
    "Sandık duvarı ve xAdl1"
-  ]
+  ],
+  "son": "2026-12-31-033"
  },
  {
   "id": "yakupke",
@@ -3416,7 +3498,8 @@
    "Sandık sırası ve YakupKE",
    "Mağara salonu: yer bu zeminden bulundu",
    "Dev kamış tarlası, TALHA_KRBC tarlada"
-  ]
+  ],
+  "son": "2026-12-31-032"
  },
  {
   "id": "cemfol1337",
@@ -3459,7 +3542,8 @@
    "Sandık duvarı, spawner ve cemfol1337",
    "Fıçı duvarlı koridor, Na6Ron önde",
    "Lav çiftliği"
-  ]
+  ],
+  "son": "2026-12-29-016"
  },
  {
   "id": "dragmi",
@@ -3502,7 +3586,8 @@
    "Sandık duvarları, çalışma masası ve ender sandığı",
    "Açılan sandık: elmas, demir ve kızıltaş blokları",
    "Yandaki sandık: piston, sandık ve huni"
-  ]
+  ],
+  "son": "2026-12-29-008"
  },
  {
   "id": "em12in34",
@@ -3545,7 +3630,8 @@
    "Sandık duvarı ve em12in34",
    "Açılan sandık: elmas eşyalar",
    "Oda: büyü masası, em12in34 ve Kadir01ka"
-  ]
+  ],
+  "son": "2026-12-29-011"
  },
  {
   "id": "hopliter",
@@ -3581,7 +3667,8 @@
    "Köylü yatakları, demir golem ve camlı kamış farmı",
    "hopliter3712; sağda domuz spawner'ı, arkada kamış farmı",
    "Köşedeki üst üste çift sandıklar"
-  ]
+  ],
+  "son": "2026-12-29-014"
  },
  {
   "id": "fenasibey51",
@@ -3618,7 +3705,8 @@
    "Köylü salonu, solda yataklar",
    "6x3 sandık duvarı ve fırınlar",
    "Geçitteki elmas zırhlı arkadaşı, solda domuz spawner'ı"
-  ]
+  ],
+  "son": "2026-12-28-000"
  },
  {
   "id": "muratgxx",
@@ -3661,7 +3749,8 @@
    "Depo odası: sandık duvarı, fırınlar ve yatak",
    "Etiketli iki sıra büyük sandık",
    "Sandıkta elmas zırhlar, aletler ve büyülü kitaplar"
-  ]
+  ],
+  "son": "2026-12-30-023"
  },
  {
   "id": "daydream",
@@ -3688,7 +3777,8 @@
    "Dev mağara salonu: havuzlar, meşaleler, ortada sandık",
    "Salonun öbür yanı, damlataşlı bölüm",
    "Depo odası: yatak, çalışma masası, arkada büyü masası ve kitaplıklar"
-  ]
+  ],
+  "son": "2026-12-29-012"
  },
  {
   "id": "arawn",
@@ -3698,7 +3788,7 @@
   "y": -39,
   "z": -44692,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "İskelet ve inek spawner’lı, köylü tünelli tam teçhizatlı base",
   "var": "Fırın ve sandık duvarlı büyük bir salon, içinde inek ve iskelet spawner’ı. Yan tarafta kocaman şeker kamışı tarlası, raylı uzun bir köylü takas tüneli, büyü masası ve kitaplıklar var.",
   "sence": "",
@@ -3722,9 +3812,9 @@
   ],
   "ss": [
    "Fırın duvarlı salon",
-   "Şeker kamışı tarlası",
-   "Raylı köylü takas tüneli"
-  ]
+   "Şeker kamışı tarlası"
+  ],
+  "son": "2026-12-28-000"
  },
  {
   "id": "suprimido",
@@ -3758,7 +3848,8 @@
   ],
   "ss": [
    "Balçık bloklu makine, cam tünel ve sandıklar"
-  ]
+  ],
+  "son": "2026-12-27-000"
  },
  {
   "id": "layrexex-2",
@@ -3794,7 +3885,8 @@
    "Layrexex (451,5K) kitaplıklı büyü masasının yanında",
    "Şeker kamışı ve yanında nether yumrusu tarlası",
    "Sağda dört kat çift sandık, örs ve fırınlar; solda büyü masası"
-  ]
+  ],
+  "son": "2026-12-31-034"
  },
  {
   "id": "brahim",
@@ -3804,7 +3896,7 @@
   "y": -56,
   "z": -50443,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "İki katlı sandık koridoru ve kamış tarlası",
   "var": "Mor ve beyaz bloklu uzun depo koridoru, iki yanında iki sıra çift sandık. Hemen yanında büyük şeker kamışı tarlası.",
   "sence": "",
@@ -3828,9 +3920,9 @@
   ],
   "ss": [
    "İki sıra sandıklı mor ve beyaz koridor",
-   "Yandaki şeker kamışı tarlası",
-   "Koridorun boş hâli"
-  ]
+   "Yandaki şeker kamışı tarlası"
+  ],
+  "son": "2026-12-28-000"
  },
  {
   "id": "obramc",
@@ -3873,7 +3965,8 @@
    "Etiketli büyük depo salonu",
    "Kamış ve camlı arı hattı",
    "Arı hattının üstünden görünüm"
-  ]
+  ],
+  "son": "2026-12-28-003"
  },
  {
   "id": "treqy",
@@ -3883,7 +3976,7 @@
   "y": 71,
   "z": 35624,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Dev kamış tarlası, kakao ve kaktüs",
   "var": "Raylı dev şeker kamışı tarlası, uzun kakao koridoru ve kaktüs farmı. Mantar adasının üstünde.",
   "sence": "",
@@ -3907,9 +4000,9 @@
   ],
   "ss": [
    "Raylı dev şeker kamışı tarlası",
-   "Kamış tarlasının üstten görünümü",
-   "Kakao koridoru"
-  ]
+   "Kamış tarlasının üstten görünümü"
+  ],
+  "son": "2026-12-28-000"
  },
  {
   "id": "xsection",
@@ -3945,7 +4038,8 @@
    "Eşya çerçeveli, etiketli sandık duvarı",
    "Depo girişi ve morpanda711",
    "Alttaki taş oda"
-  ]
+  ],
+  "son": "2026-12-28-000"
  },
  {
   "id": "capyyman",
@@ -3972,7 +4066,8 @@
    "Kumtaşı oda: ender sandığı ve fırınlar",
    "Köylü odası",
    "Köylü odasının diğer açısı"
-  ]
+  ],
+  "son": "2026-12-27-000"
  },
  {
   "id": "gandor",
@@ -3999,7 +4094,8 @@
    "Netherrack zeminli havadaki farm",
    "Yapının dış kenarı",
    "Farm zemininden yakın görüntü"
-  ]
+  ],
+  "son": "2026-12-27-000"
  },
  {
   "id": "zelosa",
