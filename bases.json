@@ -208,6 +208,56 @@
   ]
  },
  {
+  "id": "xadl1",
+  "ad": "xAdl1",
+  "para": "17.8K",
+  "x": 56887,
+  "y": -58,
+  "z": -31179,
+  "durum": "git",
+  "n": 4,
+  "kisa": "Pistonlu farm, köylü ticaret salonu, dev buğday-kamış tarlası",
+  "var": "Köylü ticaret sırası, pistonlu-gözlemcili kavun-kabak makinesi, buğday ve kamış tarlası, büyü odası, 9 ocak, sandık duvarı.",
+  "sence": "Yazan yer ana salonun içi. Bedrock’un hemen üstünde.",
+  "kanit": "Yer, base’in doğal kayraktaşı tavanından bulundu.",
+  "yayin": "wegu-kawwy (Kick), 31 Aralık, 2:14:00-2:15:48",
+  "gun": "2026-12-31",
+  "ikon": "zumrut",
+  "tur": "farm koylu depo",
+  "puan": 7,
+  "deger": "Değer",
+  "nedir": "xAdl1’in ana base’i, bedrock’un hemen üstünde. Alçak tavanlı büyük bir salon: bir yanda köylü ticaret sırası, bir yanda pistonlu ve gözlemcili kavun-kabak makinesi. Arkada iki yanı kamış olan dev buğday tarlası var.",
+  "ganimet": "10 kadar çift sandık. Yayında içleri okunmadı, ne olduğunu bilmiyoruz. Ender sandığındaki eşyalar sayılmaz.",
+  "cikar": "10 kadar çift sandık, 7-8 meslekli köylü, pistonlu-gözlemcili farm, 9 ocak, dolu büyü odası. xAdl1’in parası 17.8K.",
+  "risk": "Tavan alçak ve yer bedrock’a çok yakın. Yan tünelden, y -58 hizasından gir; üstten kazma.",
+  "spawner_not": "Yayında spawner görülmedi.",
+  "ss": [
+   "Pistonlu farm ve köylü ticaret sırası",
+   "Dev buğday tarlası, iki yanı kamış",
+   "Sandık duvarı ve xAdl1",
+   "Sandıklar ve doğal kayraktaşı tavan (yer bu tavandan bulundu)"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "2:14:00",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=8040"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "2:15:43",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=8143"
+   }
+  ]
+ },
+ {
   "id": "yakupke",
   "ad": "YakupKE ve TALHA_KRBC",
   "para": "4K",
@@ -1948,7 +1998,7 @@
   "y": -6,
   "z": -15897,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Mor ametist koridorlu, sandık dolu süslü base",
   "var": "Tavanı ve zemini ametist, duvarları beyaz diyorit olan uzun bir koridor; iki yanında sıra sıra sandık var, ortasından camın altından su geçiyor. Uçlarında kayraktaşı odalar, fırınlar ve büyük bir eşya odası bulunuyor.",
   "sence": "Görüntü 22 Aralık’tan, yani 6 günlük. O günden beri basılmış ya da taşınmış olabilir.",
@@ -1965,8 +2015,7 @@
   "ss": [
    "Ametist koridor, iki yanda sandıklar, ortada camlı su",
    "Koridorun öbür ucu; dipte fırın ve sandıklı oda",
-   "Karşı yönden koridor: iki yanda kat kat sandıklar",
-   "Koridorun ucundaki kayraktaşı oda ve Tahabeyfetheder"
+   "Karşı yönden koridor: iki yanda kat kat sandıklar"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -1989,7 +2038,7 @@
   "y": -44,
   "z": 30189,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Köylü ticareti, iksir masaları ve fıçı deposu",
   "var": "Huş ağacı zeminli salonda okçu ve kütüphaneci köylüler, sıra sıra iksir masaları ve fıçı yığınları. Yanında yataklı köylü üretimi ve bambu farmı var.",
   "sence": "Küçük salon, birkaç fıçı; asıl depo görünmüyor.",
@@ -2006,8 +2055,7 @@
   "ss": [
    "Kerevoid0 salonda; solda iksir standları, sağda okçu masaları",
    "Sağda fıçı yığını ve iksir standı, solda kütüphaneci masası",
-   "Bambu ekili yan oda",
-   "Çitin arkasında yataklı köylü üretim yeri"
+   "Bambu ekili yan oda"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -2070,7 +2118,7 @@
   "y": -19,
   "z": -1781,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Beyaz binada 30’a yakın sandıklı depo",
   "var": "Mağaranın içine kurulmuş beyaz bina: iki yanı kat kat sandık dolu uzun depo, fırınlar, büyü masası, ender sandıkları. Dışarıda Nether portalı var.",
   "sence": "Sohbette patladığı yazıldı, sahibinin parası az; boş çıkabilir.",
@@ -2087,8 +2135,7 @@
   "ss": [
    "Depo: iki yanda basamaklı sandıklar, üstte zırh askıları",
    "Deponun giriş tarafı, aynı sandık sıraları",
-   "Dipteki oda: fırınlar, kırmızı zırh askısı ve yatak",
-   "Dışarıdaki camlı ve sulu küçük otomatik farm, yanında sandıklar"
+   "Dipteki oda: fırınlar, kırmızı zırh askısı ve yatak"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -2118,7 +2165,7 @@
   "y": -33,
   "z": -793,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Köylüler, buğday farmı ve ahşap depo",
   "var": "Köylü odası, lavla aydınlatılmış buğday farmı, ahşap salonda sandıklar ve fırınlar.",
   "sence": "Orta boy, 5-6 sandık; değerli eşya görülmedi.",
@@ -2135,8 +2182,7 @@
   "ss": [
    "Lavla aydınlatılan buğday farmı, sağda CompLAc2",
    "Buğday farmının kenarındaki geçit",
-   "Köylü odası: okçu ve kütüphaneci masaları",
-   "Ahşap salon: iki yanda sandıklar, dipte ender sandığı"
+   "Köylü odası: okçu ve kütüphaneci masaları"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -2240,7 +2286,7 @@
   "y": -50,
   "z": -16785,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Etiketli sandık duvarı, kamış",
   "var": "Mor-beyaz zeminli salon, her sandığı etiketli depo, camlı kamış farmı, büyü masası.",
   "sence": "15 etiketli çift sandık var ama açılanı neredeyse boştu: 34 zümrüt ve biraz çubuk. Başka bir sandıkta 32 elmas ve bir elmas kazma görüldü.",
@@ -2257,8 +2303,7 @@
   "ss": [
    "Solda etiketli sandık duvarı, ortada Kerembabus123",
    "Camlı otomatik kamış farmı ve önünde sandık",
-   "Etiketler yakından: zümrüt, altın kılıç, elmas, iksir",
-   "Salonun öbür ucu: büyü masası, fırınlar ve ender sandığı"
+   "Etiketler yakından: zümrüt, altın kılıç, elmas, iksir"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
