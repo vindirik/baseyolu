@@ -46,6 +46,56 @@
   ]
  },
  {
+  "id": "wegu",
+  "ad": "Wegu_ ve WeansSama",
+  "para": "110.5K",
+  "x": 50143,
+  "y": -40,
+  "z": -57614,
+  "durum": "git",
+  "n": 4,
+  "kisa": "60+ çift sandıklı dev depo, üç kişilik ana base",
+  "var": "Boydan boya çift sandık duvarları, tablolar, banyo, büyü masası, bal kovanları.",
+  "sence": "Yazan yer banyo ile depo arasındaki koridor, tam base’in içi.",
+  "kanit": "Yer, base’in doğal kayraktaşı tavanından bulundu.",
+  "yayin": "wegu-kawwy (Kick), 31 Aralık, 5:28 ve 1:04:04",
+  "gun": "2026-12-31",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 8,
+  "deger": "Değer",
+  "nedir": "Wegu_, WeansSama ve Mertugu’nun birlikte yaşadığı ana base. Kayraktaşının içine kazılmış, ahşap zeminli dev depo: duvarlar boydan boya çift sandık, üstleri tablolarla süslü. Yanında pembe ahşap küvetli banyo, büyü masası, ocaklar, zırh askıları ve cam arkasında bal kovanları var.",
+  "ganimet": "60’tan fazla çift sandık. Yayında hiçbiri açılmadı, içini bilmiyoruz. Ender sandığındaki eşyalar sayılmaz.",
+  "cikar": "60’tan fazla çift sandık, zırh askıları, bal kovanları. Wegu_’nun parası yayın başında 110.5K, sonra 70K. Üstünde tam elmas set, yedekte tam netherite set var.",
+  "risk": "Üç kişi yaşıyor ve yayında sürekli giren çıkan var. Wegu_ aktif yayıncı, base’e sık dönüyor. Yayının olmadığı saati seç.",
+  "spawner_not": "Yayında base’in içinde spawner görülmedi.",
+  "ss": [
+   "Sandık duvarları ve havuz, ortada zırhlı oyuncu",
+   "Yayının sonunda depo: üç sıra çift sandık",
+   "Banyo tarafı ve kayraktaşı tavan (yer bu tavandan bulundu)",
+   "Depo ve büyü köşesi, misafir oyuncu Muc00"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "5:28",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=328"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "1:04:04",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=3844"
+   }
+  ]
+ },
+ {
   "id": "aakiff42",
   "ad": "aakiff42",
   "para": "103.6K",
@@ -158,6 +208,57 @@
   ]
  },
  {
+  "id": "yakupke",
+  "ad": "YakupKE ve TALHA_KRBC",
+  "para": "4K",
+  "x": -10999,
+  "y": -20,
+  "z": 5313,
+  "durum": "git",
+  "n": 5,
+  "kisa": "Domuz spawner’lı dev mağara base, kamış tarlası",
+  "var": "Dev mağara salonu, domuz spawner’ı, 20 kadar çift sandık, kocaman kamış tarlası.",
+  "sence": "Yazan yer salonun içi. Spawner ve sandıklar aynı salonda.",
+  "kanit": "Yer, salonun doğal kayraktaşı zemininden bulundu.",
+  "yayin": "hamzachngr36 (Kick), 31 Aralık, 38:22-47:15",
+  "gun": "2026-12-31",
+  "ikon": "spawner",
+  "tur": "spawner depo farm",
+  "puan": 7,
+  "deger": "Değer",
+  "nedir": "YakupKE ve TALHA_KRBC’nin ana base’i. Kocaman bir mağara salonu düzleştirilmiş; kayraktaşı, zincifre ve kükürt içinde. Ortada domuz spawner’ı ve sandıklar, yanda dev kamış tarlası var.",
+  "ganimet": "20 kadar çift sandık. Açılanlarda zümrüt, elmas, kova ve ray gibi karışık eşya görüldü.",
+  "cikar": "Domuz spawner’ı, 20 kadar çift sandık, dev kamış tarlası. İkisi de tam zırhlı.",
+  "risk": "İki kişi yaşıyor, ikisi de zırhlı. Paraları az: 4K ve 3.9K. Asıl kazanç spawner ve sandıklar.",
+  "spawner_not": "Domuz spawner’ı var. Oyuncunun koyduğu türden: menüsü yayında açıldı.",
+  "ss": [
+   "Sandık sırası ve YakupKE",
+   "Mağara salonu: yer bu zeminden bulundu",
+   "Dev kamış tarlası, TALHA_KRBC tarlada",
+   "Tarlanın kenarından sandıklar",
+   "Domuz spawner’ı ve yanındaki sandıklar"
+  ],
+  "spawner": true,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "hamzachngr36",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "44:57",
+    "url": "https://kick.com/hamzachngr36/videos/01a2ccf6-72a8-76e0-ae3c-8b4373913f86?t=2697"
+   },
+   {
+    "kanal": "hamzachngr36",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "40:06",
+    "url": "https://kick.com/hamzachngr36/videos/01a2ccf6-72a8-76e0-ae3c-8b4373913f86?t=2406"
+   }
+  ]
+ },
+ {
   "id": "lorescantwinish",
   "ad": "LoresCantWinish ve IamNazz",
   "para": "7–31K",
@@ -165,7 +266,7 @@
   "y": -20,
   "z": -25942,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "İkilinin asıl base’i: etiketli depo, su salonu, arı koridoru",
   "var": "Kayraktaşına oyulmuş etiketli depo (x 66815-66823, z -25948..-25935, ayak y -20): zırh, alet, maden, büyü, yemek ve blok sandıkları. Güneybatısındaki kısa koridor yüksek tavanlı ana salona çıkıyor (66810 -20 -25954 çevresi): 5 kat fırın, örsler, fıçılar, cam arkasında su. Salona bağlı iki yanı kovanlı arı koridoru var.",
   "sence": "",
@@ -186,8 +287,7 @@
   "ss": [
    "Ana salon: cam arkasında su ve tabelalar",
    "Etiketli depo",
-   "Açılan zırh sandığı: netherit ve elmas parçalar",
-   "Açılan maden sandığı: 74 elmas, 48 altın"
+   "Açılan zırh sandığı: netherit ve elmas parçalar"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -421,7 +521,7 @@
   "y": 76,
   "z": 59373,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Göl üstünde taş ve cam kubbe, duvar boyu çift sandıklar",
   "var": "Gölün üstünde havada duran, düz taş ve camdan yuvarlak büyük bina. İçinde çimenli bahçe zemini, duvar boyunca üç sıra yüksekliğinde çift sandıklar (görünen 30'dan çok), uzun fırın duvarı, 8 kadar iksir standı, büyü ve çalışma masaları, plak çalar. Girişte \"emektar setlerim\" tabelalı zırh askısında elmas setler var.",
   "sence": "",
@@ -442,8 +542,7 @@
   "ss": [
    "Göl üstündeki bina, dışarıdan",
    "Girişteki zırh askısı: \"emektar setlerim\"",
-   "Bahçeli salon ve arkada sandık duvarı",
-   "Giriş, gece"
+   "Bahçeli salon ve arkada sandık duvarı"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -506,6 +605,55 @@
     "tarih": "26 Aralık",
     "dk": "1:12:32",
     "url": "https://youtu.be/616CdPzgsgQ?t=4352"
+   }
+  ]
+ },
+ {
+  "id": "saregoss2",
+  "ad": "saregoss (yeni base)",
+  "para": "300.8K",
+  "x": 74746,
+  "y": -30,
+  "z": 28797,
+  "durum": "git",
+  "n": 3,
+  "kisa": "Yatırımlık: yeni kazılan dev salon, farm kuruluyor",
+  "var": "Dümdüz dev kayraktaşı salon, farm çizgileri, birkaç sandık.",
+  "sence": "Yazan yer salonun içi. Şimdi boş sayılır, birkaç gün bekle.",
+  "kanit": "Yer, salonun doğal kayraktaşı zemininden bulundu.",
+  "yayin": "dragonlite (Kick), 31 Aralık, 0:02 ve 1:44:39",
+  "gun": "2026-12-31",
+  "ikon": "spawner",
+  "tur": "farm",
+  "puan": 6,
+  "deger": "Fena değil",
+  "nedir": "saregoss’un patlatılan base’inden sonra kazdığı yeni yer. Kayraktaşında dev, dümdüz bir salon açıyor; yerde yeni farmın çizgileri duruyor. Daha yapım aşamasında.",
+  "ganimet": "Şimdilik az: salonun köşesinde birkaç sandık görünüyor, açılmadı.",
+  "cikar": "Şu an az eşya var. saregoss 300.8K paralı ve büyük farm kuruyor, birkaç gün sonra asıl değerini bulur.",
+  "risk": "Yatırımlık: şimdi patlatma, farm bitince git. saregoss saatlerce içeride kazıyor.",
+  "spawner_not": "saregoss’un elinde iskelet spawner’ı görüldü, bir ara ihaleye koydu. Base’e kurulu spawner görülmedi.",
+  "ss": [
+   "Dev salon, yerde farm çizgileri, elinde iskelet spawner’ı",
+   "Salonun kazılan ucu",
+   "Salonun yayın sonundaki hâli"
+  ],
+  "spawner": true,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "dragonlite",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "1:44:39",
+    "url": "https://kick.com/dragonlite/videos/01a2ccfc-0c40-7095-8fba-44596183f9ff?t=6279"
+   },
+   {
+    "kanal": "dragonlite",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "0:02",
+    "url": "https://kick.com/dragonlite/videos/01a2ccfc-0c40-7095-8fba-44596183f9ff?t=2"
    }
   ]
  },
@@ -2215,7 +2363,7 @@
   "z": 41105,
   "durum": "gidildi",
   "spawner": true,
-  "n": 4,
+  "n": 3,
   "klip": true,
   "kisa": "Spawner'lı kavun ve kamış farmı",
   "var": "Uzun otomatik kavun hattı, karşısında kamış farmı, ikisinin arasında çalışan spawner'lar, ametistli oda.",
@@ -2241,8 +2389,7 @@
   "ss": [
    "Kamış ve kavun hattı, karşılıklı",
    "yusuferdem107TE ve kavun hattı",
-   "Ametistli oda, sandıklar ve etiketler",
-   "Kavunların önünde çalışan spawner"
+   "Ametistli oda, sandıklar ve etiketler"
   ]
  },
  {
@@ -2289,7 +2436,7 @@
   "y": -42,
   "z": -44856,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Dev kuvars salon, inek ve blaze spawner'ı",
   "var": "Kuvars ve ışıktaşlı dev salon, ortasında 2 inek spawner'ı, uzun sandık sıraları, fırın dizileri, demirci masası. Bitişikte dev sulu tarla, kabak ve karpuz farmı.",
   "sence": "",
@@ -2314,8 +2461,7 @@
   "ss": [
    "Kuvars ve ışıktaşlı dev salon",
    "Salonun ortası, spawner'ın yanı",
-   "İnek spawner'ının menüsü",
-   "Salonun yan duvarı, fırınlar ve sandıklar"
+   "İnek spawner'ının menüsü"
   ]
  },
  {
@@ -2433,7 +2579,7 @@
   "y": -58,
   "z": 46349,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "İki spawner’lı, kamış farmlı, büyük sandıklı salon",
   "var": "Kayraktaşı içinde uzun salon: sandık yığını, iki spawner kafesi, büyü köşesi, fırın duvarı, şeker kamışı ve nether wart farmı.",
   "sence": "",
@@ -2458,8 +2604,7 @@
   "ss": [
    "Salon: sandıklar, kamış ve iki spawner (29 Aralık)",
    "Nether wart tarlası ve depo (29 Aralık)",
-   "Maden etiketli sandık ve büyü köşesi (28 Aralık)",
-   "Kamış tarlası ve salon (26 Aralık)"
+   "Maden etiketli sandık ve büyü köşesi (28 Aralık)"
   ]
  },
  {
@@ -2556,7 +2701,7 @@
   "y": -56,
   "z": 34545,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Sandıklar dolusu Koruma IV elmas zırh",
   "var": "İki duvarında üç kat etiketli çift sandık olan uzun depo koridoru, kum zeminli iksir salonu (onlarca iksir standı), nether yumrusu tarlası, köylüler, kitaplıklı geçit ve ayrı bir sandık odası. Spawner görünmedi.",
   "sence": "",
@@ -2588,8 +2733,7 @@
   "ss": [
    "Depo koridoru: iki duvarda etiketli sandıklar",
    "Dört sandık: Koruma IV elmas miğfer, göğüslük, tozluk ve çizme",
-   "Dört sandık: Onarım ve Koruma IV kitapları, son sandıkta karışık eşya",
-   "Kum zeminli iksir salonu"
+   "Dört sandık: Onarım ve Koruma IV kitapları, son sandıkta karışık eşya"
   ]
  },
  {
@@ -2600,7 +2744,7 @@
   "y": -35,
   "z": 55136,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Fıçı duvarlı büyük salon, kitap dolu fıçılar, altta köylü salonu",
   "var": "Üstte duvarları baştan başa fıçı olan büyük bir salon: ortada zemine gömülü çalışma masası ve fıçılar, iki yatak, demir golem. Merdivenle inilen kayraktaşı salonda 10’dan çok kütüphaneci köylü var.",
   "sence": "",
@@ -2625,8 +2769,7 @@
   "ss": [
    "Üst salon: fıçı duvarlar, YurtSev3r ve demir golem",
    "Zemindeki fıçı: 27 büyülü kitap",
-   "Fıçı duvarı ve sahibi",
-   "Alt salon: YurtSev3r ve köylü kürsüsü"
+   "Fıçı duvarı ve sahibi"
   ]
  },
  {
@@ -2705,7 +2848,7 @@
   "y": -50,
   "z": -18968,
   "durum": "gidildi",
-  "n": 6,
+  "n": 3,
   "kisa": "Dev depo ve otomatik yosun farmı; açılan sandıklar zayıf",
   "var": "Dev kayraktaşı salon, onlarca çift sandık, yosun farmı, raylı toplama, oto-üretici.",
   "sence": "",
@@ -2744,10 +2887,7 @@
   "ss": [
    "Uzun sandık sıraları, dev kayraktaşı salon",
    "saregoss (196.1K) ve Lave00 deponun ortasında",
-   "Raylı toplama, hunili düzenek ve sandıklar",
-   "Açılan sandık: 9,5 deste kurutulmuş yosun bloğu",
-   "Su dolu yosun farmı tüneli, yer buradan bulundu",
-   "30 Aralık 23:05: zemini toprakla kaplanan salon ve saregoss"
+   "Raylı toplama, hunili düzenek ve sandıklar"
   ]
  },
  {
@@ -2758,7 +2898,7 @@
   "y": -57,
   "z": 12542,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "İskelet spawner’ı, 28 deste altın, 3 deste elmas, dev salon",
   "var": "Dev kayraktaşı salon, iskelet spawner’ı, sandık duvarı, fırınlar, örs, ender sandığı.",
   "sence": "",
@@ -2790,8 +2930,7 @@
   "ss": [
    "İskelet spawner’ı, ender sandığı ve sandık duvarı",
    "Spawner’ın menüsü: İskelet Spawner",
-   "Açılan sandık: 28 deste altın külçesi",
-   "Açılan sandık: elmas, demir ve lapis"
+   "Açılan sandık: 28 deste altın külçesi"
   ]
  },
  {
@@ -2974,7 +3113,7 @@
   "y": -57,
   "z": -26108,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Mavi salon, gizli odasında inek spawner’ı",
   "var": "Mavi beton duvarlı, kum zeminli geniş salon. Batı duvarının arkasında gizli oda: iki sıra fırın, iki çift sandık, ender sandığı ve zemine gömülü inek spawner’ı.",
   "sence": "",
@@ -3020,8 +3159,7 @@
   "ss": [
    "Mavi salonun geneli",
    "Salondaki sandıklar ve fırın",
-   "Duvarın arkasındaki gizli odanın girişi",
-   "Gizli oda: INeilas ve SiracMelik"
+   "Duvarın arkasındaki gizli odanın girişi"
   ]
  },
  {
@@ -3032,7 +3170,7 @@
   "y": 55,
   "z": 22130,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Spawner'lı, dev tarlalı asıl base",
   "var": "Cehennem taşı kaplı depo ve büyü odası, Nether portalı, uzun havuç ve buğday salonu, kabak tarlası, köylü bölmeleri, nether wart salonu ve odada duran bir spawner.",
   "sence": "",
@@ -3057,8 +3195,7 @@
   "ss": [
    "Depo ve büyü odası, solda netherit zırhlı sahibi",
    "Sandıklar ve Nether portalı",
-   "Uzun havuç ve buğday salonu",
-   "Nether wart salonu"
+   "Uzun havuç ve buğday salonu"
   ]
  },
  {
@@ -3235,7 +3372,7 @@
   "y": -50,
   "z": -34193,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Domuz spawner'lı köylü salonu ve depo",
   "var": "Domuz spawner'ı, sıra sıra köylü ticaret salonu, 6x3 sandık duvarı, fırınlar ve büyük buğday farmı.",
   "sence": "",
@@ -3261,8 +3398,7 @@
   "ss": [
    "Köylü salonu, solda yataklar",
    "6x3 sandık duvarı ve fırınlar",
-   "Geçitteki elmas zırhlı arkadaşı, solda domuz spawner'ı",
-   "Domuz spawner'ı yakından"
+   "Geçitteki elmas zırhlı arkadaşı, solda domuz spawner'ı"
   ]
  },
  {
@@ -3449,7 +3585,7 @@
   "y": -46,
   "z": -38867,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Dev etiketli depo salonu, arı ve kamış farmı",
   "var": "Camlı arı hattı, karşısında kamış, büyük depo, yosun ve lav odaları.",
   "sence": "Listedeki en düzenli base. İki kişi birlikte kullanıyor, denk gelme ihtimali yüksek.",
@@ -3481,8 +3617,7 @@
   "ss": [
    "Etiketli büyük depo salonu",
    "Kamış ve camlı arı hattı",
-   "Arı hattının üstünden görünüm",
-   "Arı ve kamış farmının ortası"
+   "Arı hattının üstünden görünüm"
   ]
  },
  {
