@@ -258,6 +258,56 @@
   ]
  },
  {
+  "id": "mehmet054",
+  "ad": "Mehmet054",
+  "para": "231.8K",
+  "x": 61300,
+  "y": -48,
+  "z": 1145,
+  "durum": "git",
+  "n": 4,
+  "kisa": "Yer altında dev oyuk, farm ve sıra sıra sandık",
+  "var": "Camlı su kanalları, kızıltaş düzeneği, raylı alt kat, fırınlar, çift sandık sıraları.",
+  "sence": "Yazan yer farmın yanı. Bulduğumuz köşe 61257 / -48 / 1141, aynı boşluğun batı ucu.",
+  "kanit": "Yer, boşluğun doğal kayraktaşı duvarından bulundu.",
+  "yayin": "wegu-kawwy (Kick), 31 Aralık, 21:40-30:40",
+  "gun": "2026-12-31",
+  "ikon": "sandik",
+  "tur": "farm",
+  "puan": 7,
+  "deger": "Değer",
+  "nedir": "Mehmet054’ün ana base’i. Yer altında baştan sona oyulmuş dev bir boşluk. İçinde çimenli katlar, camlı uzun su kanalları, kızıltaş düzeneği, güçlendirilmiş raylı alt kat ve sandıklı uzun bir oda var.",
+  "ganimet": "İki normal sandık açıldı: biri 47 yığın taş, öbüründe 12 yığın bambu bloğu vardı. Uzun odada ve su kanallarının yanında sıra sıra çift sandık duruyor, onların içi görülmedi. Ender sandığındakiler sayılmaz.",
+  "cikar": "Sahibinin 231.8K parası var ve büyülü netherit setli. Sandık sırası, fırınlar, örs ve büyük bir farm düzeneği var.",
+  "risk": "Açılan sandıklarda pahalı eşya görülmedi. Yayında WeansSama ve Mertugv de içerideydi, kalabalık olabilir.",
+  "spawner_not": "Yayında spawner görülmedi.",
+  "ss": [
+   "Oyulmuş dev boşluk",
+   "Alttaki sandıklı uzun oda",
+   "Kızıltaş düzeneği ve su kanalları",
+   "Farmın yukarıdan görünüşü"
+  ],
+  "spawner": false,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "22:10",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2cdb7-7ca0-7a54-8b35-c195e172b360?t=1330"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "21:46",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2cdb7-7ca0-7a54-8b35-c195e172b360?t=1306"
+   }
+  ]
+ },
+ {
   "id": "lorescantwinish",
   "ad": "LoresCantWinish ve IamNazz",
   "para": "7–31K",
@@ -1735,7 +1785,7 @@
   "y": 52,
   "z": -44400,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "İki zengin oyuncunun taş base’i, sulu kum tarlası",
   "var": "Taşa oyulmuş odalar. Bir yanda fırın duvarı, çalışma masası ve sandıklar, öbür yanda tavanı meşaleli büyük salon: içinde kum şeritli geniş bir su tarlası var, kamış ekilecek gibi duruyor.",
   "sence": "Sahipleri çok zengin ama bu odada yalnız 2-3 sandık var. Asıl depoları başka yerde olabilir, görmedik.",
@@ -1752,8 +1802,7 @@
   "ss": [
    "Void3troke (2,4M); arkasında fırınlar ve sandık, solda sulu kum tarlası",
    "XALZO1337 (860,7K) elmas zırhla aynı odada",
-   "Void3troke fırın duvarının önünde, iki yanında birer sandık",
-   "Aynı oda: fırınlar, çalışma masası, sandıklar"
+   "Void3troke fırın duvarının önünde, iki yanında birer sandık"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -1776,7 +1825,7 @@
   "y": 30,
   "z": 26295,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Köylü dükkânlı, büyü odalı, portallı düzenli taş base",
   "var": "Geniş bir taş salon ve ona açılan odalar: iki yanı köylü dolu bir ticaret koridoru, kitaplıklı büyü odası, fırın duvarı ve Nether portalı. Fırınların yanındaki büyük sandıklar açıldı, biri ağzına kadar doluydu. Çerçevelerde büyülü elmas zırh asılı.",
   "sence": "Açılan büyük sandığın çoğu taştı, sahibinin parası da az.",
@@ -1793,8 +1842,7 @@
   "ss": [
    "Ana salon; sağda sandıklar ve fırınlar, arkada portal",
    "Yan yana dizili köylüler ve iş masaları",
-   "savasci7685 fırınların ve üst üste iki sandığın önünde",
-   "Açılan büyük sandık: dolu ama çoğu taş, biraz lapis ve kazma"
+   "savasci7685 fırınların ve üst üste iki sandığın önünde"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -1817,7 +1865,7 @@
   "y": -21,
   "z": -40449,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Raylı uzun köylü ticaret salonu",
   "var": "Ortasından ray geçen uzun bir kayraktaşı koridor. İki yanında bölmelerde okçu ve kütüphaneci köylüler, ucunda üst üste büyük sandıklar.",
   "sence": "Yalnız köylü koridoru, asıl base değil.",
@@ -1834,8 +1882,7 @@
   "ss": [
    "Raylı koridor, dipte üst üste sandıklar",
    "Kütüphaneci masası, dipteki üç kat çift sandık",
-   "Yan yana okçu masaları ve bölmedeki köylü",
-   "Koridorun genel görünüşü: köylüler, ray ve sandıklar"
+   "Yan yana okçu masaları ve bölmedeki köylü"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -1858,7 +1905,7 @@
   "y": -35,
   "z": 31231,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Büyük tarlalar, köylü üretimi ve sandık koridoru",
   "var": "Yer altında uzun buğday ve tatlı meyve tarlaları, şeker kamışı sırası, iki yanı yataklı köylü üretim odası ve iki sandık yüksekliğinde uzun bir depo koridoru.",
   "sence": "Sahipleri setsiz ve parası az; depoda değerli eşya görülmedi.",
@@ -1875,8 +1922,7 @@
   "ss": [
    "Uzun buğday tarlası ve kenardaki sandık",
    "Zemini yatak dolu köylü üretim odası",
-   "Kamış sırası, kapının arkasında sandıklar",
-   "Depo koridoru: sağ duvar kat kat çift sandık"
+   "Kamış sırası, kapının arkasında sandıklar"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -2227,7 +2273,7 @@
   "y": -59,
   "z": 22338,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Yeni kurulan kiraz tavanlı salon",
   "var": "Kayraktaşından çok geniş bir salon, beyaz sütunlar, tavanda kiraz yaprakları. Yayında içeride birkaç kişi vardı.",
   "sence": "Şu hâliyle elinize bir şey geçmez. Sahibi zengin (171,8 bin) ama eşyası burada görünmüyor.",
@@ -2244,8 +2290,7 @@
   "ss": [
    "Salon: ortada fırın, yatak, ender sandığı ve birkaç oyuncu",
    "Kiraz yapraklı tavan, bomboş zemin",
-   "Salonun öbür ucu, yine boş",
-   "Henüz kaplanmamış, kazılmış boş kısım"
+   "Salonun öbür ucu, yine boş"
   ],
   "spawner": false,
   "buyukluk": "Orta",
