@@ -1099,51 +1099,6 @@
   ]
  },
  {
-  "id": "luxermc",
-  "ad": "LuxerMC",
-  "para": "13.3K",
-  "x": -37378,
-  "y": 101,
-  "z": -57993,
-  "durum": "git",
-  "n": 6,
-  "kisa": "Zırhçı köylü odası, sandıklar elmas zırh dolu",
-  "var": "Taşa gömülü oda: yataklarda zırhçı köylüler, yüksek fırınlar, örs, 4-5 geniş yeşil sandık, çalışma masası, yukarı çıkan merdiven. Koordinat odanın içi.",
-  "sence": "Dolu olduğu kesin. Görülen tek oda bu, başka oda ya da farm görülmedi. Zırhlar satılık mal gibi duruyor.",
-  "kanit": "50 bloğun 50'si tuttu: 38 blokla arandı, ayrılan 12'si de tuttu. Ayrıca bağımsız okunan 67 bloğun 67'si aynı yerde. Rastgele 40 bin yerde 50 bloktan en çok 34'ü tutuyor.",
-  "yayin": "Capyyman (YouTube, canlı) Kn7MKk4D5Ho, 26 Aralık, 1:33:02–1:34:20",
-  "ikon": "sandik",
-  "tur": "depo",
-  "gun": "2026-12-26",
-  "puan": 4,
-  "deger": "Fena değil",
-  "nedir": "Dağın içinde, y 101'de taş bir oda. Yataklarda zırhçı köylüler, yüksek fırınlar, örs ve yan yana 4-5 geniş sandık var. Yukarı çıkan bir merdiven duruyor. Başka oda görülmedi.",
-  "ganimet": "Açılan üç geniş sandık ağzına kadar doluydu: 54 elmas miğfer, 54 elmas göğüslük, 54 elmas çizme. Büyüleri düşük (Koruma I, Kırılmazlık I-II, Patlama Koruması II). Yayında tanesi 200 dolar dendi. Kalan sandıkların içini görmedik.",
-  "cikar": "Üç sandıkta 162 parça büyülü elmas zırh görüldü.",
-  "risk": "Görüntü 26 Aralık'tan ve zırhlar satılık, bir kısmı satılmış olabilir. Sahibi netherit setli, 27 Aralık'ta oyundaydı. Yerini yayında başkaları da gördü.",
-  "spawner_not": "Görüntülerde spawner görünmedi.",
-  "ss": [
-   "Oda: sandıklar, köylüler ve fırınlar",
-   "Açılan sandık: 54 elmas çizme",
-   "Açılan sandık: 54 elmas miğfer",
-   "Açılan sandık: 54 elmas göğüslük",
-   "LuxerMC ve yan yana sandıklar",
-   "Odanın merdivenli tarafı"
-  ],
-  "spawner": false,
-  "buyukluk": "Küçük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "Capyyman",
-    "yer": "YouTube",
-    "tarih": "26 Aralık",
-    "dk": "1:33:02",
-    "url": "https://youtu.be/Kn7MKk4D5Ho?t=5582"
-   }
-  ]
- },
- {
   "id": "tuyku",
   "ad": "Tuyku",
   "para": "132.4K",
@@ -2682,6 +2637,45 @@
    "Dev bambu farmı ve salon",
    "Duvar boyu hunili geniş sandıklar",
    "Farmın içi"
+  ]
+ },
+ {
+  "id": "luxermc",
+  "ad": "LuxerMC",
+  "para": "13.3K",
+  "x": -37378,
+  "y": 101,
+  "z": -57993,
+  "durum": "gidildi",
+  "n": 6,
+  "kisa": "Zırhçı köylü odası, sandıklar elmas zırh dolu",
+  "var": "Taşa gömülü oda: yataklarda zırhçı köylüler, yüksek fırınlar, örs, 4-5 geniş yeşil sandık, çalışma masası, yukarı çıkan merdiven. Koordinat odanın içi.",
+  "sence": "",
+  "kanit": "50 bloğun 50'si tuttu: 38 blokla arandı, ayrılan 12'si de tuttu. Ayrıca bağımsız okunan 67 bloğun 67'si aynı yerde. Rastgele 40 bin yerde 50 bloktan en çok 34'ü tutuyor.",
+  "yayin": "Capyyman (YouTube, canlı) Kn7MKk4D5Ho, 26 Aralık, 1:33:02–1:34:20",
+  "damga": "Gidildi",
+  "sonuc": "31 Aralık’ta gidildi, boş çıktı.",
+  "ikon": "sandik",
+  "tur": "depo",
+  "gun": "2026-12-26",
+  "buyukluk": "Küçük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Capyyman",
+    "yer": "YouTube",
+    "tarih": "26 Aralık",
+    "dk": "1:33:02",
+    "url": "https://youtu.be/Kn7MKk4D5Ho?t=5582"
+   }
+  ],
+  "ss": [
+   "Oda: sandıklar, köylüler ve fırınlar",
+   "Açılan sandık: 54 elmas çizme",
+   "Açılan sandık: 54 elmas miğfer",
+   "Açılan sandık: 54 elmas göğüslük",
+   "LuxerMC ve yan yana sandıklar",
+   "Odanın merdivenli tarafı"
   ]
  },
  {
