@@ -158,37 +158,6 @@
   ]
  },
  {
-  "id": "whynotyouu",
-  "ad": "nitinol",
-  "para": "",
-  "x": -71305,
-  "y": -53,
-  "z": 24686,
-  "durum": "git",
-  "n": 1,
-  "kisa": "Yüzlerce kabak ve karpuzluk dev farm",
-  "var": "Dama düzeninde dev kabak ve karpuz tarlası, ışık taşlı aydınlatma.",
-  "sence": "Yazan yer tarlanın içinde bir toprak blok. Depo görülmedi, çevresine bak.",
-  "kanit": "Yer, tarladaki toprak bloklardan bulundu.",
-  "yayin": "Ekran görüntüsü, 31 Aralık",
-  "gun": "2026-12-31",
-  "ikon": "kamis",
-  "tur": "farm",
-  "puan": 7,
-  "deger": "Değer",
-  "nedir": "nitinol’ün dev kabak ve karpuz farmı. Dama düzeninde toprak ve ekili toprak, aralarda ışık taşı var. Yüzlerce kabak ve karpuz yetişmiş, tarla karenin sonuna kadar uzanıyor. Görüntüde WhyNotYouu da tarladaydı.",
-  "ganimet": "Sandık bu karede görünmüyor, ne olduğunu bilmiyoruz.",
-  "cikar": "Yüzlerce kabak ve karpuz, ışık taşı blokları. Deposu görülmedi. Tarladaki WhyNotYouu’nun 336.5K parası var, üstünde büyülü koyu renk set görünüyor.",
-  "risk": "Elimizde tek ekran görüntüsü var, 31 Aralık gecesi geldi. Çekildiği an belli değil. Depo görülmediği için önce farmın çevresine bak.",
-  "spawner_not": "Spawner görülmedi.",
-  "ss": [
-   "Kabak ve karpuz tarlası, üstünde WhyNotYouu (336.5K)"
-  ],
-  "spawner": false,
-  "buyukluk": "Dev",
-  "kesin": "Kesin"
- },
- {
   "id": "lorescantwinish",
   "ad": "LoresCantWinish ve IamNazz",
   "para": "7–31K",
@@ -2701,6 +2670,31 @@
    "Salon: solda kamış katları, ortada su kanallı farm",
    "Duvar boyu otomatik kamış farmı",
    "Fırın duvarı ve gutsv4"
+  ]
+ },
+ {
+  "id": "whynotyouu",
+  "ad": "nitinol",
+  "para": "",
+  "x": -71305,
+  "y": -53,
+  "z": 24686,
+  "durum": "gidildi",
+  "n": 1,
+  "kisa": "Yüzlerce kabak ve karpuzluk dev farm",
+  "var": "Dama düzeninde dev kabak ve karpuz tarlası, ışık taşlı aydınlatma.",
+  "sence": "",
+  "kanit": "Yer, tarladaki toprak bloklardan bulundu.",
+  "yayin": "Ekran görüntüsü, 31 Aralık",
+  "gun": "2026-12-31",
+  "damga": "Gidildi",
+  "sonuc": "31 Aralık’ta gidildi.",
+  "ikon": "kamis",
+  "tur": "farm",
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "ss": [
+   "Kabak ve karpuz tarlası, üstünde WhyNotYouu (336.5K)"
   ]
  },
  {
