@@ -608,6 +608,55 @@
   ]
  },
  {
+  "id": "voiddemonslayer",
+  "ad": "VoidDemonSlayer",
+  "para": "5K",
+  "x": -18388,
+  "y": -54,
+  "z": -38243,
+  "durum": "git",
+  "n": 3,
+  "kisa": "Damalı dev salon, 60’tan fazla çift sandık",
+  "var": "Dört kat çift sandıklı duvarlar, Nether kapısı, fırınlar, kayraktaşı geçit.",
+  "sence": "Yazan yer geçidin içi, salon hemen batısında. Sandıkların içi görülmedi.",
+  "kanit": "Yer, geçidin doğal kayraktaşı zemin ve duvarından bulundu.",
+  "yayin": "wegu-kawwy (Kick), 31 Aralık, 5:16-6:18",
+  "gun": "2026-12-31",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 6,
+  "deger": "Fena değil",
+  "nedir": "VoidDemonSlayer’ın ana depo salonu. Damalı dev oda; iki uzun duvarı ve arka duvarı dört kat çift sandıkla dolu. Ortada Nether kapısı ve fırınlar, bir ucunda kayraktaşı geçit var.",
+  "ganimet": "Sandıklar yayında açılmadı, içlerinde ne olduğu bilinmiyor. Açılan tek sandık ender sandığıydı, o sayılmaz.",
+  "cikar": "60’tan fazla çift sandık. Oyuncunun parası az (5K) ama üstünde tam elmas zırh var.",
+  "risk": "Sandıkların dolu olup olmadığı görülmedi. Yazan yer salonun kayraktaşı geçidi; salon hemen batısında başlıyor.",
+  "spawner_not": "Yayında spawner görülmedi.",
+  "ss": [
+   "Dört kat sandıklı dev salon",
+   "Karşı duvardaki sandıklar",
+   "Kayraktaşı geçit (yer buradan bulundu)"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "5:51",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2cdb7-7ca0-7a54-8b35-c195e172b360?t=351"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "5:37",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2cdb7-7ca0-7a54-8b35-c195e172b360?t=337"
+   }
+  ]
+ },
+ {
   "id": "saregoss2",
   "ad": "saregoss (yeni base)",
   "para": "364.6K",
@@ -1531,7 +1580,7 @@
   "y": -12,
   "z": -48892,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Köylülü ahşap salon, yanında kazılan dev oda",
   "var": "Damalı zeminli ahşap salonda köylü, sandık, fırınlar ve buğday tarlası. Bitişiğinde lav kanallı, yüksek tavanlı büyük bir kayraktaşı oda kazılıyordu.",
   "sence": "Görünen yalnız bir sandık, birkaç fırın ve bir örs var. Büyük kısmı boş inşaat, ganimet az çıkar.",
@@ -1548,8 +1597,7 @@
   "ss": [
    "Ahşap salon: dipte sandık, fırınlar, örs ve bir köylü",
    "Damalı zemin ve dipte küçük buğday köşesi",
-   "Bitişikteki boş dev oda ve lav kanalı",
-   "Aynı boş odanın öbür köşesi"
+   "Bitişikteki boş dev oda ve lav kanalı"
   ],
   "spawner": false,
   "buyukluk": "Küçük",
@@ -1572,7 +1620,7 @@
   "y": -6,
   "z": -64452,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Duvar boyu sandıklı köylü salonu",
   "var": "Kırmızı halılı uzun salon; ucunda üç sıra büyük sandık duvarı, ender sandığı, iksir standları, fırınlar, usta köylüler.",
   "sence": "Tek salon, spawner ve farm yok. Açılan 5-6 sandıktan birinde 6 elmas alet ve 4 büyülü kitap, birinde 74 zümrüt vardı; kalanı boş ya da inşaat malzemesiydi. Duvardaki öbür sandıkların içini görmedik.",
@@ -1589,8 +1637,7 @@
   "ss": [
    "Kırmızı halılı salon; sol üstte koordinat yazıyor",
    "BayDonerr, MiracAlt ve Syntrafee",
-   "Ender sandığı ve salonun ucu",
-   "Köylü bölmeleri"
+   "Ender sandığı ve salonun ucu"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -1613,7 +1660,7 @@
   "y": -52,
   "z": -64558,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Büyük kayraktaşı salon, sandık ve fırınlar",
   "var": "İşlenmiş kayraktaşından geniş salon, sıra sıra sandık ve fırınlar. Yanında kazılan ek odalar var.",
   "sence": "5-6 çift sandık görünüyor, içlerini bilmiyoruz. Kayıt eski olduğu için o günden beri dolmuş da boşalmış da olabilir.",
@@ -1630,8 +1677,7 @@
   "ss": [
    "Salon ve sağdaki girintide sandıklar, fırınlar",
    "Aynı girinti öbür yandan, salon boş",
-   "Salonun geneli, dipte kazılan oda",
-   "Boş köşe ve yandaki kazı"
+   "Salonun geneli, dipte kazılan oda"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -1654,7 +1700,7 @@
   "y": -56,
   "z": 23193,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Kapalı kamış salonu",
   "var": "Işık taşlı tavanın altında büyük kamış tarlası, fırınlar, birkaç sandık.",
   "sence": "Bol kamış ve tavandaki ışık taşları. Görünen sandık 1-2 tane, eşya az çıkar.",
@@ -1671,8 +1717,7 @@
   "ss": [
    "Fırın sırası, tabelalar ve kamış tarlası",
    "Tarlanın ortasındaki su kanalı ve FearlessTarik",
-   "Tarla ve kenardaki tezgâhlar",
-   "Dar geçitte ender sandığı, çalışma masası ve sandık"
+   "Tarla ve kenardaki tezgâhlar"
   ],
   "spawner": false,
   "buyukluk": "Orta",
