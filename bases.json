@@ -1196,49 +1196,6 @@
   ]
  },
  {
-  "id": "layrexex-2",
-  "ad": "Layrexex, ikinci yer",
-  "para": "451.5K",
-  "x": 63775,
-  "y": -59,
-  "z": 59427,
-  "durum": "git",
-  "n": 4,
-  "kisa": "Nether wart, kamış, depo, büyü odası",
-  "var": "Nether wart ve kamış farmı, sandık duvarı, fırınlar, büyü masası.",
-  "sence": "Eşya için büyük salondan daha mantıklı; sandıklar burada.",
-  "kanit": "41 bloğun hepsi tuttu.",
-  "yayin": "Tyristana, 27 Aralık, 7:37",
-  "ikon": "nether",
-  "tur": "farm depo",
-  "gun": "2026-12-27",
-  "puan": 4,
-  "deger": "Fena değil",
-  "nedir": "Layrexex'in yaşadığı asıl base. Büyük bir kayraktaşı odada nether yumrusu ve şeker kamışı tarlası, dört kat sandık duvarı, fırınlar, örs ve kitaplıklı büyü masası bir arada. Süsü yok ama her şey burada.",
-  "ganimet": "Asıl base mi belli değil: tek kaba oda. Tahmin: Görünen çift sandık en az 8, fırınların yanında birkaç tane daha var. Oyuncunun parası 450 bin olduğu için iyi eşya çıkma ihtimali yüksek; tarladan da bolca nether yumrusu ve kamış gelir.",
-  "cikar": "En az 8 çift sandık, içleri görülmedi. Sahibi 451 bin paralı.",
-  "risk": "Sahibi iyi zırhlı ve büyülü netherite baltası var; sandıkların içini görmedik.",
-  "spawner_not": "Görüntülerde spawner görünmedi.",
-  "ss": [
-   "Layrexex (451,5K) kitaplıklı büyü masasının yanında",
-   "Şeker kamışı ve yanında nether yumrusu tarlası",
-   "Sağda dört kat çift sandık, örs ve fırınlar; solda büyü masası",
-   "Tarlanın kenarı ve boş köşe, yerde ruh feneri"
-  ],
-  "spawner": false,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "Tyristana",
-    "yer": "YouTube",
-    "tarih": "27 Aralık",
-    "dk": "7:37",
-    "url": "https://youtu.be/6FflGrhTNYU?t=457"
-   }
-  ]
- },
- {
   "id": "edixzz2",
   "ad": "Edixzz2",
   "para": "52.9K",
@@ -3617,6 +3574,43 @@
   ],
   "ss": [
    "Balçık bloklu makine, cam tünel ve sandıklar"
+  ]
+ },
+ {
+  "id": "layrexex-2",
+  "ad": "Layrexex, ikinci yer",
+  "para": "451.5K",
+  "x": 63775,
+  "y": -59,
+  "z": 59427,
+  "durum": "gidildi",
+  "n": 4,
+  "kisa": "Nether wart, kamış, depo, büyü odası",
+  "var": "Nether wart ve kamış farmı, sandık duvarı, fırınlar, büyü masası.",
+  "sence": "",
+  "kanit": "41 bloğun hepsi tuttu.",
+  "yayin": "Tyristana, 27 Aralık, 7:37",
+  "damga": "Gidildi",
+  "sonuc": "31 Aralık’ta gidildi, boş çıktı.",
+  "ikon": "nether",
+  "tur": "farm depo",
+  "gun": "2026-12-27",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Tyristana",
+    "yer": "YouTube",
+    "tarih": "27 Aralık",
+    "dk": "7:37",
+    "url": "https://youtu.be/6FflGrhTNYU?t=457"
+   }
+  ],
+  "ss": [
+   "Layrexex (451,5K) kitaplıklı büyü masasının yanında",
+   "Şeker kamışı ve yanında nether yumrusu tarlası",
+   "Sağda dört kat çift sandık, örs ve fırınlar; solda büyü masası",
+   "Tarlanın kenarı ve boş köşe, yerde ruh feneri"
   ]
  },
  {
