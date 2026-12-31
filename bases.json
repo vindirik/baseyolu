@@ -258,57 +258,6 @@
   ]
  },
  {
-  "id": "yakupke",
-  "ad": "YakupKE ve TALHA_KRBC",
-  "para": "4K",
-  "x": -10999,
-  "y": -20,
-  "z": 5313,
-  "durum": "git",
-  "n": 5,
-  "kisa": "Domuz spawner’lı dev mağara base, kamış tarlası",
-  "var": "Dev mağara salonu, domuz spawner’ı, 20 kadar çift sandık, kocaman kamış tarlası.",
-  "sence": "Yazan yer salonun içi. Spawner ve sandıklar aynı salonda.",
-  "kanit": "Yer, salonun doğal kayraktaşı zemininden bulundu.",
-  "yayin": "hamzachngr36 (Kick), 31 Aralık, 38:22-47:15",
-  "gun": "2026-12-31",
-  "ikon": "spawner",
-  "tur": "spawner depo farm",
-  "puan": 7,
-  "deger": "Değer",
-  "nedir": "YakupKE ve TALHA_KRBC’nin ana base’i. Kocaman bir mağara salonu düzleştirilmiş; kayraktaşı, zincifre ve kükürt içinde. Ortada domuz spawner’ı ve sandıklar, yanda dev kamış tarlası var.",
-  "ganimet": "20 kadar çift sandık. Açılanlarda zümrüt, elmas, kova ve ray gibi karışık eşya görüldü.",
-  "cikar": "Domuz spawner’ı, 20 kadar çift sandık, dev kamış tarlası. İkisi de tam zırhlı.",
-  "risk": "İki kişi yaşıyor, ikisi de zırhlı. Paraları az: 4K ve 3.9K. Asıl kazanç spawner ve sandıklar.",
-  "spawner_not": "Domuz spawner’ı var. Oyuncunun koyduğu türden: menüsü yayında açıldı.",
-  "ss": [
-   "Sandık sırası ve YakupKE",
-   "Mağara salonu: yer bu zeminden bulundu",
-   "Dev kamış tarlası, TALHA_KRBC tarlada",
-   "Tarlanın kenarından sandıklar",
-   "Domuz spawner’ı ve yanındaki sandıklar"
-  ],
-  "spawner": true,
-  "buyukluk": "Dev",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "hamzachngr36",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "44:57",
-    "url": "https://kick.com/hamzachngr36/videos/01a2ccf6-72a8-76e0-ae3c-8b4373913f86?t=2697"
-   },
-   {
-    "kanal": "hamzachngr36",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "40:06",
-    "url": "https://kick.com/hamzachngr36/videos/01a2ccf6-72a8-76e0-ae3c-8b4373913f86?t=2406"
-   }
-  ]
- },
- {
   "id": "lorescantwinish",
   "ad": "LoresCantWinish ve IamNazz",
   "para": "7–31K",
@@ -3241,6 +3190,51 @@
    "Depo ve büyü odası, solda netherit zırhlı sahibi",
    "Sandıklar ve Nether portalı",
    "Uzun havuç ve buğday salonu"
+  ]
+ },
+ {
+  "id": "yakupke",
+  "ad": "YakupKE ve TALHA_KRBC",
+  "para": "4K",
+  "x": -10999,
+  "y": -20,
+  "z": 5313,
+  "durum": "gidildi",
+  "n": 5,
+  "kisa": "Domuz spawner’lı dev mağara base, kamış tarlası",
+  "var": "Dev mağara salonu, domuz spawner’ı, 20 kadar çift sandık, kocaman kamış tarlası.",
+  "sence": "",
+  "kanit": "Yer, salonun doğal kayraktaşı zemininden bulundu.",
+  "yayin": "hamzachngr36 (Kick), 31 Aralık, 38:22-47:15",
+  "gun": "2026-12-31",
+  "damga": "Patladı",
+  "sonuc": "31 Aralık’ta patlatıldı.",
+  "ikon": "spawner",
+  "tur": "spawner depo farm",
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "hamzachngr36",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "44:57",
+    "url": "https://kick.com/hamzachngr36/videos/01a2ccf6-72a8-76e0-ae3c-8b4373913f86?t=2697"
+   },
+   {
+    "kanal": "hamzachngr36",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "40:06",
+    "url": "https://kick.com/hamzachngr36/videos/01a2ccf6-72a8-76e0-ae3c-8b4373913f86?t=2406"
+   }
+  ],
+  "ss": [
+   "Sandık sırası ve YakupKE",
+   "Mağara salonu: yer bu zeminden bulundu",
+   "Dev kamış tarlası, TALHA_KRBC tarlada",
+   "Tarlanın kenarından sandıklar",
+   "Domuz spawner’ı ve yanındaki sandıklar"
   ]
  },
  {
