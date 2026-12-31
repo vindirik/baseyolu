@@ -146,6 +146,56 @@
   ]
  },
  {
+  "id": "yusufff42",
+  "ad": "yusufff42",
+  "para": "282.5K",
+  "x": -41690,
+  "y": -50,
+  "z": -67243,
+  "durum": "git",
+  "n": 4,
+  "kisa": "Uzun gözlemci-piston sıralı bambu farmı",
+  "var": "Boydan boya bambu, piston ve gözlemci sıraları, uçta çift sandıklar, çalışma masaları.",
+  "sence": "Yazan yer gözlemcilerin arkasındaki dar geçit. Ana koridor hemen yanında, birkaç blok aşağıda.",
+  "kanit": "Yer, geçidin doğal kayraktaşı duvar, tavan ve zemininden bulundu.",
+  "yayin": "yusufff4242 (Kick), 31 Aralık, 0:30-34:00",
+  "gun": "2026-12-31",
+  "ikon": "sandik",
+  "tur": "farm",
+  "puan": 8,
+  "deger": "Değer",
+  "nedir": "yusufff42’nin ana base’i ve bambu farmı. Yer altında çok uzun, camlı bir koridor. Camların arkasında bambu, piston ve gözlemci sıraları boydan boya gidiyor. Koridorun ucunda sandıklar ve çalışma masaları var.",
+  "ganimet": "Sandıkların içi yayında açılmadı, ne olduğu bilinmiyor. Gözlemci, piston ve kızıltaş sırası olduğu gibi duruyor. Açılan ender sandığı sayılmaz.",
+  "cikar": "Sahibinin 282.5K parası var. Onlarca gözlemci ve piston tek sırada, uçta üst üste çift sandıklar var.",
+  "risk": "Sandıkların dolu olup olmadığı görülmedi. Yayında RoyalBey de içerideydi, ikisi de büyülü setli.",
+  "spawner_not": "Yayında spawner görülmedi.",
+  "ss": [
+   "Uzun koridor ve uçtaki sandık duvarı",
+   "Gözlemci sırasının arkası (yer buradan bulundu)",
+   "Koridorun ucu: sandıklar",
+   "Camın arkasındaki bambu ve pistonlar"
+  ],
+  "spawner": false,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "yusufff4242",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "3:38",
+    "url": "https://kick.com/yusufff4242/videos/01a2cdaf-fac0-793a-b347-79a162ea2647?t=218"
+   },
+   {
+    "kanal": "yusufff4242",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "15:42",
+    "url": "https://kick.com/yusufff4242/videos/01a2cdaf-fac0-793a-b347-79a162ea2647?t=942"
+   }
+  ]
+ },
+ {
   "id": "aakiff42",
   "ad": "aakiff42",
   "para": "103.6K",
@@ -2313,7 +2363,7 @@
   "y": 23,
   "z": 63284,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Köylü salonu",
   "var": "Köylü üretim salonu, az eşya.",
   "sence": "Elinize neredeyse hiçbir şey geçmez, yalnız köylüler var. Sahibi yeni başlamış, 1,5-2 bin parası vardı.",
@@ -2329,8 +2379,7 @@
   "ss": [
    "Boş duvar ve köşedeki yatak",
    "Kayıklara oturtulmuş köylü sırası ve çalışma masası",
-   "iksirgolemii ve tabelası, arkası boş duvar",
-   "Odanın boş tarafı"
+   "iksirgolemii ve tabelası, arkası boş duvar"
   ],
   "spawner": false,
   "buyukluk": "Küçük",
@@ -3236,7 +3285,7 @@
   "y": -58,
   "z": -31179,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Pistonlu farm, köylü ticaret salonu, dev buğday-kamış tarlası",
   "var": "Köylü ticaret sırası, pistonlu-gözlemcili kavun-kabak makinesi, buğday ve kamış tarlası, büyü odası, 9 ocak, sandık duvarı.",
   "sence": "",
@@ -3268,8 +3317,7 @@
   "ss": [
    "Pistonlu farm ve köylü ticaret sırası",
    "Dev buğday tarlası, iki yanı kamış",
-   "Sandık duvarı ve xAdl1",
-   "Sandıklar ve doğal kayraktaşı tavan (yer bu tavandan bulundu)"
+   "Sandık duvarı ve xAdl1"
   ]
  },
  {
@@ -3325,7 +3373,7 @@
   "y": 40,
   "z": 35187,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Fıçı duvarlı uzun koridor, sandık duvarı, spawner ve lav çiftliği",
   "var": "İki yanı fıçı duvarlı uzun koridor, çift sandık duvarı, spawner, köylüler, büyü masası ve damlataşlı lav çiftliği var.",
   "sence": "",
@@ -3357,8 +3405,7 @@
   "ss": [
    "Sandık duvarı, spawner ve cemfol1337",
    "Fıçı duvarlı koridor, Na6Ron önde",
-   "Lav çiftliği",
-   "Lav çiftliğinde cemfol1337 ve Na6Ron"
+   "Lav çiftliği"
   ]
  },
  {
@@ -3668,7 +3715,7 @@
   "y": -59,
   "z": 59427,
   "durum": "gidildi",
-  "n": 4,
+  "n": 3,
   "kisa": "Nether wart, kamış, depo, büyü odası",
   "var": "Nether wart ve kamış farmı, sandık duvarı, fırınlar, büyü masası.",
   "sence": "",
@@ -3693,8 +3740,7 @@
   "ss": [
    "Layrexex (451,5K) kitaplıklı büyü masasının yanında",
    "Şeker kamışı ve yanında nether yumrusu tarlası",
-   "Sağda dört kat çift sandık, örs ve fırınlar; solda büyü masası",
-   "Tarlanın kenarı ve boş köşe, yerde ruh feneri"
+   "Sağda dört kat çift sandık, örs ve fırınlar; solda büyü masası"
   ]
  },
  {
@@ -3911,7 +3957,7 @@
   "y": -40,
   "z": 61886,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "klip": true,
   "kisa": "Spawner'lar yayında söküldü",
   "var": "Yeni kazılmış dev boş salon ve üç sıra sandık. İskelet spawner'ları vardı.",
@@ -3935,8 +3981,7 @@
   "ss": [
    "Yeni kazılmış boş salon ve ZeloSa",
    "İskelet spawner'ları",
-   "Sandıklar ve boş salon",
-   "Salonun köşesi"
+   "Sandıklar ve boş salon"
   ]
  }
 ]
