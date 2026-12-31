@@ -208,56 +208,6 @@
   ]
  },
  {
-  "id": "xadl1",
-  "ad": "xAdl1",
-  "para": "17.8K",
-  "x": 56887,
-  "y": -58,
-  "z": -31179,
-  "durum": "git",
-  "n": 4,
-  "kisa": "Pistonlu farm, köylü ticaret salonu, dev buğday-kamış tarlası",
-  "var": "Köylü ticaret sırası, pistonlu-gözlemcili kavun-kabak makinesi, buğday ve kamış tarlası, büyü odası, 9 ocak, sandık duvarı.",
-  "sence": "Yazan yer ana salonun içi. Bedrock’un hemen üstünde.",
-  "kanit": "Yer, base’in doğal kayraktaşı tavanından bulundu.",
-  "yayin": "wegu-kawwy (Kick), 31 Aralık, 2:14:00-2:15:48",
-  "gun": "2026-12-31",
-  "ikon": "zumrut",
-  "tur": "farm koylu depo",
-  "puan": 7,
-  "deger": "Değer",
-  "nedir": "xAdl1’in ana base’i, bedrock’un hemen üstünde. Alçak tavanlı büyük bir salon: bir yanda köylü ticaret sırası, bir yanda pistonlu ve gözlemcili kavun-kabak makinesi. Arkada iki yanı kamış olan dev buğday tarlası var.",
-  "ganimet": "10 kadar çift sandık. Yayında içleri okunmadı, ne olduğunu bilmiyoruz. Ender sandığındaki eşyalar sayılmaz.",
-  "cikar": "10 kadar çift sandık, 7-8 meslekli köylü, pistonlu-gözlemcili farm, 9 ocak, dolu büyü odası. xAdl1’in parası 17.8K.",
-  "risk": "Tavan alçak ve yer bedrock’a çok yakın. Yan tünelden, y -58 hizasından gir; üstten kazma.",
-  "spawner_not": "Yayında spawner görülmedi.",
-  "ss": [
-   "Pistonlu farm ve köylü ticaret sırası",
-   "Dev buğday tarlası, iki yanı kamış",
-   "Sandık duvarı ve xAdl1",
-   "Sandıklar ve doğal kayraktaşı tavan (yer bu tavandan bulundu)"
-  ],
-  "spawner": false,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "wegu-kawwy",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "2:14:00",
-    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=8040"
-   },
-   {
-    "kanal": "wegu-kawwy",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "2:15:43",
-    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=8143"
-   }
-  ]
- },
- {
   "id": "lorescantwinish",
   "ad": "LoresCantWinish ve IamNazz",
   "para": "7–31K",
@@ -3190,6 +3140,50 @@
    "Depo ve büyü odası, solda netherit zırhlı sahibi",
    "Sandıklar ve Nether portalı",
    "Uzun havuç ve buğday salonu"
+  ]
+ },
+ {
+  "id": "xadl1",
+  "ad": "xAdl1",
+  "para": "17.8K",
+  "x": 56887,
+  "y": -58,
+  "z": -31179,
+  "durum": "gidildi",
+  "n": 4,
+  "kisa": "Pistonlu farm, köylü ticaret salonu, dev buğday-kamış tarlası",
+  "var": "Köylü ticaret sırası, pistonlu-gözlemcili kavun-kabak makinesi, buğday ve kamış tarlası, büyü odası, 9 ocak, sandık duvarı.",
+  "sence": "",
+  "kanit": "Yer, base’in doğal kayraktaşı tavanından bulundu.",
+  "yayin": "wegu-kawwy (Kick), 31 Aralık, 2:14:00-2:15:48",
+  "gun": "2026-12-31",
+  "damga": "Patladı",
+  "sonuc": "31 Aralık’ta patlatıldı.",
+  "ikon": "zumrut",
+  "tur": "farm koylu depo",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "2:14:00",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=8040"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "2:15:43",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=8143"
+   }
+  ],
+  "ss": [
+   "Pistonlu farm ve köylü ticaret sırası",
+   "Dev buğday tarlası, iki yanı kamış",
+   "Sandık duvarı ve xAdl1",
+   "Sandıklar ve doğal kayraktaşı tavan (yer bu tavandan bulundu)"
   ]
  },
  {
