@@ -1,63 +1,5 @@
 [
  {
-  "id": "manamanrui",
-  "ad": "manamanrui",
-  "para": "97.9K",
-  "x": 52229,
-  "y": -47,
-  "z": -48367,
-  "durum": "git",
-  "n": 5,
-  "kisa": "Dev sandık salonu, 50 yığın balçık bloğu, İskelet Spawner",
-  "var": "İki sıra çift sandıklı dev salon, balçık bloğu sandığı, İskelet Spawner, camlı su asansörü, sandık kulesi, pembe oda.",
-  "sence": "Yazan yer pembe oda. Büyük salon hemen doğusunda, 10 blok aşağıda.",
-  "kanit": "Yer, salonun iki doğal kayraktaşı duvarından bulundu.",
-  "yayin": "manamanrui (Kick), 31 Aralık, 3:20-42:20 ve 1:42:00-1:51:20",
-  "gun": "2026-12-31",
-  "ikon": "spawner",
-  "tur": "depo",
-  "puan": 9,
-  "deger": "Değer",
-  "nedir": "manamanrui, whoischat, Bozuk_Keddy ve Sirxan_ssn’nin ortak ana base’i. Yer altında dev bir salon, bir duvarı boydan boya iki sıra çift sandık. Ortada camlı su asansörü ve sandık kulesi, batısında 10 blok yukarıda yaşadıkları pembe oda var.",
-  "ganimet": "Asansörün yanındaki sandıkta 50 yığına yakın Balçık Bloğu var, oyun bir yığınını yaklaşık 2.880$ gösteriyor. Bir sandıkta karışık malzeme, bir kısmında kabak görüldü.",
-  "cikar": "Balçık sandığı tek başına yaklaşık 144 bin dolar ediyor. Sahibinin 98K parası ve tam netherit seti var.",
-  "risk": "Yayıncı base’in içinde F3 ekranını açık unuttu, yeri başkaları da görmüş olabilir. Dört kişi oynuyor ve setliler. Balçıkları satıyor olabilirler. Duvardaki sandıklardan açılanlarda yalnız kabak vardı, çoğu boş olabilir.",
-  "spawner_not": "Süreli İskelet Spawner. Pembe odanın altında kuruluydu ve çalışıyordu (29:08), sonra yerinden söküldü ve manamanrui’nin üstünde kaldı. Süresi 30 Ocak 2027’de bitiyor.",
-  "ss": [
-   "Salonun iki sıra sandık duvarı",
-   "Salon yukarıdan, lambalı duvar",
-   "Balçık Bloğu dolu sandık",
-   "İskelet Spawner",
-   "Arkadaki iki doğal duvar (yer buradan bulundu)"
-  ],
-  "spawner": true,
-  "buyukluk": "Dev",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "manamanrui",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "31:32",
-    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=1892"
-   },
-   {
-    "kanal": "manamanrui",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "12:26",
-    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=746"
-   },
-   {
-    "kanal": "manamanrui",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "39:40",
-    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=2380"
-   }
-  ]
- },
- {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -3336,6 +3278,58 @@
    "Depo ve büyü odası, solda netherit zırhlı sahibi",
    "Sandıklar ve Nether portalı",
    "Uzun havuç ve buğday salonu"
+  ]
+ },
+ {
+  "id": "manamanrui",
+  "ad": "manamanrui",
+  "para": "97.9K",
+  "x": 52229,
+  "y": -47,
+  "z": -48367,
+  "durum": "gidildi",
+  "n": 5,
+  "kisa": "Dev sandık salonu, 50 yığın balçık bloğu, İskelet Spawner",
+  "var": "İki sıra çift sandıklı dev salon, balçık bloğu sandığı, İskelet Spawner, camlı su asansörü, sandık kulesi, pembe oda.",
+  "sence": "",
+  "kanit": "Yer, salonun iki doğal kayraktaşı duvarından bulundu.",
+  "yayin": "manamanrui (Kick), 31 Aralık, 3:20-42:20 ve 1:42:00-1:51:20",
+  "gun": "2026-12-31",
+  "damga": "Patladı",
+  "sonuc": "1 Ocak’ta patlatıldı.",
+  "ikon": "spawner",
+  "tur": "depo",
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "manamanrui",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "31:32",
+    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=1892"
+   },
+   {
+    "kanal": "manamanrui",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "12:26",
+    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=746"
+   },
+   {
+    "kanal": "manamanrui",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "39:40",
+    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=2380"
+   }
+  ],
+  "ss": [
+   "Salonun iki sıra sandık duvarı",
+   "Salon yukarıdan, lambalı duvar",
+   "Balçık Bloğu dolu sandık",
+   "İskelet Spawner",
+   "Arkadaki iki doğal duvar (yer buradan bulundu)"
   ]
  },
  {
