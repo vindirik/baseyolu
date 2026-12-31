@@ -96,6 +96,56 @@
   ]
  },
  {
+  "id": "mastar16",
+  "ad": "Mastar16",
+  "para": "175.2K",
+  "x": 20171,
+  "y": 16,
+  "z": -9639,
+  "durum": "git",
+  "n": 4,
+  "kisa": "Taş tuğlalı dev salon, duvar dolusu sandık, 11 totem",
+  "var": "Duvar dolusu sandık, 11 totemli sandık, ocak duvarı, büyü köşesi, raylı koridor, yumurta ve bal kabağı farmı, arılar.",
+  "sence": "Yazan yer salonun içi. Altında merdivenli taş oda var.",
+  "kanit": "Yer, alt odanın doğal taş duvarlarından bulundu.",
+  "yayin": "wegu-kawwy (Kick), 31 Aralık, 42:20-46:40 ve 59:30-1:01:00",
+  "gun": "2026-12-31",
+  "ikon": "sandik",
+  "tur": "depo farm",
+  "puan": 8,
+  "deger": "Değer",
+  "nedir": "Mastar16’nın ana base’i. Taş tuğladan dev bir salon: duvarlar boydan boya sandık, kendi büyü ve fırın köşesi var. Yanda raylı uzun koridor, altta merdivenle inilen yumurta ve bal kabağı farmı ile arılar duruyor.",
+  "ganimet": "Açılan normal sandıkta 11 totem vardı. Alt kattaki sandıklar yumurta ve bal kabağı dolu. Duvardaki sandıkların çoğu açılmadı.",
+  "cikar": "20’den fazla çift sandık, sandıkta 11 totem, farm sandıkları, ocak duvarı ve büyü köşesi. Mastar16’nın parası 175.2K, üstünde tam zırh var.",
+  "risk": "Yer, salonun hemen altındaki merdivenli odadan bulundu. O oda y 7-13 arasında; salon tam üstünde, y 16 dolayında.",
+  "spawner_not": "Yayında spawner görülmedi.",
+  "ss": [
+   "Köşedeki sandık duvarı ve Mastar16",
+   "Taş tuğlalı dev salon",
+   "Sandıkta 11 totem",
+   "Merdivenli alt oda (yer bu taş duvardan bulundu)"
+  ],
+  "spawner": false,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "44:45",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=2685"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "59:36",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=3576"
+   }
+  ]
+ },
+ {
   "id": "aakiff42",
   "ad": "aakiff42",
   "para": "103.6K",
@@ -560,30 +610,30 @@
  {
   "id": "saregoss2",
   "ad": "saregoss (yeni base)",
-  "para": "300.8K",
+  "para": "364.6K",
   "x": 74746,
   "y": -30,
   "z": 28797,
   "durum": "git",
   "n": 3,
-  "kisa": "Yatırımlık: yeni kazılan dev salon, farm kuruluyor",
-  "var": "Dümdüz dev kayraktaşı salon, farm çizgileri, birkaç sandık.",
-  "sence": "Yazan yer salonun içi. Şimdi boş sayılır, birkaç gün bekle.",
+  "kisa": "Yatırımlık: yeni dev salon, sandıklar dolmaya başladı",
+  "var": "Dümdüz dev kayraktaşı salon, farm çizgileri, uzun sandık sırası.",
+  "sence": "Yazan yer salonun içi. Yeni doluyor, birkaç gün beklersen daha çok çıkar.",
   "kanit": "Yer, salonun doğal kayraktaşı zemininden bulundu.",
-  "yayin": "dragonlite (Kick), 31 Aralık, 0:02 ve 1:44:39",
+  "yayin": "dragonlite (Kick), 31 Aralık, 0:02, 1:44:39 ve 2:08:56",
   "gun": "2026-12-31",
   "ikon": "spawner",
   "tur": "farm",
   "puan": 6,
   "deger": "Fena değil",
-  "nedir": "saregoss’un patlatılan base’inden sonra kazdığı yeni yer. Kayraktaşında dev, dümdüz bir salon açıyor; yerde yeni farmın çizgileri duruyor. Daha yapım aşamasında.",
-  "ganimet": "Şimdilik az: salonun köşesinde birkaç sandık görünüyor, açılmadı.",
-  "cikar": "Şu an az eşya var. saregoss 300.8K paralı ve büyük farm kuruyor, birkaç gün sonra asıl değerini bulur.",
+  "nedir": "saregoss’un patlatılan base’inden sonra kazdığı yeni yer. Kayraktaşında dev, dümdüz bir salon açıyor; yerde yeni farmın çizgileri duruyor. Duvar dibine sandıkları dizmeye başladı, daha yapım aşamasında.",
+  "ganimet": "7 kadar çift sandıklı uzun bir sıra kurdu. Açtığı sandıkta 83 elmas, 91 lapis, altın ve demir vardı.",
+  "cikar": "83 elmas ve sandık sırası var, içi her gün doluyor. saregoss 364.6K paralı ve büyük farm kuruyor.",
   "risk": "Yatırımlık: şimdi patlatma, farm bitince git. saregoss saatlerce içeride kazıyor.",
   "spawner_not": "saregoss’un elinde iskelet spawner’ı görüldü, bir ara ihaleye koydu. Base’e kurulu spawner görülmedi.",
   "ss": [
    "Dev salon, yerde farm çizgileri, elinde iskelet spawner’ı",
-   "Salonun kazılan ucu",
+   "Duvar dibindeki sandık sırası",
    "Salonun yayın sonundaki hâli"
   ],
   "spawner": true,
@@ -1285,7 +1335,7 @@
   "y": 49,
   "z": 2231,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Dev kumtaşı salon, karpuz tarlası, onlarca köylü, iskelet spawner'ı",
   "var": "Çok büyük kumtaşı salon: pistonlu karpuz ve balkabağı tarlası, vagonlu toplama, onlarca çiftçi, iksirci ve kütüphaneci köylü, çift sandık duvarları, kitaplık, örs, yüksek fırınlar, su asansörü. Duvarda kumtaşıyla gizlenmiş kısa tünelin ucunda iskelet spawner'ı var.",
   "sence": "Sahibi 27 Aralık gecesi sökmeye başladı: fenerin zümrüt bloklarını ve tarlanın pistonlarını aldı, bir spawner'ı ender sandığına koydu. Köylüler ve birkaç sandık kalmış olabilir, bu tahmin. Daha önce burada 2.300 kadar zümrüt ve 40 kadar büyülü kitap görülmüştü.",
@@ -1303,8 +1353,7 @@
   "ss": [
    "Karpuz tarlası ve köylüler",
    "İskelet spawner'ının menüsü",
-   "Zümrüt sandığı: 37 yığın kadar",
-   "Büyülü kitap sandığı"
+   "Zümrüt sandığı: 37 yığın kadar"
   ],
   "spawner": false,
   "buyukluk": "Dev",
@@ -1327,7 +1376,7 @@
   "y": -15,
   "z": -74324,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Yer altında küçük oda: sniffer, çiçek koleksiyonu, iki sandık",
   "var": "Kırık kayraktaşı oda, sniffer, çerçeveli çiçek koleksiyonu, iki geniş sandık, iki fırın.",
   "sence": "İki geniş sandık var, ikisi de videoda açıldı: çiçekler, yapı malzemesi, bir elmas miğfer, 8 altın külçe, 1 zümrüt. Asıl eşyaları ender sandığında, o alınamaz.",
@@ -1345,8 +1394,7 @@
   "ss": [
    "Sniffer’ın durduğu oda, sandıklar ve fırınlar",
    "Çerçeveli çiçek koleksiyonu",
-   "Çiçek bahçesi",
-   "Açılan sandık: çoğu çiçek"
+   "Çiçek bahçesi"
   ],
   "spawner": false,
   "buyukluk": "Küçük",
@@ -1376,7 +1424,7 @@
   "y": -35,
   "z": 45537,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Kayraktaşına oyulmuş düzenli base, köylü dükkânları ve kamış farmı",
   "var": "Raylı uzun bir koridor var; iki yanında yün duvarlı, ışık taşlı köylü dükkânları dizili. Koridorun ucunda sulu büyük kamış tarlası, iki çift sandık ve ender sandığı duruyor. Yanında kitaplıklı tam büyü odası var.",
   "sence": "En işe yarayanı büyü masası ve 25-30 kadar kitaplık (ipeksi dokunuş ister), sonra kamış. Oyuncunun 164 parası var, sandıklardan büyük şey beklemeyin.",
@@ -1393,8 +1441,7 @@
   "ss": [
    "Raylı koridor ve sulu şeker kamışı tarlası",
    "İki yanı beyaz yün ve ışık taşlı köylü dükkânları",
-   "Büyü masası, etrafı baştan aşağı kitaplık",
-   "Dükkândaki köylü ve boş uzayan koridor"
+   "Büyü masası, etrafı baştan aşağı kitaplık"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -1417,7 +1464,7 @@
   "y": -57,
   "z": -43770,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Büyük cam farm düzeneği, geniş mağara",
   "var": "Geniş kayraktaşı mağarada cam kaplı büyük bir farm düzeneği, altında toplama sandıkları, fırınlar ve çalışma alanı.",
   "sence": "4-5 sandık var ve yayında açılan sandık boştu. Makineden huni, cam, gözlemci gibi redstone parçaları sökülebilir, fazlası zor.",
@@ -1434,8 +1481,7 @@
   "ss": [
    "Camlı makine, yanında sandıklar ve Kuwayawi",
    "Makinenin yandan görünüşü, geri kalan oda boş",
-   "Çalışma masası, tek sandık ve makine",
-   "Makinenin arkası: sandıklar, huniler, köşede fırın"
+   "Çalışma masası, tek sandık ve makine"
   ],
   "spawner": false,
   "buyukluk": "Küçük",
@@ -1488,7 +1534,7 @@
   "y": -56,
   "z": 23949,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "Kayraktaşı oda, netherite takım",
   "var": "Geniş kayraktaşı oda: havuz, sandıklar, fırınlar, ender sandığı ve küçük pistonlu bir düzenek.",
   "sence": "Görünen sandık 3-4 tane, o yüzden çok şey beklemeyin. Asıl değerli olan oyuncunun üstündeki netherite takım.",
@@ -1505,8 +1551,7 @@
   "ss": [
    "Mascard netherite zırhla; solda çift sandık, yatak ve çalışma masası",
    "Küçük pistonlu düzenek ve havuz, oda boş",
-   "İki sandık, yatak ve fırınlar",
-   "Fırın sırası, sandık ve ender sandığı"
+   "İki sandık, yatak ve fırınlar"
   ],
   "spawner": false,
   "buyukluk": "Küçük",
