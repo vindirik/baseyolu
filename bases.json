@@ -473,6 +473,50 @@
   ]
  },
  {
+  "id": "orbitareal",
+  "ad": "OrbitaReal + ksenofeys",
+  "para": "14.1K",
+  "x": -20043,
+  "y": -58,
+  "z": -46478,
+  "durum": "git",
+  "n": 5,
+  "kisa": "26 elmas zırh, 31 alet, 170 zümrüt, dev farm salonu",
+  "var": "Tabelalı çift sandıklar, elmas zırh ve alet sandıkları, zümrüt, elmas, kitap, iksir masaları, örs, nether yumrusu tarlası.",
+  "sence": "Yazan yer farm salonunun içi. Sandıkların olduğu nether tuğlalı oda salona açılıyor.",
+  "kanit": "Yer, farm salonunun doğal kayraktaşı zemininden bulundu.",
+  "yayin": "Orbita Real (YouTube), 31 Aralık, 25:00-51:20",
+  "gun": "2026-12-31",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 7,
+  "deger": "Fena değil",
+  "nedir": "OrbitaReal ve ksenofeys’in ana base’i. Nether tuğlası ve taş tuğladan yapılmış uzun bir depo odası var, sandıkların üstünde tabela asılı. Hemen yanında dev bir farm salonu kazılmış, içinde ray döşeli katlar ve nether yumrusu tarlası duruyor.",
+  "ganimet": "Bir sandıkta 26 kadar elmas zırh parçası, iki de mor görünen parça var (büyük ihtimalle netherit). Başka bir sandıkta 31 alet ve kılıç duruyor, çoğu elmas. Bir sandıkta da 170 kadar zümrüt, 36 elmas ve 3 büyülü kitap göründü.",
+  "cikar": "Üç dolu sandık yayında açılıp gösterildi, yani içleri biliniyor. İksir masaları, örsler ve ocaklar da aynı odada.",
+  "risk": "İki kişi oynuyor. Paraları az (3,8K ve 14,1K), değer sandıktaki eşyada. 31 Aralık gecesi hâlâ oradaydılar.",
+  "spawner_not": "Yayında spawner görünmedi.",
+  "ss": [
+   "Tabelalı sandıkların olduğu depo odası",
+   "Kazılmış dev farm salonu",
+   "Zırh sandığı, 26 kadar elmas parça",
+   "Alet sandığı, 31 parça",
+   "Zümrüt, elmas ve kitap sandığı"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Orbita Real",
+    "yer": "YouTube",
+    "tarih": "31 Aralık",
+    "dk": "25:00",
+    "url": "https://youtu.be/xvq3xWsmuSU?t=1500"
+   }
+  ]
+ },
+ {
   "id": "lorescantwinish",
   "ad": "LoresCantWinish ve IamNazz",
   "para": "7–31K",
@@ -1420,7 +1464,7 @@
   "y": -23,
   "z": -24457,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "111 elmas ve 30 kitap görülen dev mağara",
   "var": "Kocaman bir mağaranın içi: sıra sıra çift sandık duvarı, çok büyük buğday tarlası, kaktüs farmı, fırınlar.",
   "sence": "Eskiden bir sandıkta 111 elmas ve 30 kadar büyülü kitap, bir başkasında totem vardı. 28 Aralık 23:52-23:59 arasında Revy'nin yayınında sandık duvarı görünmedi, tarla sökülmüştü. Sandıkları kimin aldığını bilmiyoruz.",
@@ -1439,8 +1483,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Solda sandık duvarı, arkada buğday tarlası; sahibi havuzun yanında",
-   "Sandık yığını, ender sandığı ve çalışma masası; MehmetOzergg karşıda",
-   "Üç kat çift sandık duvarı, önünde havuz"
+   "Sandık yığını, ender sandığı ve çalışma masası; MehmetOzergg karşıda"
   ],
   "spawner": false,
   "buyukluk": "Dev",
@@ -1463,7 +1506,7 @@
   "y": 49,
   "z": 2231,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Dev kumtaşı salon, karpuz tarlası, onlarca köylü, iskelet spawner'ı",
   "var": "Çok büyük kumtaşı salon: pistonlu karpuz ve balkabağı tarlası, vagonlu toplama, onlarca çiftçi, iksirci ve kütüphaneci köylü, çift sandık duvarları, kitaplık, örs, yüksek fırınlar, su asansörü. Duvarda kumtaşıyla gizlenmiş kısa tünelin ucunda iskelet spawner'ı var.",
   "sence": "Sahibi 27 Aralık gecesi sökmeye başladı: fenerin zümrüt bloklarını ve tarlanın pistonlarını aldı, bir spawner'ı ender sandığına koydu. Köylüler ve birkaç sandık kalmış olabilir, bu tahmin. Daha önce burada 2.300 kadar zümrüt ve 40 kadar büyülü kitap görülmüştü.",
@@ -1480,8 +1523,7 @@
   "spawner_not": "İskelet spawner'ı vardı. Sahibi 27 Aralık gecesi bir spawner'ı ender sandığına koydu, büyük ihtimalle buradaki.",
   "ss": [
    "Karpuz tarlası ve köylüler",
-   "İskelet spawner'ının menüsü",
-   "Zümrüt sandığı: 37 yığın kadar"
+   "İskelet spawner'ının menüsü"
   ],
   "spawner": false,
   "buyukluk": "Dev",
@@ -1504,7 +1546,7 @@
   "y": -15,
   "z": -74324,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Yer altında küçük oda: sniffer, çiçek koleksiyonu, iki sandık",
   "var": "Kırık kayraktaşı oda, sniffer, çerçeveli çiçek koleksiyonu, iki geniş sandık, iki fırın.",
   "sence": "İki geniş sandık var, ikisi de videoda açıldı: çiçekler, yapı malzemesi, bir elmas miğfer, 8 altın külçe, 1 zümrüt. Asıl eşyaları ender sandığında, o alınamaz.",
@@ -1521,8 +1563,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Sniffer’ın durduğu oda, sandıklar ve fırınlar",
-   "Çerçeveli çiçek koleksiyonu",
-   "Çiçek bahçesi"
+   "Çerçeveli çiçek koleksiyonu"
   ],
   "spawner": false,
   "buyukluk": "Küçük",
@@ -1552,7 +1593,7 @@
   "y": -35,
   "z": 45537,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Kayraktaşına oyulmuş düzenli base, köylü dükkânları ve kamış farmı",
   "var": "Raylı uzun bir koridor var; iki yanında yün duvarlı, ışık taşlı köylü dükkânları dizili. Koridorun ucunda sulu büyük kamış tarlası, iki çift sandık ve ender sandığı duruyor. Yanında kitaplıklı tam büyü odası var.",
   "sence": "En işe yarayanı büyü masası ve 25-30 kadar kitaplık (ipeksi dokunuş ister), sonra kamış. Oyuncunun 164 parası var, sandıklardan büyük şey beklemeyin.",
@@ -1568,8 +1609,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Raylı koridor ve sulu şeker kamışı tarlası",
-   "İki yanı beyaz yün ve ışık taşlı köylü dükkânları",
-   "Büyü masası, etrafı baştan aşağı kitaplık"
+   "İki yanı beyaz yün ve ışık taşlı köylü dükkânları"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -1592,7 +1632,7 @@
   "y": -57,
   "z": -43770,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Büyük cam farm düzeneği, geniş mağara",
   "var": "Geniş kayraktaşı mağarada cam kaplı büyük bir farm düzeneği, altında toplama sandıkları, fırınlar ve çalışma alanı.",
   "sence": "4-5 sandık var ve yayında açılan sandık boştu. Makineden huni, cam, gözlemci gibi redstone parçaları sökülebilir, fazlası zor.",
@@ -1608,8 +1648,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Camlı makine, yanında sandıklar ve Kuwayawi",
-   "Makinenin yandan görünüşü, geri kalan oda boş",
-   "Çalışma masası, tek sandık ve makine"
+   "Makinenin yandan görünüşü, geri kalan oda boş"
   ],
   "spawner": false,
   "buyukluk": "Küçük",
@@ -1662,7 +1701,7 @@
   "y": -56,
   "z": 23949,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Kayraktaşı oda, netherite takım",
   "var": "Geniş kayraktaşı oda: havuz, sandıklar, fırınlar, ender sandığı ve küçük pistonlu bir düzenek.",
   "sence": "Görünen sandık 3-4 tane, o yüzden çok şey beklemeyin. Asıl değerli olan oyuncunun üstündeki netherite takım.",
@@ -1678,8 +1717,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Mascard netherite zırhla; solda çift sandık, yatak ve çalışma masası",
-   "Küçük pistonlu düzenek ve havuz, oda boş",
-   "İki sandık, yatak ve fırınlar"
+   "Küçük pistonlu düzenek ve havuz, oda boş"
   ],
   "spawner": false,
   "buyukluk": "Küçük",
