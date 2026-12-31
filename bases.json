@@ -308,6 +308,63 @@
   ]
  },
  {
+  "id": "voiddemonslayer",
+  "ad": "VoidDemonSlayer",
+  "para": "5K",
+  "x": -18388,
+  "y": -54,
+  "z": -38243,
+  "durum": "git",
+  "n": 4,
+  "kisa": "Damalı dev salon, 60’tan fazla çift sandık",
+  "var": "Dört kat çift sandıklı duvarlar, Nether kapısı, fırınlar, kayraktaşı geçit.",
+  "sence": "Yazan yer geçidin içi, salon hemen batısında. Sandıkların içi görülmedi.",
+  "kanit": "Yer, geçidin doğal kayraktaşı zemin ve duvarından bulundu.",
+  "yayin": "wegu-kawwy (Kick), 31 Aralık, 5:16-6:18",
+  "gun": "2026-12-31",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 7,
+  "deger": "Fena değil",
+  "nedir": "VoidDemonSlayer’ın ana depo salonu. Damalı dev oda; iki uzun duvarı ve arka duvarı dört kat çift sandıkla dolu. Ortada Nether kapısı ve fırınlar, bir ucunda kayraktaşı geçit var.",
+  "ganimet": "Sandıklar yayında açılmadı, içlerinde ne olduğu bilinmiyor. Açılan tek sandık ender sandığıydı, o sayılmaz.",
+  "cikar": "60’tan fazla çift sandık ve bir Domuz Spawner. Oyuncunun parası az ama üstünde tam elmas zırh var.",
+  "risk": "Sandıkların dolu olup olmadığı görülmedi. Spawner süreli ve domuz, değeri düşük. Yazan yer salonun kayraktaşı geçidi; salon hemen batısında başlıyor.",
+  "spawner_not": "Süreli Domuz Spawner. VoidDemonSlayer elinde gösterdi (48:10). Yayında yere konmuş hâli görülmedi. Süresi 30 Ocak 2027’de bitiyor.",
+  "ss": [
+   "Dört kat sandıklı dev salon",
+   "Karşı duvardaki sandıklar",
+   "Kayraktaşı geçit (yer buradan bulundu)",
+   "VoidDemonSlayer’ın elindeki Domuz Spawner"
+  ],
+  "spawner": true,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "48:10",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2cdb7-7ca0-7a54-8b35-c195e172b360?t=2890"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "5:51",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2cdb7-7ca0-7a54-8b35-c195e172b360?t=351"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "5:37",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2cdb7-7ca0-7a54-8b35-c195e172b360?t=337"
+   }
+  ]
+ },
+ {
   "id": "mehmet054",
   "ad": "Mehmet054",
   "para": "231.8K",
@@ -704,55 +761,6 @@
     "tarih": "26 Aralık",
     "dk": "1:12:32",
     "url": "https://youtu.be/616CdPzgsgQ?t=4352"
-   }
-  ]
- },
- {
-  "id": "voiddemonslayer",
-  "ad": "VoidDemonSlayer",
-  "para": "5K",
-  "x": -18388,
-  "y": -54,
-  "z": -38243,
-  "durum": "git",
-  "n": 3,
-  "kisa": "Damalı dev salon, 60’tan fazla çift sandık",
-  "var": "Dört kat çift sandıklı duvarlar, Nether kapısı, fırınlar, kayraktaşı geçit.",
-  "sence": "Yazan yer geçidin içi, salon hemen batısında. Sandıkların içi görülmedi.",
-  "kanit": "Yer, geçidin doğal kayraktaşı zemin ve duvarından bulundu.",
-  "yayin": "wegu-kawwy (Kick), 31 Aralık, 5:16-6:18",
-  "gun": "2026-12-31",
-  "ikon": "sandik",
-  "tur": "depo",
-  "puan": 6,
-  "deger": "Fena değil",
-  "nedir": "VoidDemonSlayer’ın ana depo salonu. Damalı dev oda; iki uzun duvarı ve arka duvarı dört kat çift sandıkla dolu. Ortada Nether kapısı ve fırınlar, bir ucunda kayraktaşı geçit var.",
-  "ganimet": "Sandıklar yayında açılmadı, içlerinde ne olduğu bilinmiyor. Açılan tek sandık ender sandığıydı, o sayılmaz.",
-  "cikar": "60’tan fazla çift sandık. Oyuncunun parası az (5K) ama üstünde tam elmas zırh var.",
-  "risk": "Sandıkların dolu olup olmadığı görülmedi. Yazan yer salonun kayraktaşı geçidi; salon hemen batısında başlıyor.",
-  "spawner_not": "Yayında spawner görülmedi.",
-  "ss": [
-   "Dört kat sandıklı dev salon",
-   "Karşı duvardaki sandıklar",
-   "Kayraktaşı geçit (yer buradan bulundu)"
-  ],
-  "spawner": false,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "wegu-kawwy",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "5:51",
-    "url": "https://kick.com/wegu-kawwy/videos/01a2cdb7-7ca0-7a54-8b35-c195e172b360?t=351"
-   },
-   {
-    "kanal": "wegu-kawwy",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "5:37",
-    "url": "https://kick.com/wegu-kawwy/videos/01a2cdb7-7ca0-7a54-8b35-c195e172b360?t=337"
    }
   ]
  },
@@ -1352,7 +1360,7 @@
   "y": -23,
   "z": -24457,
   "durum": "gitme",
-  "n": 4,
+  "n": 3,
   "kisa": "111 elmas ve 30 kitap görülen dev mağara",
   "var": "Kocaman bir mağaranın içi: sıra sıra çift sandık duvarı, çok büyük buğday tarlası, kaktüs farmı, fırınlar.",
   "sence": "Eskiden bir sandıkta 111 elmas ve 30 kadar büyülü kitap, bir başkasında totem vardı. 28 Aralık 23:52-23:59 arasında Revy'nin yayınında sandık duvarı görünmedi, tarla sökülmüştü. Sandıkları kimin aldığını bilmiyoruz.",
@@ -1372,8 +1380,7 @@
   "ss": [
    "Solda sandık duvarı, arkada buğday tarlası; sahibi havuzun yanında",
    "Sandık yığını, ender sandığı ve çalışma masası; MehmetOzergg karşıda",
-   "Üç kat çift sandık duvarı, önünde havuz",
-   "Kaktüs farmı ve yanındaki su"
+   "Üç kat çift sandık duvarı, önünde havuz"
   ],
   "spawner": false,
   "buyukluk": "Dev",
