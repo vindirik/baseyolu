@@ -146,6 +146,49 @@
   ]
  },
  {
+  "id": "virexons",
+  "ad": "VirexonS",
+  "para": "539.8K",
+  "x": -29574,
+  "y": 19,
+  "z": 18437,
+  "durum": "git",
+  "n": 4,
+  "kisa": "Cam zeminli salon, sandık duvarı, kitapçı köylüler",
+  "var": "İki sıra çift sandık, ocaklar, kitap satan köylüler, arı bahçesi, ender incisi düzeneği.",
+  "sence": "Yazan yer salonun cam zemininin üstü. Arı bahçesi 4 blok altında. Sandık duvarı batıda, ocaklar doğuda, köylü koridoru kuzeyde.",
+  "kanit": "Yer, cam zeminin altındaki bahçenin çiçeklerinden bulundu: 13 çiçeğin 13’ü de bu yerde tuttu.",
+  "yayin": "Capyyman (YouTube), 1 Ocak yayını, 16:29-19:02",
+  "gun": "2027-01-01",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 8,
+  "deger": "Değer",
+  "nedir": "VirexonS’un base’i. Ahşap ve kayraktaşı tuğladan yapılmış, yer altında. Cam zeminli büyük bir salonu, salonun altında arı bahçesi, kuzeyinde de büyü kitabı satan köylülerin durduğu uzun bir koridor var.",
+  "ganimet": "Salonun batı duvarında iki sıra çift sandık var. Üstlerindeki çerçevelerde elmas zırh, kazma, balta gibi eşyalar asılı. Koridorda da üst üste çift sandıklar ve bir ender sandığı duruyor. Sandıklar yayında açılmadı, içlerini bilmiyorum.",
+  "cikar": "Sahibinin 539.8K parası var, tam setli. Sandıklar türüne göre ayrılmış, 12 kadar ocak ve kitapçı köylüler var. Yaşanan bir base.",
+  "risk": "1 Ocak 15:41’de sahibi içerideydi. Küçük odada üç kişilik ender incisi düzeneği var, haber alınca hemen geri dönebilirler.",
+  "spawner_not": "Bu yayında spawner görülmedi.",
+  "ss": [
+   "Cam zeminli salon: solda ocaklar, sağda sandıklar",
+   "Kitap satan köylülerin koridoru",
+   "Koridordaki sandıklar ve ender sandığı",
+   "Geri dönüş için ender incisi düzeneği"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Capyyman",
+    "yer": "YouTube",
+    "tarih": "",
+    "dk": "16:29",
+    "url": "https://youtu.be/kozORc1ChDo?t=989"
+   }
+  ]
+ },
+ {
   "id": "aakiff42",
   "ad": "aakiff42",
   "para": "103.6K",
@@ -254,56 +297,6 @@
     "tarih": "26 Aralık",
     "dk": "25:46",
     "url": "https://youtu.be/616CdPzgsgQ?t=1546"
-   }
-  ]
- },
- {
-  "id": "mehmet054",
-  "ad": "Mehmet054",
-  "para": "231.8K",
-  "x": 61300,
-  "y": -48,
-  "z": 1145,
-  "durum": "git",
-  "n": 4,
-  "kisa": "Yer altında dev oyuk, farm ve sıra sıra sandık",
-  "var": "Camlı su kanalları, kızıltaş düzeneği, raylı alt kat, fırınlar, çift sandık sıraları.",
-  "sence": "Yazan yer farmın yanı. Bulduğumuz köşe 61257 / -48 / 1141, aynı boşluğun batı ucu.",
-  "kanit": "Yer, boşluğun doğal kayraktaşı duvarından bulundu.",
-  "yayin": "wegu-kawwy (Kick), 31 Aralık, 21:40-30:40",
-  "gun": "2026-12-31",
-  "ikon": "sandik",
-  "tur": "farm",
-  "puan": 7,
-  "deger": "Değer",
-  "nedir": "Mehmet054’ün ana base’i. Yer altında baştan sona oyulmuş dev bir boşluk. İçinde çimenli katlar, camlı uzun su kanalları, kızıltaş düzeneği, güçlendirilmiş raylı alt kat ve sandıklı uzun bir oda var.",
-  "ganimet": "İki normal sandık açıldı: biri 47 yığın taş, öbüründe 12 yığın bambu bloğu vardı. Uzun odada ve su kanallarının yanında sıra sıra çift sandık duruyor, onların içi görülmedi. Ender sandığındakiler sayılmaz.",
-  "cikar": "Sahibinin 231.8K parası var ve büyülü netherit setli. Sandık sırası, fırınlar, örs ve büyük bir farm düzeneği var.",
-  "risk": "Açılan sandıklarda pahalı eşya görülmedi. Yayında WeansSama ve Mertugv de içerideydi, kalabalık olabilir.",
-  "spawner_not": "Yayında spawner görülmedi.",
-  "ss": [
-   "Oyulmuş dev boşluk",
-   "Alttaki sandıklı uzun oda",
-   "Kızıltaş düzeneği ve su kanalları",
-   "Farmın yukarıdan görünüşü"
-  ],
-  "spawner": false,
-  "buyukluk": "Dev",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "wegu-kawwy",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "22:10",
-    "url": "https://kick.com/wegu-kawwy/videos/01a2cdb7-7ca0-7a54-8b35-c195e172b360?t=1330"
-   },
-   {
-    "kanal": "wegu-kawwy",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "21:46",
-    "url": "https://kick.com/wegu-kawwy/videos/01a2cdb7-7ca0-7a54-8b35-c195e172b360?t=1306"
    }
   ]
  },
@@ -3506,6 +3499,51 @@
   "son": "2027-01-01-041"
  },
  {
+  "id": "mehmet054",
+  "ad": "Mehmet054",
+  "para": "231.8K",
+  "x": 61300,
+  "y": -48,
+  "z": 1145,
+  "durum": "gidildi",
+  "n": 4,
+  "kisa": "Yer altında dev oyuk, farm ve sıra sıra sandık",
+  "var": "Camlı su kanalları, kızıltaş düzeneği, raylı alt kat, fırınlar, çift sandık sıraları.",
+  "sence": "",
+  "kanit": "Yer, boşluğun doğal kayraktaşı duvarından bulundu.",
+  "yayin": "wegu-kawwy (Kick), 31 Aralık, 21:40-30:40",
+  "gun": "2026-12-31",
+  "damga": "Gidildi",
+  "sonuc": "1 Ocak’ta gidildi. Eşyaları alınmadı, listeden kaldırıldı.",
+  "ikon": "sandik",
+  "tur": "farm",
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "22:10",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2cdb7-7ca0-7a54-8b35-c195e172b360?t=1330"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "21:46",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2cdb7-7ca0-7a54-8b35-c195e172b360?t=1306"
+   }
+  ],
+  "ss": [
+   "Oyulmuş dev boşluk",
+   "Alttaki sandıklı uzun oda",
+   "Kızıltaş düzeneği ve su kanalları",
+   "Farmın yukarıdan görünüşü"
+  ],
+  "son": "2027-01-01-045"
+ },
+ {
   "id": "orbitareal",
   "ad": "OrbitaReal + ksenofeys",
   "para": "14.1K",
@@ -3908,7 +3946,7 @@
   "y": -20,
   "z": 5313,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Domuz spawner’lı dev mağara base, kamış tarlası",
   "var": "Dev mağara salonu, domuz spawner’ı, 20 kadar çift sandık, kocaman kamış tarlası.",
   "sence": "",
@@ -3939,8 +3977,7 @@
   ],
   "ss": [
    "Sandık sırası ve YakupKE",
-   "Mağara salonu: yer bu zeminden bulundu",
-   "Dev kamış tarlası, TALHA_KRBC tarlada"
+   "Mağara salonu: yer bu zeminden bulundu"
   ],
   "son": "2026-12-31-032"
  },
@@ -3952,7 +3989,7 @@
   "y": 40,
   "z": 35187,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Fıçı duvarlı uzun koridor, sandık duvarı, spawner ve lav çiftliği",
   "var": "İki yanı fıçı duvarlı uzun koridor, çift sandık duvarı, spawner, köylüler, büyü masası ve damlataşlı lav çiftliği var.",
   "sence": "",
@@ -3983,8 +4020,7 @@
   ],
   "ss": [
    "Sandık duvarı, spawner ve cemfol1337",
-   "Fıçı duvarlı koridor, Na6Ron önde",
-   "Lav çiftliği"
+   "Fıçı duvarlı koridor, Na6Ron önde"
   ],
   "son": "2026-12-29-016"
  },
@@ -3996,7 +4032,7 @@
   "y": 279,
   "z": -14110,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Gökyüzünde dev sandık duvarlı platform, içi dolu",
   "var": "Gökte, 279-281 yükseklikte platform: netherrack zemin, üstünde ray ve toprak. Çok katlı uzun sandık ve huni duvarları, dört sütun fırın, çalışma masası, ender sandığı ve çitli yolla bağlı küçük bir süs adası var.",
   "sence": "",
@@ -4027,8 +4063,7 @@
   ],
   "ss": [
    "Sandık duvarları, çalışma masası ve ender sandığı",
-   "Açılan sandık: elmas, demir ve kızıltaş blokları",
-   "Yandaki sandık: piston, sandık ve huni"
+   "Açılan sandık: elmas, demir ve kızıltaş blokları"
   ],
   "son": "2026-12-29-008"
  },
@@ -4040,7 +4075,7 @@
   "y": 41,
   "z": -74514,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Deniz dibinden kuyuyla inilen mor tavanlı depo",
   "var": "Deniz üstünde cam platform, altında deniz dibinde taş tuğla yapı. Oradan 1x1 kuyuyla inilir, dibi yaklaşık 0 yükseklikte. Aşağıda koridor, sonra ametist tavanlı büyük oda: iki duvar boyu sandık, fırınlar, büyü masası, örs, en az 6 iksir standı.",
   "sence": "",
@@ -4071,8 +4106,7 @@
   ],
   "ss": [
    "Sandık duvarı ve em12in34",
-   "Açılan sandık: elmas eşyalar",
-   "Oda: büyü masası, em12in34 ve Kadir01ka"
+   "Açılan sandık: elmas eşyalar"
   ],
   "son": "2026-12-29-011"
  },
@@ -4084,7 +4118,7 @@
   "y": 17,
   "z": -42689,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Domuz spawner'lı köylü ve kamış salonu",
   "var": "Oyuncunun koyduğu domuz spawner'ı, camlı pistonlu kamış farmı, köylü ticaret koridoru, en az 6 çift sandık.",
   "sence": "",
@@ -4108,8 +4142,7 @@
   ],
   "ss": [
    "Köylü yatakları, demir golem ve camlı kamış farmı",
-   "hopliter3712; sağda domuz spawner'ı, arkada kamış farmı",
-   "Köşedeki üst üste çift sandıklar"
+   "hopliter3712; sağda domuz spawner'ı, arkada kamış farmı"
   ],
   "son": "2026-12-29-014"
  },
