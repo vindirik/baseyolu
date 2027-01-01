@@ -575,6 +575,71 @@
   ]
  },
  {
+  "id": "mehmin",
+  "ad": "Mehmin",
+  "para": "27.2K",
+  "x": -38080,
+  "y": -21,
+  "z": 13208,
+  "durum": "git",
+  "n": 5,
+  "kisa": "Zeminde iskelet spawner’ı, elmas zırh dolu sandık, büyü köşesi",
+  "var": "1 iskelet spawner’ı, 8 kadar çift sandık, kitaplık, büyü masası, örs, ocaklar, ender sandığı, yeni kazılan büyük salon.",
+  "sence": "Yazan yer odanın ortası. Oda 8’e 8, X -38084 ile -38077, Z 13204 ile 13211 arası.",
+  "kanit": "Yer, odanın doğal kayraktaşı duvarlarından bulundu. İki ayrı kare aynı odayı verdi.",
+  "yayin": "eren01ee (Kick), 30 Aralık 12:20-23:00 ve 31 Aralık 2:40:30-2:45:00",
+  "gun": "2026-12-31",
+  "ikon": "spawner",
+  "tur": "spawner",
+  "puan": 7,
+  "deger": "Değer",
+  "nedir": "Mehmin’in ana base’i. Yerin altında 8’e 8 tek oda: sandıklar, kitaplıklı büyü köşesi, örs, ocaklar ve zeminde iskelet spawner’ı. 31 Aralık’ta yanına büyük bir salon daha kazılıyordu.",
+  "ganimet": "İskelet spawner’ı. Açılan bir çift sandıkta 8 elmas göğüslük, 4 elmas pantolon, elmas aletler, iksirler ve 10 yığından fazla obsidyen vardı.",
+  "cikar": "Küçük ama dolu. Spawner yerde tek başına, almak kolay. Elmas parçalar ve büyü köşesi de üstüne gelir.",
+  "risk": "Yayıncı eren01ee burada çok vakit geçiriyor, içeride 2-3 kişi olabilir. Eşyaların bir kısmı ender sandığında, o alınamaz.",
+  "spawner_not": "1 iskelet spawner’ı, büyü köşesinin yanında zeminde duruyor. Menüsü ve deposu açılıyor, yani oyuncu koymuş.",
+  "ss": [
+   "İskelet spawner’ı zeminde, arkada sandıklar",
+   "Oda: sandıklar, ocaklar, örs",
+   "İskelet spawner’ının menüsü",
+   "Açılan sandığın içi",
+   "Kitaplıklı büyü köşesi"
+  ],
+  "spawner": true,
+  "buyukluk": "Orta",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "eren01ee",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "21:20",
+    "url": "https://kick.com/eren01ee/videos/01a2c7f0-6430-749c-9230-89387c6b3ee8?t=1280"
+   },
+   {
+    "kanal": "eren01ee",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "22:40",
+    "url": "https://kick.com/eren01ee/videos/01a2c7f0-6430-749c-9230-89387c6b3ee8?t=1360"
+   },
+   {
+    "kanal": "eren01ee",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "2:41:23",
+    "url": "https://kick.com/eren01ee/videos/01a2cd33-6820-781c-bdd7-3ea73c9d49b5?t=9683"
+   },
+   {
+    "kanal": "eren01ee",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "2:41:30",
+    "url": "https://kick.com/eren01ee/videos/01a2cd33-6820-781c-bdd7-3ea73c9d49b5?t=9690"
+   }
+  ]
+ },
+ {
   "id": "lorescantwinish",
   "ad": "LoresCantWinish ve IamNazz",
   "para": "7–31K",
@@ -2331,7 +2396,7 @@
   "y": -19,
   "z": -1781,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Beyaz binada 30’a yakın sandıklı depo",
   "var": "Mağaranın içine kurulmuş beyaz bina: iki yanı kat kat sandık dolu uzun depo, fırınlar, büyü masası, ender sandıkları. Dışarıda Nether portalı var.",
   "sence": "Sohbette patladığı yazıldı, sahibinin parası az; boş çıkabilir.",
@@ -2347,8 +2412,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Depo: iki yanda basamaklı sandıklar, üstte zırh askıları",
-   "Deponun giriş tarafı, aynı sandık sıraları",
-   "Dipteki oda: fırınlar, kırmızı zırh askısı ve yatak"
+   "Deponun giriş tarafı, aynı sandık sıraları"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -2378,7 +2442,7 @@
   "y": -33,
   "z": -793,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Köylüler, buğday farmı ve ahşap depo",
   "var": "Köylü odası, lavla aydınlatılmış buğday farmı, ahşap salonda sandıklar ve fırınlar.",
   "sence": "Orta boy, 5-6 sandık; değerli eşya görülmedi.",
@@ -2394,8 +2458,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Lavla aydınlatılan buğday farmı, sağda CompLAc2",
-   "Buğday farmının kenarındaki geçit",
-   "Köylü odası: okçu ve kütüphaneci masaları"
+   "Buğday farmının kenarındaki geçit"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -2418,7 +2481,7 @@
   "y": -58,
   "z": 57080,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Doğal zindan spawner’ı, base değil",
   "var": "Gerçek bir spawner var; zindanın altı kazılıp suyla dolduruldu, canavarlar suyla toplama odasına akıyor. Koordinat toplama odasının içini gösterir, spawner kısa bir tünelle hemen yanında.",
   "sence": "Spawner doğal olduğu için kırılıp alınamıyor. Elinize bir şey geçmez, en fazla orada durup canavar kesersiniz.",
@@ -2434,8 +2497,7 @@
   "spawner_not": "1 doğal spawner, türü seçilmiyor. Yosunlu kırıktaş zindanın içinde, alınamaz.",
   "ss": [
    "Yosunlu kırıktaş zindan odası ve ortadaki tek spawner",
-   "Altı kazılmış oda: üstünde meşaleler olan spawner, altta su",
-   "Toplama odasına giden dar tünel"
+   "Altı kazılmış oda: üstünde meşaleler olan spawner, altta su"
   ],
   "spawner": false,
   "buyukluk": "Küçük",
@@ -2458,7 +2520,7 @@
   "y": 23,
   "z": -7306,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Çalışan demir golem farmı",
   "var": "Demir golem farmı, büyük sandık sırası ve fırın duvarı.",
   "sence": "Açılan büyük sandık seyrekti, birkaç elmas alet ve ham altın vardı. Asıl gelir demir farmından.",
@@ -2474,8 +2536,7 @@
   "spawner_not": "Mob spawner görünmedi; demir, köylülü golem farmından geliyor.",
   "ss": [
    "Sarı zeminli oda, dipte sandıklar ve fırınlar",
-   "Sağda ölen demir golem ve su havuzu, solda sandıklar",
-   "Sandık duvarı, fırın sütunu ve örs"
+   "Sağda ölen demir golem ve su havuzu, solda sandıklar"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -2499,7 +2560,7 @@
   "y": -50,
   "z": -16785,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Etiketli sandık duvarı, kamış",
   "var": "Mor-beyaz zeminli salon, her sandığı etiketli depo, camlı kamış farmı, büyü masası.",
   "sence": "15 etiketli çift sandık var ama açılanı neredeyse boştu: 34 zümrüt ve biraz çubuk. Başka bir sandıkta 32 elmas ve bir elmas kazma görüldü.",
@@ -2515,8 +2576,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Solda etiketli sandık duvarı, ortada Kerembabus123",
-   "Camlı otomatik kamış farmı ve önünde sandık",
-   "Etiketler yakından: zümrüt, altın kılıç, elmas, iksir"
+   "Camlı otomatik kamış farmı ve önünde sandık"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -2539,7 +2599,7 @@
   "y": -59,
   "z": 22338,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Yeni kurulan kiraz tavanlı salon",
   "var": "Kayraktaşından çok geniş bir salon, beyaz sütunlar, tavanda kiraz yaprakları. Yayında içeride birkaç kişi vardı.",
   "sence": "Şu hâliyle elinize bir şey geçmez. Sahibi zengin (171,8 bin) ama eşyası burada görünmüyor.",
@@ -2555,8 +2615,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Salon: ortada fırın, yatak, ender sandığı ve birkaç oyuncu",
-   "Kiraz yapraklı tavan, bomboş zemin",
-   "Salonun öbür ucu, yine boş"
+   "Kiraz yapraklı tavan, bomboş zemin"
   ],
   "spawner": false,
   "buyukluk": "Orta",
