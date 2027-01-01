@@ -364,71 +364,6 @@
   ]
  },
  {
-  "id": "mehmin",
-  "ad": "Mehmin",
-  "para": "27.2K",
-  "x": -38080,
-  "y": -21,
-  "z": 13208,
-  "durum": "git",
-  "n": 5,
-  "kisa": "Zeminde iskelet spawner’ı, elmas zırh dolu sandık, büyü köşesi",
-  "var": "1 iskelet spawner’ı, 8 kadar çift sandık, kitaplık, büyü masası, örs, ocaklar, ender sandığı, yeni kazılan büyük salon.",
-  "sence": "Yazan yer odanın ortası. Oda 8’e 8, X -38084 ile -38077, Z 13204 ile 13211 arası.",
-  "kanit": "Yer, odanın doğal kayraktaşı duvarlarından bulundu. İki ayrı kare aynı odayı verdi.",
-  "yayin": "eren01ee (Kick), 30 Aralık 12:20-23:00 ve 31 Aralık 2:40:30-2:45:00",
-  "gun": "2026-12-31",
-  "ikon": "spawner",
-  "tur": "spawner",
-  "puan": 7,
-  "deger": "Değer",
-  "nedir": "Mehmin’in ana base’i. Yerin altında 8’e 8 tek oda: sandıklar, kitaplıklı büyü köşesi, örs, ocaklar ve zeminde iskelet spawner’ı. 31 Aralık’ta yanına büyük bir salon daha kazılıyordu.",
-  "ganimet": "İskelet spawner’ı; aynı gün sohbette bir tanesi 70K’ya satılıyordu. Açılan bir çift sandıkta 8 elmas göğüslük, 4 elmas pantolon, elmas aletler, iksirler ve 10 yığından fazla obsidyen vardı.",
-  "cikar": "Küçük ama dolu. Spawner yerde tek başına, almak kolay. Elmas parçalar ve büyü köşesi de üstüne gelir.",
-  "risk": "Yayıncı eren01ee burada çok vakit geçiriyor, içeride 2-3 kişi olabilir. Eşyaların bir kısmı ender sandığında, o alınamaz.",
-  "spawner_not": "1 iskelet spawner’ı, büyü köşesinin yanında zeminde duruyor. Menüsü ve deposu açılıyor, yani oyuncu koymuş.",
-  "ss": [
-   "İskelet spawner’ı zeminde, arkada sandıklar",
-   "Oda: sandıklar, ocaklar, örs",
-   "İskelet spawner’ının menüsü",
-   "Açılan sandığın içi",
-   "Kitaplıklı büyü köşesi"
-  ],
-  "spawner": true,
-  "buyukluk": "Orta",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "eren01ee",
-    "yer": "Kick",
-    "tarih": "30 Aralık",
-    "dk": "21:20",
-    "url": "https://kick.com/eren01ee/videos/01a2c7f0-6430-749c-9230-89387c6b3ee8?t=1280"
-   },
-   {
-    "kanal": "eren01ee",
-    "yer": "Kick",
-    "tarih": "30 Aralık",
-    "dk": "22:40",
-    "url": "https://kick.com/eren01ee/videos/01a2c7f0-6430-749c-9230-89387c6b3ee8?t=1360"
-   },
-   {
-    "kanal": "eren01ee",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "2:41:23",
-    "url": "https://kick.com/eren01ee/videos/01a2cd33-6820-781c-bdd7-3ea73c9d49b5?t=9683"
-   },
-   {
-    "kanal": "eren01ee",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "2:41:30",
-    "url": "https://kick.com/eren01ee/videos/01a2cd33-6820-781c-bdd7-3ea73c9d49b5?t=9690"
-   }
-  ]
- },
- {
   "id": "aakiff42b",
   "ad": "aakiff42 (yeni base)",
   "para": "48.2K",
@@ -3717,6 +3652,66 @@
    "Kulenin yanındaki sandıklar"
   ],
   "son": "2027-01-01-040"
+ },
+ {
+  "id": "mehmin",
+  "ad": "Mehmin",
+  "para": "27.2K",
+  "x": -38080,
+  "y": -21,
+  "z": 13208,
+  "durum": "gidildi",
+  "n": 5,
+  "kisa": "Zeminde iskelet spawner’ı, elmas zırh dolu sandık, büyü köşesi",
+  "var": "1 iskelet spawner’ı, 8 kadar çift sandık, kitaplık, büyü masası, örs, ocaklar, ender sandığı, yeni kazılan büyük salon.",
+  "sence": "",
+  "kanit": "Yer, odanın doğal kayraktaşı duvarlarından bulundu. İki ayrı kare aynı odayı verdi.",
+  "yayin": "eren01ee (Kick), 30 Aralık 12:20-23:00 ve 31 Aralık 2:40:30-2:45:00",
+  "gun": "2026-12-31",
+  "damga": "Patladı",
+  "sonuc": "1 Ocak’ta patlatıldı, az çıktı.",
+  "ikon": "spawner",
+  "tur": "spawner",
+  "buyukluk": "Orta",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "eren01ee",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "21:20",
+    "url": "https://kick.com/eren01ee/videos/01a2c7f0-6430-749c-9230-89387c6b3ee8?t=1280"
+   },
+   {
+    "kanal": "eren01ee",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "22:40",
+    "url": "https://kick.com/eren01ee/videos/01a2c7f0-6430-749c-9230-89387c6b3ee8?t=1360"
+   },
+   {
+    "kanal": "eren01ee",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "2:41:23",
+    "url": "https://kick.com/eren01ee/videos/01a2cd33-6820-781c-bdd7-3ea73c9d49b5?t=9683"
+   },
+   {
+    "kanal": "eren01ee",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "2:41:30",
+    "url": "https://kick.com/eren01ee/videos/01a2cd33-6820-781c-bdd7-3ea73c9d49b5?t=9690"
+   }
+  ],
+  "ss": [
+   "İskelet spawner’ı zeminde, arkada sandıklar",
+   "Oda: sandıklar, ocaklar, örs",
+   "İskelet spawner’ının menüsü",
+   "Açılan sandığın içi",
+   "Kitaplıklı büyü köşesi"
+  ],
+  "son": "2027-01-01-043"
  },
  {
   "id": "yuseriste",
