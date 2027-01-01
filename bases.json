@@ -58,6 +58,64 @@
   ]
  },
  {
+  "id": "eraybjk",
+  "ad": "eraybjk + ffluri",
+  "para": "9.6K",
+  "x": -35057,
+  "y": -58,
+  "z": -20194,
+  "durum": "git",
+  "n": 5,
+  "kisa": "En az 4 zombi piglin spawner’ı, netherit setli oyuncu, dev karpuz tarlası",
+  "var": "Üst üste spawner’lar, 8 kadar çift sandık, portal, örs, ender sandığı, dev karpuz tarlası, uzun toprak tarla.",
+  "sence": "Yazan yer ana odanın ortası. Spawner’lar 3-4 blok güneyde, köşede (Z -20190 civarı).",
+  "kanit": "Yer, odanın doğal kayraktaşı tavanından ve duvarlarından bulundu.",
+  "yayin": "yusufff4242 (Kick), 31 Aralık gecesi, 3:14:57-3:15:45",
+  "gun": "2027-01-01",
+  "ikon": "spawner",
+  "tur": "spawner",
+  "puan": 9,
+  "deger": "Değer",
+  "nedir": "eraybjk ve ffluri’nin ana base’i. Yerin dibinde küçük ama dolu bir oda: sandık yığını, nether portalı, çalışma masaları ve köşede üst üste spawner’lar. Odanın iki kapısı var, biri dev karpuz tarlasına, öteki uzun toprak tarlaya açılıyor.",
+  "ganimet": "En az 4 zombi piglin spawner’ı. Aynı gece sohbette tanesi 155K’ya satılıyordu. Odada 8 kadar çift sandık var ama yayında açılmadılar, içleri bilinmiyor.",
+  "cikar": "Spawner’lar tek başına yüz binlerce para eder. eraybjk’nin üstünde süslemeli tam netherit set var, parası az görünse de eşyası iyi.",
+  "risk": "İki kişi oynuyor, biri netheritli. Yayın 1 Ocak gecesiydi, yani çok taze. Spawner’ı almak için ipeksi dokunuşlu kazma götür.",
+  "spawner_not": "En az 4 zombi piglin spawner’ı: üçü üst üste dizili, biri yanlarında yerde. Doğal değil, oyuncu dizmiş.",
+  "ss": [
+   "Ana oda: spawner’lar, sandık yığını, eraybjk ve ffluri",
+   "Üst üste spawner’lar, yakından",
+   "Odanın karşı tarafı ve sandık yığını",
+   "Dev karpuz tarlası",
+   "Uzun toprak tarla"
+  ],
+  "spawner": true,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "yusufff4242",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "3:15:20",
+    "url": "https://kick.com/yusufff4242/videos/01a2cdaf-fac0-793a-b347-79a162ea2647?t=11720"
+   },
+   {
+    "kanal": "yusufff4242",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "3:15:13",
+    "url": "https://kick.com/yusufff4242/videos/01a2cdaf-fac0-793a-b347-79a162ea2647?t=11713"
+   },
+   {
+    "kanal": "yusufff4242",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "3:15:01",
+    "url": "https://kick.com/yusufff4242/videos/01a2cdaf-fac0-793a-b347-79a162ea2647?t=11701"
+   }
+  ]
+ },
+ {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -1740,7 +1798,7 @@
   "y": -12,
   "z": -48892,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Köylülü ahşap salon, yanında kazılan dev oda",
   "var": "Damalı zeminli ahşap salonda köylü, sandık, fırınlar ve buğday tarlası. Bitişiğinde lav kanallı, yüksek tavanlı büyük bir kayraktaşı oda kazılıyordu.",
   "sence": "Görünen yalnız bir sandık, birkaç fırın ve bir örs var. Büyük kısmı boş inşaat, ganimet az çıkar.",
@@ -1756,8 +1814,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Ahşap salon: dipte sandık, fırınlar, örs ve bir köylü",
-   "Damalı zemin ve dipte küçük buğday köşesi",
-   "Bitişikteki boş dev oda ve lav kanalı"
+   "Damalı zemin ve dipte küçük buğday köşesi"
   ],
   "spawner": false,
   "buyukluk": "Küçük",
@@ -1780,7 +1837,7 @@
   "y": -6,
   "z": -64452,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Duvar boyu sandıklı köylü salonu",
   "var": "Kırmızı halılı uzun salon; ucunda üç sıra büyük sandık duvarı, ender sandığı, iksir standları, fırınlar, usta köylüler.",
   "sence": "Tek salon, spawner ve farm yok. Açılan 5-6 sandıktan birinde 6 elmas alet ve 4 büyülü kitap, birinde 74 zümrüt vardı; kalanı boş ya da inşaat malzemesiydi. Duvardaki öbür sandıkların içini görmedik.",
@@ -1796,8 +1853,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Kırmızı halılı salon; sol üstte koordinat yazıyor",
-   "BayDonerr, MiracAlt ve Syntrafee",
-   "Ender sandığı ve salonun ucu"
+   "BayDonerr, MiracAlt ve Syntrafee"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -1820,7 +1876,7 @@
   "y": -52,
   "z": -64558,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Büyük kayraktaşı salon, sandık ve fırınlar",
   "var": "İşlenmiş kayraktaşından geniş salon, sıra sıra sandık ve fırınlar. Yanında kazılan ek odalar var.",
   "sence": "5-6 çift sandık görünüyor, içlerini bilmiyoruz. Kayıt eski olduğu için o günden beri dolmuş da boşalmış da olabilir.",
@@ -1836,8 +1892,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Salon ve sağdaki girintide sandıklar, fırınlar",
-   "Aynı girinti öbür yandan, salon boş",
-   "Salonun geneli, dipte kazılan oda"
+   "Aynı girinti öbür yandan, salon boş"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -1860,7 +1915,7 @@
   "y": -56,
   "z": 23193,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Kapalı kamış salonu",
   "var": "Işık taşlı tavanın altında büyük kamış tarlası, fırınlar, birkaç sandık.",
   "sence": "Bol kamış ve tavandaki ışık taşları. Görünen sandık 1-2 tane, eşya az çıkar.",
@@ -1876,8 +1931,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Fırın sırası, tabelalar ve kamış tarlası",
-   "Tarlanın ortasındaki su kanalı ve FearlessTarik",
-   "Tarla ve kenardaki tezgâhlar"
+   "Tarlanın ortasındaki su kanalı ve FearlessTarik"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -1900,7 +1954,7 @@
   "y": 36,
   "z": 30782,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Camlı otomatik kamış farmı",
   "var": "Taş oda içinde cam arkasında otomatik şeker kamışı farmı, birkaç çift sandık, ender sandığı ve fırınlar.",
   "sence": "2-3 çift sandık ve farmda biriken kamış. Oyuncunun parası 10,8 bin; yol üstündeyse uğranır.",
@@ -1916,8 +1970,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Camlı kamış farmı, sağda ender sandığı ve çift sandık",
-   "ropa132 odada, sağda çift sandıklar",
-   "Odanın öbür yanı: örs, fırın, sandıklar ve iki oyuncu"
+   "ropa132 odada, sağda çift sandıklar"
   ],
   "spawner": false,
   "buyukluk": "Küçük",
@@ -1940,7 +1993,7 @@
   "y": 52,
   "z": -44400,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "İki zengin oyuncunun taş base’i, sulu kum tarlası",
   "var": "Taşa oyulmuş odalar. Bir yanda fırın duvarı, çalışma masası ve sandıklar, öbür yanda tavanı meşaleli büyük salon: içinde kum şeritli geniş bir su tarlası var, kamış ekilecek gibi duruyor.",
   "sence": "Sahipleri çok zengin ama bu odada yalnız 2-3 sandık var. Asıl depoları başka yerde olabilir, görmedik.",
@@ -1956,8 +2009,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Void3troke (2,4M); arkasında fırınlar ve sandık, solda sulu kum tarlası",
-   "XALZO1337 (860,7K) elmas zırhla aynı odada",
-   "Void3troke fırın duvarının önünde, iki yanında birer sandık"
+   "XALZO1337 (860,7K) elmas zırhla aynı odada"
   ],
   "spawner": false,
   "buyukluk": "Orta",
