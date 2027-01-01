@@ -3572,7 +3572,7 @@
   "y": -54,
   "z": -38243,
   "durum": "gidildi",
-  "n": 3,
+  "n": 4,
   "kisa": "Damalı dev salon, 60’tan fazla çift sandık",
   "var": "Dört kat çift sandıklı duvarlar, Nether kapısı, fırınlar, kayraktaşı geçit.",
   "sence": "",
@@ -3607,6 +3607,12 @@
     "dk": "5:37",
     "url": "https://kick.com/wegu-kawwy/videos/01a2cdb7-7ca0-7a54-8b35-c195e172b360?t=337"
    }
+  ],
+  "ss": [
+   "Dört kat sandıklı dev salon",
+   "Karşı duvardaki sandıklar",
+   "Kayraktaşı geçit (yer buradan bulundu)",
+   "VoidDemonSlayer’ın elindeki Domuz Spawner"
   ],
   "son": "2027-01-01-041"
  },
