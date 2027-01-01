@@ -308,50 +308,6 @@
   ]
  },
  {
-  "id": "orbitareal",
-  "ad": "OrbitaReal + ksenofeys",
-  "para": "14.1K",
-  "x": -20043,
-  "y": -58,
-  "z": -46478,
-  "durum": "git",
-  "n": 5,
-  "kisa": "26 elmas zırh, 31 alet, 170 zümrüt, dev farm salonu",
-  "var": "Tabelalı çift sandıklar, elmas zırh ve alet sandıkları, zümrüt, elmas, kitap, iksir masaları, örs, nether yumrusu tarlası.",
-  "sence": "Yazan yer farm salonunun içi. Sandıkların olduğu nether tuğlalı oda salona açılıyor.",
-  "kanit": "Yer, farm salonunun doğal kayraktaşı zemininden bulundu.",
-  "yayin": "Orbita Real (YouTube), 31 Aralık, 25:00-51:20",
-  "gun": "2026-12-31",
-  "ikon": "sandik",
-  "tur": "depo",
-  "puan": 7,
-  "deger": "Fena değil",
-  "nedir": "OrbitaReal ve ksenofeys’in ana base’i. Nether tuğlası ve taş tuğladan yapılmış uzun bir depo odası var, sandıkların üstünde tabela asılı. Hemen yanında dev bir farm salonu kazılmış, içinde ray döşeli katlar ve nether yumrusu tarlası duruyor.",
-  "ganimet": "Bir sandıkta 26 kadar elmas zırh parçası, iki de mor görünen parça var (büyük ihtimalle netherit). Başka bir sandıkta 31 alet ve kılıç duruyor, çoğu elmas. Bir sandıkta da 170 kadar zümrüt, 36 elmas ve 3 büyülü kitap göründü.",
-  "cikar": "Üç dolu sandık yayında açılıp gösterildi, yani içleri biliniyor. İksir masaları, örsler ve ocaklar da aynı odada.",
-  "risk": "İki kişi oynuyor. Paraları az (3,8K ve 14,1K), değer sandıktaki eşyada. 31 Aralık gecesi hâlâ oradaydılar.",
-  "spawner_not": "Yayında spawner görünmedi.",
-  "ss": [
-   "Tabelalı sandıkların olduğu depo odası",
-   "Kazılmış dev farm salonu",
-   "Zırh sandığı, 26 kadar elmas parça",
-   "Alet sandığı, 31 parça",
-   "Zümrüt, elmas ve kitap sandığı"
-  ],
-  "spawner": false,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "Orbita Real",
-    "yer": "YouTube",
-    "tarih": "31 Aralık",
-    "dk": "25:00",
-    "url": "https://youtu.be/xvq3xWsmuSU?t=1500"
-   }
-  ]
- },
- {
   "id": "mehmin",
   "ad": "Mehmin",
   "para": "27.2K",
@@ -3615,6 +3571,45 @@
    "VoidDemonSlayer’ın elindeki Domuz Spawner"
   ],
   "son": "2027-01-01-041"
+ },
+ {
+  "id": "orbitareal",
+  "ad": "OrbitaReal + ksenofeys",
+  "para": "14.1K",
+  "x": -20043,
+  "y": -58,
+  "z": -46478,
+  "durum": "gidildi",
+  "n": 5,
+  "kisa": "26 elmas zırh, 31 alet, 170 zümrüt, dev farm salonu",
+  "var": "Tabelalı çift sandıklar, elmas zırh ve alet sandıkları, zümrüt, elmas, kitap, iksir masaları, örs, nether yumrusu tarlası.",
+  "sence": "",
+  "kanit": "Yer, farm salonunun doğal kayraktaşı zemininden bulundu.",
+  "yayin": "Orbita Real (YouTube), 31 Aralık, 25:00-51:20",
+  "gun": "2026-12-31",
+  "damga": "Patladı",
+  "sonuc": "1 Ocak’ta patlatıldı, az çıktı.",
+  "ikon": "sandik",
+  "tur": "depo",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Orbita Real",
+    "yer": "YouTube",
+    "tarih": "31 Aralık",
+    "dk": "25:00",
+    "url": "https://youtu.be/xvq3xWsmuSU?t=1500"
+   }
+  ],
+  "ss": [
+   "Tabelalı sandıkların olduğu depo odası",
+   "Kazılmış dev farm salonu",
+   "Zırh sandığı, 26 kadar elmas parça",
+   "Alet sandığı, 31 parça",
+   "Zümrüt, elmas ve kitap sandığı"
+  ],
+  "son": "2027-01-01-042"
  },
  {
   "id": "yuepgk",
