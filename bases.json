@@ -4,7 +4,7 @@
   "ad": "Malakaq (yeni base)",
   "para": "965.3K",
   "x": -74824,
-  "y": -55,
+  "y": -58,
   "z": -53021,
   "durum": "git",
   "n": 3,
@@ -22,7 +22,7 @@
   "ganimet": "Açılan sandıklarda birkaç yığın demir, ışık taşı, kızıltaş, ray, maden arabası ve kayraktaşı vardı. Koridordaki sandıkların çoğu açılmadı.",
   "cikar": "Asıl ganimet sandık odasındaki 4 spawner. Mor zırh seti ender sandığında, patlatınca çıkmaz.",
   "risk": "1 Ocak 14:36’da canlı yayında ve içerideydi. Yanında AXEAq54 ve büyülü zırhlı bir arkadaşı daha vardı.",
-  "spawner_not": "Spawner’lar 1 Ocak’ta sandık odasına taşındı. Kuzey duvara yapışık 4 spawner görünüyor: 3’ü altta, 1’i üstte. Biri demir golem, öbürlerinin türü okunmadı.",
+  "spawner_not": "Spawner’lar 1 Ocak’ta sandık odasına taşındı. Kuzey duvara yapışık 4 spawner görünüyor: 3’ü altta, 1’i üstte. Türleri yayında okunmadı; demir golem spawner’ı daha önce salondaydı.",
   "ss": [
    "Yerde kurulu demir golem spawner’ı",
    "Uzun sandık koridoru",
