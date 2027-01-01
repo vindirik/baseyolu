@@ -792,6 +792,48 @@
   ]
  },
  {
+  "id": "nigar77",
+  "ad": "Nigar_77",
+  "para": "565",
+  "x": -51001,
+  "y": -35,
+  "z": 29121,
+  "durum": "git",
+  "n": 3,
+  "kisa": "Dev salonda uzun otomatik bambu farmı, sıra sıra huni",
+  "var": "Camlı bambu farmı, 4 sıra huni, piston ve fırlatıcılar, üst üste çift sandıklar, ocaklar, büyü masası.",
+  "sence": "Yazan yer sandıkların önü. Bambu farmı aynı salonda, batı tarafında.",
+  "kanit": "Yer, salonun kayraktaşı tavanından bulundu: iki ayrı noktadan okunan 44 taşın 44’ü de bu yerde tuttu.",
+  "yayin": "bnEnder (YouTube), 1 Ocak yayını, 1:20:10-1:21:40",
+  "gun": "2027-01-01",
+  "ikon": "kamis",
+  "tur": "farm",
+  "puan": 5.5,
+  "deger": "Fena değil",
+  "nedir": "Nigar_77’nin dev yeraltı salonu ve içine yeni kurduğu uzun otomatik bambu farmı. Farmın camlı kanalında pistonlar ve fırlatıcılar, dışında kat kat huni sıraları var. Salonun öbür ucunda sandıklar, ocaklar, büyü masası ve kitaplıklar duruyor.",
+  "ganimet": "Açılan sandıklarda 9 yığın paket buz, kızıltaş, altın külçesi ve karışık yapı malzemesi görüldü. Bambu farmının sandıkları daha yeni doluyordu.",
+  "cikar": "En değerlisi farmın kendisi: 4 sıra halinde çok sayıda huni, pistonlar, fırlatıcılar ve ışıktaşı. Sandıklar orta karar. Sahibinin parası az (565), zengin değil.",
+  "risk": "Yayın 1 Ocak akşamı. Sahibi o sırada içerideydi.",
+  "spawner_not": "Yayında spawner görülmedi.",
+  "ss": [
+   "Bambu farmının kat kat huni sıraları",
+   "Farmın camlı kanalı: bambular, pistonlar, altında sandıklar",
+   "Açılan sandık: paket buz, kızıltaş, altın"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "bnEnder",
+    "yer": "YouTube",
+    "tarih": "",
+    "dk": "1:20:10",
+    "url": "https://youtu.be/pi5tInBoYTY?t=4810"
+   }
+  ]
+ },
+ {
   "id": "karanez",
   "ad": "karanez",
   "para": "90.8K",
@@ -3304,7 +3346,7 @@
   "y": 55,
   "z": -22240,
   "durum": "gidildi",
-  "n": 6,
+  "n": 2,
   "kisa": "Yer altında köylü salonu, küçük depo",
   "var": "Taşa oyulmuş uzun salon (z -22250'den -22222'ye): bir uzun duvarı boyunca iksir standlı rahipler ve okçu köylüler, ray hattı. Güney ucunda granit köşede çift sandık ve iki çalışma masası (-29761 55 -22226 çevresi), hemen yanında bir kat yukarıda sarı yataklı köylü çoğaltma odası ve demir golemler (-29757 57 -22222).",
   "sence": "",
@@ -3335,11 +3377,7 @@
   ],
   "ss": [
    "Köylü duvarı ve ray hattı",
-   "Salonun öbür yanı",
-   "Açılan sandık: demir, kızıltaş, lapis",
-   "Köylü çoğaltma odası",
-   "Salonun taş geçidi",
-   "MamutYavrusu köylülerin arasında"
+   "Salonun öbür yanı"
   ],
   "son": "2027-01-01-049"
  },
