@@ -640,6 +640,57 @@
   ]
  },
  {
+  "id": "yuseriste",
+  "ad": "Yuserİşte",
+  "para": "119.4K",
+  "x": -27940,
+  "y": -56,
+  "z": -20015,
+  "durum": "git",
+  "n": 5,
+  "kisa": "Dev sandık duvarları, köylü salonu, su asansörü",
+  "var": "Çift sandık duvarları, raylı köylü salonu, ocaklar, su asansörü, malzeme odası, ender sandığı.",
+  "sence": "Yazan yer base’in ışık taşlı kapısı. Kapının doğusu boş bir mağara odası, base kapıdan batıya (X azalan yöne) uzanıyor.",
+  "kanit": "Yer, kapının çevresindeki doğal kayraktaşı duvardan bulundu.",
+  "yayin": "Yuserİşte (YouTube), 31 Aralık gecesi, 0:00-7:13; kapı 40:04-40:13",
+  "gun": "2027-01-01",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 7,
+  "deger": "Değer",
+  "nedir": "Yuserİşte’nin ana base’i. Raylı uzun bir köylü ticaret salonu, boydan boya çift sandık duvarları, su asansörü, ocak sırası ve eşya çerçeveli bir malzeme odası var. TheCenoss, YusufBakal, Whirztega ve Eennes24 de burada takılıyor.",
+  "ganimet": "Çok sayıda çift sandık görünüyor ama çoğunun içi açılmadı. Değerli netherit takımlar, kitaplar ve spawner’lar ender sandığında, onlar alınmaz. Usta seviye köylüler duruyor.",
+  "cikar": "Kalabalık ve yaşanan bir base: sandık duvarları, köylüler ve ocaklar yerinde. Yayıncı 1 Ocak gecesine kadar buradaydı, parası 105K’dan 119K’ya çıktı.",
+  "risk": "En az beş kişi girip çıkıyor. En değerli eşya ender sandığında, umduğunuz kadar çıkmayabilir.",
+  "spawner_not": "Yayının başında inek spawner’ı ve üst üste spawner kafesleri vardı. 3:58’de 5 spawner’ı üstünde taşıyordu, 6:37’de 5’i de ender sandığındaydı. Yerde kaldıysa bile bilmiyorum.",
+  "ss": [
+   "Raylı köylü salonu, sağda spawner kafesi",
+   "İnek spawner’ının menüsü (yayının başı)",
+   "Işık taşlı kapı, dışarıdan",
+   "Eşya çerçeveli malzeme odası",
+   "Sandık duvarı ve ocaklar"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Yuserİşte",
+    "yer": "YouTube",
+    "tarih": "31 Aralık",
+    "dk": "0:00",
+    "url": "https://youtu.be/0UUrLR-T4Po?t=0"
+   },
+   {
+    "kanal": "Yuserİşte",
+    "yer": "YouTube",
+    "tarih": "31 Aralık",
+    "dk": "40:04",
+    "url": "https://youtu.be/0UUrLR-T4Po?t=2404"
+   }
+  ]
+ },
+ {
   "id": "lorescantwinish",
   "ad": "LoresCantWinish ve IamNazz",
   "para": "7–31K",
@@ -2852,7 +2903,7 @@
   "y": -22,
   "z": 68177,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Lavlı dev salon, 60 kadar sandık, 2 domuz spawner'ı",
   "var": "Damalı zeminli, yaklaşık 22x26 büyük salon. İki yanda aralarından lav akan sandık duvarları, bitişik beyaz odada fırın duvarı, fıçılar, örs ve 2 domuz spawner'ı.",
   "sence": "",
@@ -2877,8 +2928,7 @@
   ],
   "ss": [
    "Salonun geneli: iki yanda lavlı sandık duvarları",
-   "Salona öbür uçtan bakış",
-   "Beyaz oda: fırın duvarı, fıçılar, örs ve ender sandığı"
+   "Salona öbür uçtan bakış"
   ],
   "son": "2026-12-29-013"
  },
@@ -2962,7 +3012,7 @@
   "y": -58,
   "z": 46349,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "İki spawner’lı, kamış farmlı, büyük sandıklı salon",
   "var": "Kayraktaşı içinde uzun salon: sandık yığını, iki spawner kafesi, büyü köşesi, fırın duvarı, şeker kamışı ve nether wart farmı.",
   "sence": "",
@@ -2986,8 +3036,7 @@
   ],
   "ss": [
    "Salon: sandıklar, kamış ve iki spawner (29 Aralık)",
-   "Nether wart tarlası ve depo (29 Aralık)",
-   "Maden etiketli sandık ve büyü köşesi (28 Aralık)"
+   "Nether wart tarlası ve depo (29 Aralık)"
   ],
   "son": "2026-12-29-015"
  },
@@ -2999,7 +3048,7 @@
   "y": -36,
   "z": -60657,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "4 spawner yan yana, 60’tan fazla geniş sandıklı dev depo",
   "var": "Yan yana 4 spawner, iki yanı sandık dolu turuncu depo binası, fırın ve sandık duvarı, dev kazılmış boşluk.",
   "sence": "",
@@ -3030,8 +3079,7 @@
   ],
   "ss": [
    "Sandıkların önünde yan yana 4 spawner",
-   "Turuncu depo: iki yanda sıra sıra geniş sandık",
-   "Deponun öteki ucu"
+   "Turuncu depo: iki yanda sıra sıra geniş sandık"
   ],
   "son": "2026-12-30-020"
  },
@@ -3043,7 +3091,7 @@
   "y": -40,
   "z": 41550,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Dev bambu farmı, duvar boyu geniş sandıklar, altın ve demir dolu sandık",
   "var": "Kayraktaşına kazılmış dev salon, sıra sıra bambu farmı, duvar boyu hunili geniş sandıklar, fırınlar.",
   "sence": "",
@@ -3074,8 +3122,7 @@
   ],
   "ss": [
    "Dev bambu farmı ve salon",
-   "Duvar boyu hunili geniş sandıklar",
-   "Farmın içi"
+   "Duvar boyu hunili geniş sandıklar"
   ],
   "son": "2026-12-30-019"
  },
@@ -3166,7 +3213,7 @@
   "y": -35,
   "z": 55136,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Fıçı duvarlı büyük salon, kitap dolu fıçılar, altta köylü salonu",
   "var": "Üstte duvarları baştan başa fıçı olan büyük bir salon: ortada zemine gömülü çalışma masası ve fıçılar, iki yatak, demir golem. Merdivenle inilen kayraktaşı salonda 10’dan çok kütüphaneci köylü var.",
   "sence": "",
@@ -3190,8 +3237,7 @@
   ],
   "ss": [
    "Üst salon: fıçı duvarlar, YurtSev3r ve demir golem",
-   "Zemindeki fıçı: 27 büyülü kitap",
-   "Fıçı duvarı ve sahibi"
+   "Zemindeki fıçı: 27 büyülü kitap"
   ],
   "son": "2026-12-29-007"
  },
@@ -3203,7 +3249,7 @@
   "y": 45,
   "z": 7393,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Kat kat otomatik kamış farmı, yumru farmı, sandıkta 22 deste yumru bloğu",
   "var": "Taşa kazılmış yüksek salon, duvar boyu otomatik kamış katları, su kanallı yumru farmı, sandık katları, fırın duvarı.",
   "sence": "",
@@ -3234,8 +3280,7 @@
   ],
   "ss": [
    "Salon: solda kamış katları, ortada su kanallı farm",
-   "Duvar boyu otomatik kamış farmı",
-   "Fırın duvarı ve gutsv4"
+   "Duvar boyu otomatik kamış farmı"
   ],
   "son": "2026-12-30-028"
  },
