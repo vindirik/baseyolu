@@ -1,61 +1,5 @@
 [
  {
-  "id": "malakaq2",
-  "ad": "Malakaq (yeni base)",
-  "para": "965.3K",
-  "x": -74824,
-  "y": -58,
-  "z": -53021,
-  "durum": "git",
-  "n": 3,
-  "kisa": "Sandık odasında 4 spawner, dev kabak farmı",
-  "var": "Yerde demir golem spawner’ı, uzun sandık koridoru, dev kabak farmı, yapımı süren raylı farm.",
-  "sence": "Koordinat spawner’ların kendisi: sandık odasında, kuzey duvara yapışık 4 spawner (3 altta, 1 üstte). Kuzeyden gir: -74824 / -58 / -53035’ten güneye kaz, -53022’deki duvarı kırınca spawner’lar önünde. Sandıklar hemen arkada, Z -53019 ve -53018.",
-  "kanit": "Yer, kabak farmının toprak zemininden bulundu.",
-  "yayin": "demoland (Kick), 1 Ocak yayını, 21:30-23:10",
-  "gun": "2027-01-01",
-  "ikon": "spawner",
-  "tur": "spawner",
-  "puan": 9,
-  "deger": "Değer",
-  "nedir": "Malakaq’ın yeni ana base’i. Eski base’i patlatıldıktan sonra buraya yerleşmiş. Ortasında demir golem spawner’ı duran dev kayraktaşı salonda raylı yeni bir farm kuruyor. Yanında uzun bir sandık koridoru ve pistonlu, gözlemcili dev kabak farmı var.",
-  "ganimet": "Açılan sandıklarda birkaç yığın demir, ışık taşı, kızıltaş, ray, maden arabası ve kayraktaşı vardı. Koridordaki sandıkların çoğu açılmadı.",
-  "cikar": "Asıl ganimet sandık odasındaki 4 spawner. Mor zırh seti ender sandığında, patlatınca çıkmaz.",
-  "risk": "1 Ocak 14:36’da canlı yayında ve içerideydi. Yanında AXEAq54 ve büyülü zırhlı bir arkadaşı daha vardı.",
-  "spawner_not": "Spawner’lar 1 Ocak’ta sandık odasına taşındı. Kuzey duvara yapışık 4 spawner görünüyor: 3’ü altta, 1’i üstte. Türleri yayında okunmadı; demir golem spawner’ı daha önce salondaydı.",
-  "ss": [
-   "Yerde kurulu demir golem spawner’ı",
-   "Uzun sandık koridoru",
-   "Koordinatın çıktığı kabak farmının toprak zemini"
-  ],
-  "spawner": true,
-  "buyukluk": "Dev",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "demoland",
-    "yer": "Kick",
-    "tarih": "1 Ocak",
-    "dk": "22:25",
-    "url": "https://kick.com/demoland/videos/01a2d09d-b088-7067-9c4e-fe084a427045?t=1345"
-   },
-   {
-    "kanal": "demoland",
-    "yer": "Kick",
-    "tarih": "1 Ocak",
-    "dk": "3:05",
-    "url": "https://kick.com/demoland/videos/01a2d09d-b088-7067-9c4e-fe084a427045?t=185"
-   },
-   {
-    "kanal": "demoland",
-    "yer": "Kick",
-    "tarih": "1 Ocak",
-    "dk": "1:56",
-    "url": "https://kick.com/demoland/videos/01a2d09d-b088-7067-9c4e-fe084a427045?t=116"
-   }
-  ]
- },
- {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -3758,6 +3702,57 @@
    "Sandık duvarı ve ocaklar"
   ],
   "son": "2027-01-01-038"
+ },
+ {
+  "id": "malakaq2",
+  "ad": "Malakaq (yeni base)",
+  "para": "965.3K",
+  "x": -74824,
+  "y": -58,
+  "z": -53021,
+  "durum": "gidildi",
+  "n": 3,
+  "kisa": "Sandık odasında 4 spawner, dev kabak farmı",
+  "var": "Yerde demir golem spawner’ı, uzun sandık koridoru, dev kabak farmı, yapımı süren raylı farm.",
+  "sence": "",
+  "kanit": "Yer, kabak farmının toprak zemininden bulundu.",
+  "yayin": "demoland (Kick), 1 Ocak yayını, 21:30-23:10",
+  "gun": "2027-01-01",
+  "damga": "Patladı",
+  "sonuc": "1 Ocak’ta patlatıldı. İçinden spawner çıktı.",
+  "ikon": "spawner",
+  "tur": "spawner",
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "demoland",
+    "yer": "Kick",
+    "tarih": "1 Ocak",
+    "dk": "22:25",
+    "url": "https://kick.com/demoland/videos/01a2d09d-b088-7067-9c4e-fe084a427045?t=1345"
+   },
+   {
+    "kanal": "demoland",
+    "yer": "Kick",
+    "tarih": "1 Ocak",
+    "dk": "3:05",
+    "url": "https://kick.com/demoland/videos/01a2d09d-b088-7067-9c4e-fe084a427045?t=185"
+   },
+   {
+    "kanal": "demoland",
+    "yer": "Kick",
+    "tarih": "1 Ocak",
+    "dk": "1:56",
+    "url": "https://kick.com/demoland/videos/01a2d09d-b088-7067-9c4e-fe084a427045?t=116"
+   }
+  ],
+  "ss": [
+   "Yerde kurulu demir golem spawner’ı",
+   "Uzun sandık koridoru",
+   "Koordinatın çıktığı kabak farmının toprak zemini"
+  ],
+  "son": "2027-01-01-044"
  },
  {
   "id": "eraybjk",
