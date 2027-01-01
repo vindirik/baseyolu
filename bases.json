@@ -1777,6 +1777,62 @@
   ]
  },
  {
+  "id": "manamanrui2",
+  "ad": "manamanrui (buğday tarlası)",
+  "para": "124.2K",
+  "x": 62793,
+  "y": -56,
+  "z": 54141,
+  "durum": "git",
+  "n": 3,
+  "kisa": "Üç kişinin dev yer altı buğday tarlası",
+  "var": "Dev buğday tarlası, bir sıra çift sandık, ocak, ender sandığı.",
+  "sence": "Yazan yükseklik tarlanın tavanı. Tarlanın zemini bunun birkaç blok altında.",
+  "kanit": "Yer, tarlanın doğal kayraktaşı tavanından ve duvarlarından bulundu.",
+  "yayin": "manamanrui (Kick), 30 Aralık yayını, 58:28-1:07:00",
+  "gun": "2026-12-30",
+  "ikon": "sandik",
+  "tur": "farm",
+  "puan": 4,
+  "deger": "Fena değil",
+  "nedir": "manamanrui, whoischat ve Bozuk_Keddy’nin birlikte ektiği dev yer altı buğday tarlası. Patlatılan ana base’lerinden ayrı, ikinci yerleri. Geniş kazılmış bir salon, ışık taşıyla aydınlatılmış, kenarında bir sıra çift sandık, ocak ve ender sandığı var.",
+  "ganimet": "Açılan tek çift sandıkta 18 yığın kadar buğday tohumu vardı. Diğer sandıkların içi görülmedi.",
+  "cikar": "Zengin bir depo değil, para çıkaran bir tarla. Üç sahibi de netherit setli ve 95-125K parası var, orada yakalanırlarsa asıl kazanç setleri olur.",
+  "risk": "Ana base’leri 1 Ocak’ta patlatıldı; buraya taşınmış da olabilirler, burayı bırakmış da. 30 Aralık akşamı üçü de buradaydı.",
+  "spawner_not": "Tarlada spawner görünmedi.",
+  "ss": [
+   "Dev buğday tarlası",
+   "Çift sandık sırası ve ender sandığı",
+   "Koordinatın çıktığı doğal tavan ve duvar"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "manamanrui",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "1:04:34",
+    "url": "https://kick.com/manamanrui/videos/01a2c898-5848-788c-b290-e7f7c65a38b1?t=3874"
+   },
+   {
+    "kanal": "manamanrui",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "1:05:46",
+    "url": "https://kick.com/manamanrui/videos/01a2c898-5848-788c-b290-e7f7c65a38b1?t=3946"
+   },
+   {
+    "kanal": "manamanrui",
+    "yer": "Kick",
+    "tarih": "30 Aralık",
+    "dk": "58:38",
+    "url": "https://kick.com/manamanrui/videos/01a2c898-5848-788c-b290-e7f7c65a38b1?t=3518"
+   }
+  ]
+ },
+ {
   "id": "edixzz2",
   "ad": "Edixzz2",
   "para": "52.9K",
@@ -3428,7 +3484,7 @@
   "y": -57,
   "z": 12542,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "İskelet spawner’ı, 28 deste altın, 3 deste elmas, dev salon",
   "var": "Dev kayraktaşı salon, iskelet spawner’ı, sandık duvarı, fırınlar, örs, ender sandığı.",
   "sence": "",
@@ -3459,8 +3515,7 @@
   ],
   "ss": [
    "İskelet spawner’ı, ender sandığı ve sandık duvarı",
-   "Spawner’ın menüsü: İskelet Spawner",
-   "Açılan sandık: 28 deste altın külçesi"
+   "Spawner’ın menüsü: İskelet Spawner"
   ],
   "son": "2026-12-30-029"
  },
@@ -3472,7 +3527,7 @@
   "y": -12,
   "z": -40973,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Ametist kaplı dev sandık koridoru, büyülü elmas zırhlar",
   "var": "İki yanı çerçeveli çift sandık dolu ametist-kuvars koridor, yanında fırın salonu, ender sandığı, örs.",
   "sence": "",
@@ -3503,8 +3558,7 @@
   ],
   "ss": [
    "Depo koridoru: iki yanı çerçeveli sandık",
-   "Açılan sandıklardan biri: lapis ve bakır",
-   "Üç sıra çift sandık"
+   "Açılan sandıklardan biri: lapis ve bakır"
   ],
   "son": "2026-12-30-024"
  },
@@ -3516,7 +3570,7 @@
   "y": 13,
   "z": 43143,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Dev şeker kamışı tarlası, buğday ve bambu farmı",
   "var": "Şeker kamışı tarlası, kızıltaşlı buğday tarlası, gözlemcili bambu farmı, hunili sandıklar.",
   "sence": "",
@@ -3547,8 +3601,7 @@
   ],
   "ss": [
    "Şeker kamışı tarlası",
-   "Buğday tarlası",
-   "Hunili toplama sandıkları"
+   "Buğday tarlası"
   ],
   "son": "2026-12-30-027"
  },
@@ -3603,7 +3656,7 @@
   "y": 32,
   "z": -48546,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "En az 5 spawner, dev salon, uzun sandık duvarı",
   "var": "Taşa oyulmuş dev salon, iki yüzlü sandık duvarı, spawner odası, ender sandığı, ikinci boş salon.",
   "sence": "",
@@ -3634,8 +3687,7 @@
   ],
   "ss": [
    "Sandık duvarı ve dev salon",
-   "Yan odadaki spawner’lar, yanda Tam_maT",
-   "Sandıkların arası, çerçevelerde elmas ve netherit"
+   "Yan odadaki spawner’lar, yanda Tam_maT"
   ],
   "son": "2026-12-30-021"
  },
