@@ -1,61 +1,5 @@
 [
  {
-  "id": "saregoss2",
-  "ad": "saregoss (yeni base)",
-  "para": "337.4K",
-  "x": 74746,
-  "y": -30,
-  "z": 28797,
-  "durum": "git",
-  "n": 3,
-  "kisa": "Dev pistonlu, gözlemcili farm ve dev salon",
-  "var": "Dev kayraktaşı salon, sandık sırası, altında piston ve gözlemci dolu mega tarla farmı.",
-  "sence": "Yazan yer üst salonun içi. Mega farm altında: 74713 / -46 / 28786, salonun 33 blok batısı ve 16 blok aşağısı.",
-  "kanit": "Salonun yeri kayraktaşı zemininden, farmın yeri toprak zemininden ayrı ayrı bulundu.",
-  "yayin": "dragonlite (Kick), 1 Ocak, 3:58; 31 Aralık, 0:02, 1:44:39 ve 2:08:56",
-  "gun": "2027-01-01",
-  "ikon": "spawner",
-  "tur": "farm",
-  "puan": 9,
-  "deger": "Değer",
-  "nedir": "saregoss’un patlatılan base’inden sonra kurduğu yeni ana base. Üstte dev kayraktaşı salonu ve sandık sırası var. 1 Ocak’ta hemen altında dev bir pistonlu, gözlemcili tarla farmı kuruyordu: yüzlerce tarla bloğu, aralarında gözlemci ve piston sıraları.",
-  "ganimet": "Farmda sıra sıra piston ve gözlemci. 31 Aralık’ta üst salonda açtığı sandıkta 83 elmas, 91 lapis, altın ve demir vardı.",
-  "cikar": "Mega farm ve sandık sırası. Sahibi 337.4K’lık oyuncu.",
-  "risk": "1 Ocak 19:13’ten beri canlı yayında ve içeride farm kuruyor. Yayını kapanınca gitmek daha rahat.",
-  "spawner_not": "saregoss’un elinde iskelet spawner’ı görüldü, bir ara ihaleye koydu. Base’e kurulu spawner görülmedi.",
-  "ss": [
-   "1 Ocak: dev pistonlu, gözlemcili farm",
-   "Duvar dibindeki sandık sırası",
-   "Salonun yayın sonundaki hâli"
-  ],
-  "spawner": true,
-  "buyukluk": "Dev",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "dragonlite",
-    "yer": "Kick",
-    "tarih": "1 Ocak",
-    "dk": "3:58",
-    "url": "https://kick.com/dragonlite/videos/01a2d206-f8d0-7858-8c0b-0b2475004416?t=238"
-   },
-   {
-    "kanal": "dragonlite",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "1:44:39",
-    "url": "https://kick.com/dragonlite/videos/01a2ccfc-0c40-7095-8fba-44596183f9ff?t=6279"
-   },
-   {
-    "kanal": "dragonlite",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "0:02",
-    "url": "https://kick.com/dragonlite/videos/01a2ccfc-0c40-7095-8fba-44596183f9ff?t=2"
-   }
-  ]
- },
- {
   "id": "ahmetozen",
   "ad": "AhmetOzen",
   "para": "318.6K",
@@ -4141,6 +4085,57 @@
    "Mağara salonu: yer bu zeminden bulundu"
   ],
   "son": "2026-12-31-032"
+ },
+ {
+  "id": "saregoss2",
+  "ad": "saregoss (yeni base)",
+  "para": "337.4K",
+  "x": 74746,
+  "y": -30,
+  "z": 28797,
+  "durum": "gidildi",
+  "n": 3,
+  "kisa": "Dev pistonlu, gözlemcili farm ve dev salon",
+  "var": "Dev kayraktaşı salon, sandık sırası, altında piston ve gözlemci dolu mega tarla farmı.",
+  "sence": "",
+  "kanit": "Salonun yeri kayraktaşı zemininden, farmın yeri toprak zemininden ayrı ayrı bulundu.",
+  "yayin": "dragonlite (Kick), 1 Ocak, 3:58; 31 Aralık, 0:02, 1:44:39 ve 2:08:56",
+  "gun": "2027-01-01",
+  "damga": "Patladı",
+  "sonuc": "1 Ocak’ta patlatıldı.",
+  "ikon": "spawner",
+  "tur": "farm",
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "dragonlite",
+    "yer": "Kick",
+    "tarih": "1 Ocak",
+    "dk": "3:58",
+    "url": "https://kick.com/dragonlite/videos/01a2d206-f8d0-7858-8c0b-0b2475004416?t=238"
+   },
+   {
+    "kanal": "dragonlite",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "1:44:39",
+    "url": "https://kick.com/dragonlite/videos/01a2ccfc-0c40-7095-8fba-44596183f9ff?t=6279"
+   },
+   {
+    "kanal": "dragonlite",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "0:02",
+    "url": "https://kick.com/dragonlite/videos/01a2ccfc-0c40-7095-8fba-44596183f9ff?t=2"
+   }
+  ],
+  "ss": [
+   "1 Ocak: dev pistonlu, gözlemcili farm",
+   "Duvar dibindeki sandık sırası",
+   "Salonun yayın sonundaki hâli"
+  ],
+  "son": "2027-01-01-050"
  },
  {
   "id": "cemfol1337",
