@@ -404,6 +404,56 @@
   ]
  },
  {
+  "id": "yigicancon",
+  "ad": "Yigicancon",
+  "para": "111.1K",
+  "x": 25551,
+  "y": -57,
+  "z": 57270,
+  "durum": "git",
+  "n": 4,
+  "kisa": "Dev kamış farmı, yüzlerce piston ve gözlemci",
+  "var": "Sıra sıra piston, gözlemci ve kamış, camlı su kanalı, kamış dolan sandıklar.",
+  "sence": "Yazan yer farm salonunun içi, zeminin hemen üstü. Salon buradan güneye doğru uzanıyor. Yakınında lav var, kazarken dikkat.",
+  "kanit": "Yer, farm kurulmadan önceki çıplak zeminin taşlarından bulundu: iki ayrı andan okunan 56 taşın 56’sı da bu yerde tuttu.",
+  "yayin": "Yigicancon (YouTube), 1 Ocak videosu, 3:30 ve 7:20-9:40",
+  "gun": "2027-01-01",
+  "ikon": "kamis",
+  "tur": "farm",
+  "puan": 7,
+  "deger": "Değer",
+  "nedir": "Yigicancon’un (oyundaki adı Yuqox) dev şeker kamışı farmı. Kayraktaşının içine oyulmuş tek büyük salon: sıra sıra piston, gözlemci ve kamış. Kenarında camlı su kanalı ile sandıkların durduğu küçük bir koridor var.",
+  "ganimet": "Asıl değer farmın kendisi: yüzlerce piston ve gözlemci, üstüne kızıltaş. Sandıkları kamış topluyor; videoda açılan sandıkta 44 dolu yığın kamış vardı, sahibi onu satıyor.",
+  "cikar": "Söküldüğünde çok piston ve gözlemci çıkar. Sahibinin 111.1K parası ve elmas seti var. Zengin eşya sandığı görülmedi.",
+  "risk": "Video 1 Ocak’ta yüklendi. Farm çalışıyor ve sahibi sık sık gelip kamışı satıyor, içeride olabilir.",
+  "spawner_not": "Videoda spawner görülmedi.",
+  "ss": [
+   "Salonun yukarıdan görünüşü: kamış ve piston sıraları",
+   "Bitmiş farm: gözlemci ve piston sıraları",
+   "Camlı su kanalı ve sandık koridoru",
+   "Açılan sandık: ağzına kadar kamış"
+  ],
+  "spawner": false,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Yigicancon",
+    "yer": "YouTube",
+    "tarih": "",
+    "dk": "3:30",
+    "url": "https://youtu.be/PFbxa7K7oT0?t=210"
+   },
+   {
+    "kanal": "Yigicancon",
+    "yer": "YouTube",
+    "tarih": "",
+    "dk": "7:20",
+    "url": "https://youtu.be/PFbxa7K7oT0?t=440"
+   }
+  ]
+ },
+ {
   "id": "saregoss2",
   "ad": "saregoss (yeni base)",
   "para": "364.6K",
@@ -4154,7 +4204,7 @@
   "y": -50,
   "z": -34193,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Domuz spawner'lı köylü salonu ve depo",
   "var": "Domuz spawner'ı, sıra sıra köylü ticaret salonu, 6x3 sandık duvarı, fırınlar ve büyük buğday farmı.",
   "sence": "",
@@ -4179,8 +4229,7 @@
   ],
   "ss": [
    "Köylü salonu, solda yataklar",
-   "6x3 sandık duvarı ve fırınlar",
-   "Geçitteki elmas zırhlı arkadaşı, solda domuz spawner'ı"
+   "6x3 sandık duvarı ve fırınlar"
   ],
   "son": "2026-12-28-000"
  },
@@ -4192,7 +4241,7 @@
   "y": -58,
   "z": 55453,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Etiketli depo odası ve dev bambu farmı",
   "var": "Ham kayraktaşı içinde depo odası: iki sıra etiketli büyük sandık duvarı, fırınlar, ender sandığı, iksir standları, yatak. Güney kapısından dev otomatik bambu farmına çıkılıyor.",
   "sence": "",
@@ -4223,8 +4272,7 @@
   ],
   "ss": [
    "Depo odası: sandık duvarı, fırınlar ve yatak",
-   "Etiketli iki sıra büyük sandık",
-   "Sandıkta elmas zırhlar, aletler ve büyülü kitaplar"
+   "Etiketli iki sıra büyük sandık"
   ],
   "son": "2026-12-30-023"
  },
@@ -4236,7 +4284,7 @@
   "y": 86,
   "z": -5220,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Zombi piglin spawner'lı dev mağara, sahibi boşaltıyor olabilir",
   "var": "Kocaman bir mağara salonu, tünelle bağlı taş depo odası, uzun fırın dizisi, büyü masası ve kitaplıklar, Nether portalı. Portalın arkasında kamış ve nether wart farmı, zombi piglin spawner'ı.",
   "sence": "",
@@ -4251,8 +4299,7 @@
   "kesin": "Kesin",
   "ss": [
    "Dev mağara salonu: havuzlar, meşaleler, ortada sandık",
-   "Salonun öbür yanı, damlataşlı bölüm",
-   "Depo odası: yatak, çalışma masası, arkada büyü masası ve kitaplıklar"
+   "Salonun öbür yanı, damlataşlı bölüm"
   ],
   "son": "2026-12-29-012"
  },
@@ -4335,7 +4382,7 @@
   "y": -59,
   "z": 59427,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Nether wart, kamış, depo, büyü odası",
   "var": "Nether wart ve kamış farmı, sandık duvarı, fırınlar, büyü masası.",
   "sence": "",
@@ -4359,8 +4406,7 @@
   ],
   "ss": [
    "Layrexex (451,5K) kitaplıklı büyü masasının yanında",
-   "Şeker kamışı ve yanında nether yumrusu tarlası",
-   "Sağda dört kat çift sandık, örs ve fırınlar; solda büyü masası"
+   "Şeker kamışı ve yanında nether yumrusu tarlası"
   ],
   "son": "2026-12-31-034"
  },
@@ -4408,7 +4454,7 @@
   "y": -46,
   "z": -38867,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Dev etiketli depo salonu, arı ve kamış farmı",
   "var": "Camlı arı hattı, karşısında kamış, büyük depo, yosun ve lav odaları.",
   "sence": "Listedeki en düzenli base. İki kişi birlikte kullanıyor, denk gelme ihtimali yüksek.",
@@ -4439,8 +4485,7 @@
   ],
   "ss": [
    "Etiketli büyük depo salonu",
-   "Kamış ve camlı arı hattı",
-   "Arı hattının üstünden görünüm"
+   "Kamış ve camlı arı hattı"
   ],
   "son": "2026-12-28-003"
  },
