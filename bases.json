@@ -855,7 +855,7 @@
   "y": 40,
   "z": 67801,
   "durum": "git",
-  "n": 6,
+  "n": 3,
   "kisa": "Y bilinmiyor (40 geçici): Pistonlu ve gözlemcili kamış farmı, kamış tarlası, sandık duvarı",
   "var": "Camlı otomatik şeker kamışı farmı, ayrı kamış tarlası, çerçeveli sandık duvarı, fırın, örs, üretim masası.",
   "sence": "Yazan yer salonun ortası. Yükseklik bilinmiyor.",
@@ -874,10 +874,7 @@
   "ss": [
    "Salon: sağda pistonlu kamış farmı, dipte kamış tarlası",
    "Farm ve giriş kapısı, sağda sandık duvarı",
-   "Girişten sandıklar, fırın ve örs",
-   "Açılan sandık: zümrüt, huni, inşaat blokları",
-   "Açılan sandık: büyü masası ve 55 deri",
-   "Yeri bulduran tavan: sarkan kükürt dikitleri"
+   "Girişten sandıklar, fırın ve örs"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -996,58 +993,6 @@
   "son": "2026-12-29-006"
  },
  {
-  "id": "mamutyavrusu",
-  "ad": "MamutYavrusu ve benfrozendegilim",
-  "para": "508K + 73K",
-  "x": -29759,
-  "y": 55,
-  "z": -22240,
-  "durum": "git",
-  "n": 6,
-  "kisa": "Yer altında köylü salonu, küçük depo",
-  "var": "Taşa oyulmuş uzun salon (z -22250'den -22222'ye): bir uzun duvarı boyunca iksir standlı rahipler ve okçu köylüler, ray hattı. Güney ucunda granit köşede çift sandık ve iki çalışma masası (-29761 55 -22226 çevresi), hemen yanında bir kat yukarıda sarı yataklı köylü çoğaltma odası ve demir golemler (-29757 57 -22222).",
-  "sence": "İkisinin yaşadığı yer ama ganimeti az. Paraları hesapta, alınamaz. Zırhsız geziyorlardı.",
-  "kanit": "310 bloğun hepsi tuttu. 21 kare birleştirilip arandı, tek yer çıktı. Rastgele yerlerde yarısı bile tutmuyor.",
-  "yayin": "Frozen Mc (YouTube) O-jrmYBleG0, 27 Aralık, 2:08-2:45 ve 5:03-7:05",
-  "ikon": "zumrut",
-  "tur": "farm depo",
-  "gun": "2026-12-27",
-  "puan": 5,
-  "deger": "Fena değil",
-  "nedir": "Taşa oyulmuş uzun bir salon. Bir duvar boyunca iksirci ve okçu köylüler, önlerinde ray hattı var. Güney ucunda çift sandık, bir kat yukarıda sarı yataklı köylü çoğaltma odası duruyor. Büyük depo görülmedi.",
-  "ganimet": "Açılan tek geniş sandıkta 7 yığın demir, 6-7 yığın kızıltaş, lapis, ışıktaşı ve ender incisi vardı. Elmas ya da büyülü set yoktu. 6 yığın zümrüt ile 3 yığın tecrübe şişesi üstlerindeydi.",
-  "cikar": "Demir, kızıltaş ve lapis yığınları. Elmas görülmedi.",
-  "risk": "Videoda abonelerini buraya çağırıp koordinat vereceklerini söylüyorlar, başkası da basabilir. İki kişi birlikte oynuyor, zırhları yoktu.",
-  "spawner_not": "Görüntülerde spawner görünmedi.",
-  "ss": [
-   "Köylü duvarı ve ray hattı",
-   "Salonun öbür yanı",
-   "Açılan sandık: demir, kızıltaş, lapis",
-   "Köylü çoğaltma odası",
-   "Salonun taş geçidi",
-   "MamutYavrusu köylülerin arasında"
-  ],
-  "spawner": false,
-  "buyukluk": "Orta",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "Frozen Mc",
-    "yer": "YouTube",
-    "tarih": "27 Aralık",
-    "dk": "2:08",
-    "url": "https://youtu.be/O-jrmYBleG0?t=128"
-   },
-   {
-    "kanal": "Frozen Mc",
-    "yer": "YouTube",
-    "tarih": "27 Aralık",
-    "dk": "5:03",
-    "url": "https://youtu.be/O-jrmYBleG0?t=303"
-   }
-  ]
- },
- {
   "id": "davidnerezrar",
   "ad": "DavidNerEzrar",
   "para": "20.3K",
@@ -1109,6 +1054,47 @@
     "tarih": "31 Aralık",
     "dk": "37:06",
     "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=2226"
+   }
+  ]
+ },
+ {
+  "id": "xbnmyrex",
+  "ad": "xBnMyrex_",
+  "para": "2K",
+  "x": 65685,
+  "y": -58,
+  "z": -60484,
+  "durum": "git",
+  "n": 2,
+  "kisa": "Dev sandık salonu ama şimdilik boş, elmas zırhlar askıda",
+  "var": "40 kadar çift sandık, 10 kadar elmas zırh, zırh askıları, büyük oyuk, raylı köşe, su kaplı üst kat.",
+  "sence": "Yazan yer salonun hemen dışındaki geçit. Salon batıda, beyaz desenli duvarın arkasında.",
+  "kanit": "Yer, geçidin kayraktaşı zemininden bulundu: üç ayrı andan okunan 36 taşın 36’sı da bu yerde tuttu.",
+  "yayin": "bnEnder (YouTube), 1 Ocak yayını, 41:50-45:20",
+  "gun": "2027-01-01",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 5,
+  "deger": "Fena değil",
+  "nedir": "xBnMyrex_’in arkadaşlarıyla yeni yaptığı büyük yeraltı base’i. Yarısı beyaz yarısı siyah uzun bir salonun iki yanında üç katlı sandık merdiveni ve zırh askıları var. Dışında büyük bir oyuk, raylı bir köşe ve su kaplı bir üst kat var.",
+  "ganimet": "Salonda açılan sandık boştu. Askılarda 10 kadar elmas zırh var. Üst kattaki sandıkta karışık yapı malzemesi ve elmas kürek görüldü.",
+  "cikar": "Şimdilik yalnız askılardaki elmas zırhlar. Sahibi tabelaya ‘burada şu an farm yok ama yapacağım, bir de dolduracağım’ yazmış. Zamanla dolabilir, şimdi gitmek erken.",
+  "risk": "Yayın 1 Ocak akşamı. Tabelaya göre iki üç kişi takılıyorlar, denk gelebilirsiniz.",
+  "spawner_not": "Yayında spawner görülmedi.",
+  "ss": [
+   "Uzun salon: iki yanda sandık merdivenleri ve zırh askıları",
+   "Salonun dışındaki geçit ve büyük oyuk"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "bnEnder",
+    "yer": "YouTube",
+    "tarih": "",
+    "dk": "41:50",
+    "url": "https://youtu.be/pi5tInBoYTY?t=2510"
    }
   ]
  },
@@ -3365,6 +3351,53 @@
    "Salondaki sandıklar ve fırın"
   ],
   "son": "2026-12-30-025"
+ },
+ {
+  "id": "mamutyavrusu",
+  "ad": "MamutYavrusu ve benfrozendegilim",
+  "para": "508K + 73K",
+  "x": -29759,
+  "y": 55,
+  "z": -22240,
+  "durum": "gidildi",
+  "n": 6,
+  "kisa": "Yer altında köylü salonu, küçük depo",
+  "var": "Taşa oyulmuş uzun salon (z -22250'den -22222'ye): bir uzun duvarı boyunca iksir standlı rahipler ve okçu köylüler, ray hattı. Güney ucunda granit köşede çift sandık ve iki çalışma masası (-29761 55 -22226 çevresi), hemen yanında bir kat yukarıda sarı yataklı köylü çoğaltma odası ve demir golemler (-29757 57 -22222).",
+  "sence": "",
+  "kanit": "310 bloğun hepsi tuttu. 21 kare birleştirilip arandı, tek yer çıktı. Rastgele yerlerde yarısı bile tutmuyor.",
+  "yayin": "Frozen Mc (YouTube) O-jrmYBleG0, 27 Aralık, 2:08-2:45 ve 5:03-7:05",
+  "damga": "Patladı",
+  "sonuc": "1 Ocak’ta patlatıldı, az çıktı.",
+  "ikon": "zumrut",
+  "tur": "farm depo",
+  "gun": "2026-12-27",
+  "buyukluk": "Orta",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Frozen Mc",
+    "yer": "YouTube",
+    "tarih": "27 Aralık",
+    "dk": "2:08",
+    "url": "https://youtu.be/O-jrmYBleG0?t=128"
+   },
+   {
+    "kanal": "Frozen Mc",
+    "yer": "YouTube",
+    "tarih": "27 Aralık",
+    "dk": "5:03",
+    "url": "https://youtu.be/O-jrmYBleG0?t=303"
+   }
+  ],
+  "ss": [
+   "Köylü duvarı ve ray hattı",
+   "Salonun öbür yanı",
+   "Açılan sandık: demir, kızıltaş, lapis",
+   "Köylü çoğaltma odası",
+   "Salonun taş geçidi",
+   "MamutYavrusu köylülerin arasında"
+  ],
+  "son": "2027-01-01-049"
  },
  {
   "id": "fmgfmg",
