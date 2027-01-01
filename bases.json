@@ -1,121 +1,5 @@
 [
  {
-  "id": "yuepgk",
-  "ad": "YuepGK + iQuakex",
-  "para": "681.3K",
-  "x": 5858,
-  "y": -57,
-  "z": -21000,
-  "durum": "git",
-  "n": 5,
-  "kisa": "Yer altında dev boşluk, çok katlı farm kulesi, 681K’lık oyuncu",
-  "var": "Çok katlı farm kulesi, 16 çift sandıklık depo duvarı, ocak duvarı, kulenin yanında iki sandık ve fıçı.",
-  "sence": "Yazan yer dev boşluğun zemini. Kulenin yanındaki sandıklar 12 blok doğuda, depo odası hemen kuzeyde.",
-  "kanit": "Yer, dev boşluğun doğal kayraktaşı zemininden bulundu.",
-  "yayin": "manamanrui (Kick), 31 Aralık, 2:15:15-2:27:50",
-  "gun": "2026-12-31",
-  "ikon": "sandik",
-  "tur": "farm",
-  "puan": 9,
-  "deger": "Değer",
-  "nedir": "YuepGK, iQuakex ve DEVOyet’in ana base’i. Yerin dibinde açılmış dev bir boşluk var, ortasında çok katlı bir farm kulesi yükseliyor. Kuzeyinde koridorla bağlı kırmızı nether tuğlalı bir depo odası duruyor.",
-  "ganimet": "Depo odasında 16 kadar çift sandıklık bir duvar, iki sandık daha ve bir ocak duvarı var. Kulenin yanında üst üste iki sandık ve bir fıçı duruyor. Hiçbiri yayında açılmadı, içleri bilinmiyor.",
-  "cikar": "YuepGK’nın 681K parası ve tam netherit seti var, listedeki en zengin oyunculardan. Çok katlı farmın ürünü büyük ihtimalle bu sandıklarda.",
-  "risk": "Üç kişi oynuyor, en az ikisi setli. O gece yayında base arandığını biliyorlardı, eşyayı taşımış olabilirler. Çabuk gidilmesi iyi olur.",
-  "spawner_not": "Yayında spawner görünmedi.",
-  "ss": [
-   "Dev boşluk ve farm kulesi, YuepGK 681K",
-   "Kule ve depo odasının kapısı",
-   "Depo odası",
-   "Sandık duvarı ve ocaklar",
-   "Kulenin yanındaki sandıklar"
-  ],
-  "spawner": false,
-  "buyukluk": "Dev",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "manamanrui",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "2:17:20",
-    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=8240"
-   },
-   {
-    "kanal": "manamanrui",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "2:15:16",
-    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=8116"
-   },
-   {
-    "kanal": "manamanrui",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "2:17:06",
-    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=8226"
-   }
-  ]
- },
- {
-  "id": "eraybjk",
-  "ad": "eraybjk + ffluri",
-  "para": "9.6K",
-  "x": -35057,
-  "y": -58,
-  "z": -20194,
-  "durum": "git",
-  "n": 5,
-  "kisa": "En az 4 zombi piglin spawner’ı, netherit setli oyuncu, dev karpuz tarlası",
-  "var": "Üst üste spawner’lar, 8 kadar çift sandık, portal, örs, ender sandığı, dev karpuz tarlası, uzun toprak tarla.",
-  "sence": "Yazan yer ana odanın ortası. Spawner’lar 3-4 blok güneyde, köşede (Z -20190 civarı).",
-  "kanit": "Yer, odanın doğal kayraktaşı tavanından ve duvarlarından bulundu.",
-  "yayin": "yusufff4242 (Kick), 31 Aralık gecesi, 3:14:57-3:15:45",
-  "gun": "2027-01-01",
-  "ikon": "spawner",
-  "tur": "spawner",
-  "puan": 9,
-  "deger": "Değer",
-  "nedir": "eraybjk ve ffluri’nin ana base’i. Yerin dibinde küçük ama dolu bir oda: sandık yığını, nether portalı, çalışma masaları ve köşede üst üste spawner’lar. Odanın iki kapısı var, biri dev karpuz tarlasına, öteki uzun toprak tarlaya açılıyor.",
-  "ganimet": "En az 4 zombi piglin spawner’ı. Aynı gece sohbette tanesi 155K’ya satılıyordu. Odada 8 kadar çift sandık var ama yayında açılmadılar, içleri bilinmiyor.",
-  "cikar": "Spawner’lar tek başına yüz binlerce para eder. eraybjk’nin üstünde süslemeli tam netherit set var, parası az görünse de eşyası iyi.",
-  "risk": "İki kişi oynuyor, biri netheritli. Yayın 1 Ocak gecesiydi, yani çok taze.",
-  "spawner_not": "En az 4 zombi piglin spawner’ı: üçü üst üste dizili, biri yanlarında yerde. Doğal değil, oyuncu dizmiş.",
-  "ss": [
-   "Ana oda: spawner’lar, sandık yığını, eraybjk ve ffluri",
-   "Üst üste spawner’lar, yakından",
-   "Odanın karşı tarafı ve sandık yığını",
-   "Dev karpuz tarlası",
-   "Uzun toprak tarla"
-  ],
-  "spawner": true,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "yusufff4242",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "3:15:20",
-    "url": "https://kick.com/yusufff4242/videos/01a2cdaf-fac0-793a-b347-79a162ea2647?t=11720"
-   },
-   {
-    "kanal": "yusufff4242",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "3:15:13",
-    "url": "https://kick.com/yusufff4242/videos/01a2cdaf-fac0-793a-b347-79a162ea2647?t=11713"
-   },
-   {
-    "kanal": "yusufff4242",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "3:15:01",
-    "url": "https://kick.com/yusufff4242/videos/01a2cdaf-fac0-793a-b347-79a162ea2647?t=11701"
-   }
-  ]
- },
- {
   "id": "mer532",
   "ad": "MER532 ve balikking",
   "para": "9K",
@@ -3738,6 +3622,59 @@
   "son": "2027-01-01-037"
  },
  {
+  "id": "yuepgk",
+  "ad": "YuepGK + iQuakex",
+  "para": "681.3K",
+  "x": 5858,
+  "y": -57,
+  "z": -21000,
+  "durum": "gidildi",
+  "n": 5,
+  "kisa": "Yer altında dev boşluk, çok katlı farm kulesi, 681K’lık oyuncu",
+  "var": "Çok katlı farm kulesi, 16 çift sandıklık depo duvarı, ocak duvarı, kulenin yanında iki sandık ve fıçı.",
+  "sence": "",
+  "kanit": "Yer, dev boşluğun doğal kayraktaşı zemininden bulundu.",
+  "yayin": "manamanrui (Kick), 31 Aralık, 2:15:15-2:27:50",
+  "gun": "2026-12-31",
+  "damga": "Patladı",
+  "sonuc": "1 Ocak’ta patlatıldı.",
+  "ikon": "sandik",
+  "tur": "farm",
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "manamanrui",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "2:17:20",
+    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=8240"
+   },
+   {
+    "kanal": "manamanrui",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "2:15:16",
+    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=8116"
+   },
+   {
+    "kanal": "manamanrui",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "2:17:06",
+    "url": "https://kick.com/manamanrui/videos/01a2cdb3-3eb0-79b6-93bd-97354e3f24e9?t=8226"
+   }
+  ],
+  "ss": [
+   "Dev boşluk ve farm kulesi, YuepGK 681K",
+   "Kule ve depo odasının kapısı",
+   "Depo odası",
+   "Sandık duvarı ve ocaklar",
+   "Kulenin yanındaki sandıklar"
+  ],
+  "son": "2027-01-01-040"
+ },
+ {
   "id": "yuseriste",
   "ad": "Yuserİşte",
   "para": "119.4K",
@@ -3782,6 +3719,59 @@
    "Sandık duvarı ve ocaklar"
   ],
   "son": "2027-01-01-038"
+ },
+ {
+  "id": "eraybjk",
+  "ad": "eraybjk + ffluri",
+  "para": "9.6K",
+  "x": -35057,
+  "y": -58,
+  "z": -20194,
+  "durum": "gidildi",
+  "n": 5,
+  "kisa": "En az 4 zombi piglin spawner’ı, netherit setli oyuncu, dev karpuz tarlası",
+  "var": "Üst üste spawner’lar, 8 kadar çift sandık, portal, örs, ender sandığı, dev karpuz tarlası, uzun toprak tarla.",
+  "sence": "",
+  "kanit": "Yer, odanın doğal kayraktaşı tavanından ve duvarlarından bulundu.",
+  "yayin": "yusufff4242 (Kick), 31 Aralık gecesi, 3:14:57-3:15:45",
+  "gun": "2027-01-01",
+  "damga": "Patladı",
+  "sonuc": "1 Ocak’ta patlatıldı.",
+  "ikon": "spawner",
+  "tur": "spawner",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "yusufff4242",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "3:15:20",
+    "url": "https://kick.com/yusufff4242/videos/01a2cdaf-fac0-793a-b347-79a162ea2647?t=11720"
+   },
+   {
+    "kanal": "yusufff4242",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "3:15:13",
+    "url": "https://kick.com/yusufff4242/videos/01a2cdaf-fac0-793a-b347-79a162ea2647?t=11713"
+   },
+   {
+    "kanal": "yusufff4242",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "3:15:01",
+    "url": "https://kick.com/yusufff4242/videos/01a2cdaf-fac0-793a-b347-79a162ea2647?t=11701"
+   }
+  ],
+  "ss": [
+   "Ana oda: spawner’lar, sandık yığını, eraybjk ve ffluri",
+   "Üst üste spawner’lar, yakından",
+   "Odanın karşı tarafı ve sandık yığını",
+   "Dev karpuz tarlası",
+   "Uzun toprak tarla"
+  ],
+  "son": "2027-01-01-039"
  },
  {
   "id": "manamanrui",
