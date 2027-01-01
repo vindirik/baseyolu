@@ -594,7 +594,7 @@
   "puan": 7,
   "deger": "Değer",
   "nedir": "Mehmin’in ana base’i. Yerin altında 8’e 8 tek oda: sandıklar, kitaplıklı büyü köşesi, örs, ocaklar ve zeminde iskelet spawner’ı. 31 Aralık’ta yanına büyük bir salon daha kazılıyordu.",
-  "ganimet": "İskelet spawner’ı. Açılan bir çift sandıkta 8 elmas göğüslük, 4 elmas pantolon, elmas aletler, iksirler ve 10 yığından fazla obsidyen vardı.",
+  "ganimet": "İskelet spawner’ı; aynı gün sohbette bir tanesi 70K’ya satılıyordu. Açılan bir çift sandıkta 8 elmas göğüslük, 4 elmas pantolon, elmas aletler, iksirler ve 10 yığından fazla obsidyen vardı.",
   "cikar": "Küçük ama dolu. Spawner yerde tek başına, almak kolay. Elmas parçalar ve büyü köşesi de üstüne gelir.",
   "risk": "Yayıncı eren01ee burada çok vakit geçiriyor, içeride 2-3 kişi olabilir. Eşyaların bir kısmı ender sandığında, o alınamaz.",
   "spawner_not": "1 iskelet spawner’ı, büyü köşesinin yanında zeminde duruyor. Menüsü ve deposu açılıyor, yani oyuncu koymuş.",
@@ -1405,6 +1405,70 @@
     "tarih": "26 Aralık",
     "dk": "1:38:54",
     "url": "https://youtu.be/Kn7MKk4D5Ho?t=5934"
+   }
+  ]
+ },
+ {
+  "id": "ahmetx99",
+  "ad": "ahmetx99",
+  "para": "80K",
+  "x": 61351,
+  "y": -7,
+  "z": 74988,
+  "durum": "git",
+  "n": 4,
+  "kisa": "Yapımı süren dev kabak farmı; sandık görünmedi",
+  "var": "Toprak zeminli dev salon, su delikleri, kabaklar, raylar, buz kanalı, kızıl taş hattı.",
+  "sence": "Yazan yer kabakların yanı. Salon buradan kuzeye (Z azalan yöne) uzanıyor.",
+  "kanit": "Yer, zemindeki toprak blokların yönünden bulundu.",
+  "yayin": "wegu-kawwy (Kick), 31 Aralık, 1:18:50-1:19:40",
+  "gun": "2026-12-31",
+  "ikon": "kamis",
+  "tur": "farm",
+  "puan": 5,
+  "deger": "Fena değil",
+  "nedir": "ahmetx99’un yer altındaki dev kabak farmı. Zemini boydan boya toprak, aralara su delikleri açılmış, tavanda kızıl taş hattı var. 31 Aralık’ta hâlâ yapılıyordu.",
+  "ganimet": "Yayında hiç sandık görünmedi. Görünenler: kabaklar, raylar, buz kanalı ve kızıl taş blokları.",
+  "cikar": "Farm bitince iyi para basar, sahibi de 80K’lık oyuncu. Şimdilik alınacak bir şey görünmüyor; yakınlarda ayrı bir deposu olabilir ama bilmiyorum.",
+  "risk": "Boş çıkabilir. Haritanın en ucunda, sınıra 12 blok. Yoldan geçerken bakılacak yer.",
+  "spawner_not": "Görünen kısımda spawner yok.",
+  "ss": [
+   "Yapılan kabak farmı ve sahibi",
+   "Su delikli uzun toprak zemin",
+   "Köşe: obsidyen, buz kanalı, kabaklar",
+   "ahmetx99, arkada su duvarı"
+  ],
+  "spawner": false,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "1:19:01",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=4741"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "1:19:12",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=4752"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "1:19:10",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=4750"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "1:19:24",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=4764"
    }
   ]
  },
@@ -2638,7 +2702,7 @@
   "y": 23,
   "z": 63284,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Köylü salonu",
   "var": "Köylü üretim salonu, az eşya.",
   "sence": "Elinize neredeyse hiçbir şey geçmez, yalnız köylüler var. Sahibi yeni başlamış, 1,5-2 bin parası vardı.",
@@ -2653,8 +2717,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Boş duvar ve köşedeki yatak",
-   "Kayıklara oturtulmuş köylü sırası ve çalışma masası",
-   "iksirgolemii ve tabelası, arkası boş duvar"
+   "Kayıklara oturtulmuş köylü sırası ve çalışma masası"
   ],
   "spawner": false,
   "buyukluk": "Küçük",
@@ -2716,7 +2779,7 @@
   "y": 110,
   "z": -65684,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Elmas zırh dolu gizli sandık odası",
   "var": "Taşa oyulmuş küçük oda: 6 çift sandık, ender sandığı, altı fıçı. Tünelle bağlı ikinci odada köylüler var; silahtar elmas kılıç ve balta satıyor.",
   "sence": "",
@@ -2740,8 +2803,7 @@
   ],
   "ss": [
    "Gizli oda: çift sandıklar ve ender sandığı",
-   "CatHero_1903 ve sandık duvarı",
-   "Açılan sandık: elmas zırh, kılıç ve aletler"
+   "CatHero_1903 ve sandık duvarı"
   ],
   "son": "2026-12-28-001"
  },
@@ -3025,7 +3087,7 @@
   "y": 101,
   "z": -57993,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Zırhçı köylü odası, sandıklar elmas zırh dolu",
   "var": "Taşa gömülü oda: yataklarda zırhçı köylüler, yüksek fırınlar, örs, 4-5 geniş yeşil sandık, çalışma masası, yukarı çıkan merdiven. Koordinat odanın içi.",
   "sence": "",
@@ -3049,8 +3111,7 @@
   ],
   "ss": [
    "Oda: sandıklar, köylüler ve fırınlar",
-   "Açılan sandık: 54 elmas çizme",
-   "Açılan sandık: 54 elmas miğfer"
+   "Açılan sandık: 54 elmas çizme"
   ],
   "son": "2026-12-31-035"
  },
@@ -3062,7 +3123,7 @@
   "y": -56,
   "z": 34545,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Sandıklar dolusu Koruma IV elmas zırh",
   "var": "İki duvarında üç kat etiketli çift sandık olan uzun depo koridoru, kum zeminli iksir salonu (onlarca iksir standı), nether yumrusu tarlası, köylüler, kitaplıklı geçit ve ayrı bir sandık odası. Spawner görünmedi.",
   "sence": "",
@@ -3093,8 +3154,7 @@
   ],
   "ss": [
    "Depo koridoru: iki duvarda etiketli sandıklar",
-   "Dört sandık: Koruma IV elmas miğfer, göğüslük, tozluk ve çizme",
-   "Dört sandık: Onarım ve Koruma IV kitapları, son sandıkta karışık eşya"
+   "Dört sandık: Koruma IV elmas miğfer, göğüslük, tozluk ve çizme"
   ],
   "son": "2026-12-29-005"
  },
@@ -4314,7 +4374,7 @@
   "y": -40,
   "z": 61886,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "klip": true,
   "kisa": "Spawner'lar yayında söküldü",
   "var": "Yeni kazılmış dev boş salon ve üç sıra sandık. İskelet spawner'ları vardı.",
@@ -4337,8 +4397,7 @@
   ],
   "ss": [
    "Yeni kazılmış boş salon ve ZeloSa",
-   "İskelet spawner'ları",
-   "Sandıklar ve boş salon"
+   "İskelet spawner'ları"
   ]
  }
 ]
