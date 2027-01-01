@@ -927,6 +927,71 @@
   ]
  },
  {
+  "id": "davidnerezrar",
+  "ad": "DavidNerEzrar",
+  "para": "20.3K",
+  "x": 19158,
+  "y": -27,
+  "z": -28932,
+  "durum": "git",
+  "n": 5,
+  "kisa": "Netherit setli oyuncu, etiketli sandık duvarı, camlı kamış farmı",
+  "var": "Etiketli sandıklar, ocaklar, köylü, nether portalı, camlı kamış farmı, mağaraya inen koridor. Spawner doğal, işe yaramaz.",
+  "sence": "Yazan yer koridorun mağaraya açılan ağzı. Cilalı kayraktaşı koridoru yukarı takip edince sandık odasına varılıyor.",
+  "kanit": "Yer, doğal kayraktaşı duvarlardan iki ayrı noktada bulundu, ikisi birbirini tuttu.",
+  "yayin": "wegu-kawwy (Kick), 31 Aralık, 34:00-38:24",
+  "gun": "2026-12-31",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 6,
+  "deger": "Fena değil",
+  "nedir": "DavidNerEzrar’ın ana base’i. Cilalı kayraktaşından düzgün bir oda: etiketli sandık duvarı, ocaklar, köylü, nether portalı. Buradan uzun bir koridorla büyük bir mağaraya çıkılıyor, mağaranın yanındaki dev salona camlı şeker kamışı farmı kuruyor.",
+  "ganimet": "Ana odada “Özel eşyalar”, “Büyü kitapları”, “Nether” gibi etiketli 9 kadar çift sandık var. Yayında açılmadılar, içleri bilinmiyor.",
+  "cikar": "Üstündeki set süslemeli netherit. Sandıklar türüne göre ayrılmış, yani düzenli biriktiriyor. Parası 20K civarı, çok zengin değil.",
+  "risk": "Tek kişi görünüyor ama netheritli. Mağara geniş, koridoru bulmak biraz dolaştırabilir.",
+  "spawner_not": "Base’de bir zombi spawner’ı var ama doğal zindandan kalma, alınamaz. Değere sayılmadı.",
+  "ss": [
+   "Ana oda: etiketli sandık duvarı",
+   "Dev salondaki camlı kamış farmı",
+   "“Farm” ve “Büyü kitapları” sandıkları, arkada koridor",
+   "Koridorun çıktığı mağara",
+   "Nether portalının yanı"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "35:45",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=2145"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "35:32",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=2132"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "35:13",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=2113"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "37:06",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=2226"
+   }
+  ]
+ },
+ {
   "id": "saregoss2",
   "ad": "saregoss (yeni base)",
   "para": "364.6K",
@@ -2032,7 +2097,7 @@
   "y": 30,
   "z": 26295,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Köylü dükkânlı, büyü odalı, portallı düzenli taş base",
   "var": "Geniş bir taş salon ve ona açılan odalar: iki yanı köylü dolu bir ticaret koridoru, kitaplıklı büyü odası, fırın duvarı ve Nether portalı. Fırınların yanındaki büyük sandıklar açıldı, biri ağzına kadar doluydu. Çerçevelerde büyülü elmas zırh asılı.",
   "sence": "Açılan büyük sandığın çoğu taştı, sahibinin parası da az.",
@@ -2048,8 +2113,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Ana salon; sağda sandıklar ve fırınlar, arkada portal",
-   "Yan yana dizili köylüler ve iş masaları",
-   "savasci7685 fırınların ve üst üste iki sandığın önünde"
+   "Yan yana dizili köylüler ve iş masaları"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -2072,7 +2136,7 @@
   "y": -21,
   "z": -40449,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Raylı uzun köylü ticaret salonu",
   "var": "Ortasından ray geçen uzun bir kayraktaşı koridor. İki yanında bölmelerde okçu ve kütüphaneci köylüler, ucunda üst üste büyük sandıklar.",
   "sence": "Yalnız köylü koridoru, asıl base değil.",
@@ -2088,8 +2152,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Raylı koridor, dipte üst üste sandıklar",
-   "Kütüphaneci masası, dipteki üç kat çift sandık",
-   "Yan yana okçu masaları ve bölmedeki köylü"
+   "Kütüphaneci masası, dipteki üç kat çift sandık"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -2112,7 +2175,7 @@
   "y": -35,
   "z": 31231,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Büyük tarlalar, köylü üretimi ve sandık koridoru",
   "var": "Yer altında uzun buğday ve tatlı meyve tarlaları, şeker kamışı sırası, iki yanı yataklı köylü üretim odası ve iki sandık yüksekliğinde uzun bir depo koridoru.",
   "sence": "Sahipleri setsiz ve parası az; depoda değerli eşya görülmedi.",
@@ -2128,8 +2191,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Uzun buğday tarlası ve kenardaki sandık",
-   "Zemini yatak dolu köylü üretim odası",
-   "Kamış sırası, kapının arkasında sandıklar"
+   "Zemini yatak dolu köylü üretim odası"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -2152,7 +2214,7 @@
   "y": -6,
   "z": -15897,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Mor ametist koridorlu, sandık dolu süslü base",
   "var": "Tavanı ve zemini ametist, duvarları beyaz diyorit olan uzun bir koridor; iki yanında sıra sıra sandık var, ortasından camın altından su geçiyor. Uçlarında kayraktaşı odalar, fırınlar ve büyük bir eşya odası bulunuyor.",
   "sence": "Görüntü 22 Aralık’tan, yani 6 günlük. O günden beri basılmış ya da taşınmış olabilir.",
@@ -2168,8 +2230,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Ametist koridor, iki yanda sandıklar, ortada camlı su",
-   "Koridorun öbür ucu; dipte fırın ve sandıklı oda",
-   "Karşı yönden koridor: iki yanda kat kat sandıklar"
+   "Koridorun öbür ucu; dipte fırın ve sandıklı oda"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -2192,7 +2253,7 @@
   "y": -44,
   "z": 30189,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Köylü ticareti, iksir masaları ve fıçı deposu",
   "var": "Huş ağacı zeminli salonda okçu ve kütüphaneci köylüler, sıra sıra iksir masaları ve fıçı yığınları. Yanında yataklı köylü üretimi ve bambu farmı var.",
   "sence": "Küçük salon, birkaç fıçı; asıl depo görünmüyor.",
@@ -2208,8 +2269,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Kerevoid0 salonda; solda iksir standları, sağda okçu masaları",
-   "Sağda fıçı yığını ve iksir standı, solda kütüphaneci masası",
-   "Bambu ekili yan oda"
+   "Sağda fıçı yığını ve iksir standı, solda kütüphaneci masası"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -2232,7 +2292,7 @@
   "y": -59,
   "z": -14132,
   "durum": "gitme",
-  "n": 3,
+  "n": 2,
   "kisa": "Dev nether wart salonu",
   "var": "Ucu görünmeyen ruh kumu ve nether wart salonu.",
   "sence": "Yalnız nether yumrusu tarlası, sandık görmedik. Layrexex’in eşyası için ikinci yerine gidin.",
@@ -2248,8 +2308,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Layrexex boş ruh kumunun üstünde, arkada kırmızı nether yumruları",
-   "Ekili kısım: duvara kadar nether yumrusu",
-   "Biçilmiş boş kısım ve sahibi"
+   "Ekili kısım: duvara kadar nether yumrusu"
   ],
   "spawner": false,
   "buyukluk": "Dev",
