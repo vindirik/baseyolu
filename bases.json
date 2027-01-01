@@ -99,6 +99,50 @@
   ]
  },
  {
+  "id": "ahmetozen",
+  "ad": "AhmetOzen",
+  "para": "318.6K",
+  "x": 40566,
+  "y": null,
+  "z": -21264,
+  "durum": "git",
+  "n": 5,
+  "kisa": "357 elmaslı sandık, sandık duvarları, bakır salon, dev kavun-kabak farmı",
+  "var": "Duvar boyu çift sandıklar, bakır tavanlı salon, kavun ve kabak farmı, köylüler, kütüphane, bambulu bahçe.",
+  "sence": "Yazan yer bambulu bahçenin üstündeki yol. Büyük sandık duvarı buradan yaklaşık 10 blok batıde. Yükseklik bilinmiyor.",
+  "kanit": "Yer, bahçedeki bambulardan bulundu: ölçülen 8 bambunun 8’i de bu yerde tuttu.",
+  "yayin": "UmutWein (YouTube), 1 Ocak yayını, 30:31-35:23",
+  "gun": "2027-01-01",
+  "ikon": "sandik",
+  "tur": "depo farm koylu",
+  "puan": 8.5,
+  "deger": "Değer",
+  "nedir": "AhmetOzen’in yaşadığı çok büyük ve süslü yeraltı base’i. Bambulu, sulu bahçenin üstünden geçen kapaktan yollar, duvar boyu çift sandıklar, iki yanı sandıklı bakır tavanlı büyük bir salon, kavun ve kabak farmı, köylü bölmeleri ve kütüphane var.",
+  "ganimet": "Açılan sandıkta 357 elmas, altın bloğu ve 49 altın külçe, 117 demir külçe, yığınla lapis ve bakır, bir yığın zümrüt görüldü. Duvardaki sandıkların üstünde içindekini gösteren çerçeveler var: kızıltaş, kömür, elmas ve başkaları.",
+  "cikar": "Sahibinin 318.6K parası var, sandıkları türüne göre ayrılmış ve dolu duruyor. Açılan tek sandıktan bile 357 elmas çıktı.",
+  "risk": "1 Ocak 19:25’te AhmetOzen ile EnesPr00 içerideydi. Burada yaşıyorlar, denk gelebilirsiniz.",
+  "spawner_not": "Yayında spawner görülmedi.",
+  "ss": [
+   "Bambulu bahçenin üstündeki yol ve sandık duvarı",
+   "Açılan sandık: 357 elmas, altın, lapis, bakır, zümrüt",
+   "Bakır tavanlı büyük salon",
+   "Kavun ve kabak farmı",
+   "Kütüphane"
+  ],
+  "spawner": false,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "UmutWein",
+    "yer": "YouTube",
+    "tarih": "",
+    "dk": "30:31",
+    "url": "https://youtu.be/A0-kNITx3jc?t=1831"
+   }
+  ]
+ },
+ {
   "id": "yigicancon",
   "ad": "Yigicancon",
   "para": "111.1K",
@@ -1270,7 +1314,7 @@
   "y": -51,
   "z": 6692,
   "durum": "git",
-  "n": 3,
+  "n": 2,
   "kisa": "Yeni kurulan salon: havuç tarlası, iki köylü, tek sandık",
   "var": "Kayraktaşı salon, havuç tarlası, iki köylü, geniş sandık, üretim masası.",
   "sence": "Yazan yer salonun zemini.",
@@ -1288,8 +1332,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Salon ve Tuyku",
-   "Yeni açılan havuç tarlası, sandık ve üretim masası",
-   "Salonun öbür ucu: iki köylü"
+   "Yeni açılan havuç tarlası, sandık ve üretim masası"
   ],
   "spawner": false,
   "buyukluk": "Orta",
@@ -1319,7 +1362,7 @@
   "y": -53,
   "z": 23396,
   "durum": "git",
-  "n": 6,
+  "n": 4,
   "kisa": "Çok katlı base: köylü salonu, kamış ve kakao farmı, büyü odası",
   "var": "Üstte köylü salonu ve büyük sandıklar, altında Nether portalı ile camlı kamış farmı, en altta kakao ağaçları, büyü odası ve iskelet farmı.",
   "sence": "Çok odalı asıl base ama açılan sandıklarda büyük hazine görülmedi.",
@@ -1339,9 +1382,7 @@
    "Camlı otomatik kamış farmı ve seyyah89",
    "En alt kat: kakao ağaçları, netherit setli sahibi",
    "Üst salon: köylüler ve çift sandıklar",
-   "Büyü odası",
-   "Açılan geniş sandık: büyülü yaylar, ok ve kemik",
-   "İskeletlerin düştüğü delik, koordinat burası"
+   "Büyü odası"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -1457,7 +1498,7 @@
   "y": -56,
   "z": 54141,
   "durum": "git",
-  "n": 3,
+  "n": 2,
   "kisa": "Üç kişinin dev yer altı buğday tarlası",
   "var": "Dev buğday tarlası, bir sıra çift sandık, ocak, ender sandığı.",
   "sence": "Yazan yükseklik tarlanın tavanı. Tarlanın zemini bunun birkaç blok altında.",
@@ -1475,8 +1516,7 @@
   "spawner_not": "Tarlada spawner görünmedi.",
   "ss": [
    "Dev buğday tarlası",
-   "Çift sandık sırası ve ender sandığı",
-   "Koordinatın çıktığı doğal tavan ve duvar"
+   "Çift sandık sırası ve ender sandığı"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -1513,7 +1553,7 @@
   "y": -39,
   "z": 29191,
   "durum": "git",
-  "n": 6,
+  "n": 4,
   "kisa": "Lav üstü uzun depo koridoru, içi görülmedi",
   "var": "Lav üstü cam zeminli uzun depo koridoru (iki yanda çok sıralı çift sandık, eşya çerçeveli), arkasında şeker kamışlı büyü odası (büyü masası, örsler, 5 kat fırın, fıçılar), ender sandığı.",
   "sence": "Yakınındaysan bak, özellikle gitme: koridordaki sandıklar yayında hiç açılmadı.",
@@ -1533,9 +1573,7 @@
    "Depo koridoru",
    "Koridorun ucu ve sahibi",
    "Fırın ve kamış odası",
-   "Büyü odasının girişten görünüşü",
-   "Ender sandığı ve boş çerçeve",
-   "Açılan tek sandık"
+   "Büyü odasının girişten görünüşü"
   ],
   "spawner": false,
   "buyukluk": "Orta",
