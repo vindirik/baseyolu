@@ -691,6 +691,70 @@
   ]
  },
  {
+  "id": "aakiff42b",
+  "ad": "aakiff42 (yeni base)",
+  "para": "48.2K",
+  "x": -27955,
+  "y": -53,
+  "z": 5261,
+  "durum": "git",
+  "n": 4,
+  "kisa": "Kuvars salonlar, üç kat sandıklı depo odası",
+  "var": "Renkli cam sütunlu kuvars salon, en az 15 sandıklı depo odası, 16 ocak, örs, ender sandığı, kazılmış boş dev salon.",
+  "sence": "Yazan yer giriş salonunun kayraktaşı zemini. Kuvars salonlar ve depo odası buradan doğuya (X artan yöne) uzanıyor.",
+  "kanit": "Yer, giriş salonunun doğal kayraktaşı zemininden bulundu.",
+  "yayin": "imortaluz (Kick), 31 Aralık yayını, 5:00:22-5:02:58",
+  "gun": "2027-01-01",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 7,
+  "deger": "Değer",
+  "nedir": "aakiff42’nin yeni ana base’i. Bembeyaz kuvars salonlar, renkli cam sütunlar, ışık taşı tavan, üç kat dizilmiş sandıklarla dolu bir depo odası, 16 ocak ve örs var. Yanında kazılmış boş dev bir salon daha duruyor, yani hâlâ büyütüyor.",
+  "ganimet": "Depo odasında huniye bağlı en az 15 sandık sayıldı, içleri görülmedi. Açılan tek küçük sandıkta obsidyen, altın külçesi, kızıl taş, ender gözü ve lav kovası vardı.",
+  "cikar": "Sahibi tam netherit setli, parası 48.2K. Depo odası dolu görünüyor ama içini bilmiyorum. İlk base’ine 29 Aralık’ta gidilmişti, bu onun yeni yeri.",
+  "risk": "Bir ender sandığı var, en değerliler orada olabilir. 1 Ocak gecesi 02:26’da sahibi içerideydi.",
+  "spawner_not": "Gezilen odalarda spawner görünmedi.",
+  "ss": [
+   "Üç kat sandıklı depo odası",
+   "Renkli cam sütunlu kuvars salon",
+   "Koordinatın çıktığı giriş salonu ve sahibi",
+   "Yandaki kazılmış boş dev salon"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "imortaluz",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "5:01:10",
+    "url": "https://kick.com/imortaluz/videos/01a2cd57-fb68-73ce-ac5b-d77a13b18d55?t=18070"
+   },
+   {
+    "kanal": "imortaluz",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "5:00:28",
+    "url": "https://kick.com/imortaluz/videos/01a2cd57-fb68-73ce-ac5b-d77a13b18d55?t=18028"
+   },
+   {
+    "kanal": "imortaluz",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "5:02:32",
+    "url": "https://kick.com/imortaluz/videos/01a2cd57-fb68-73ce-ac5b-d77a13b18d55?t=18152"
+   },
+   {
+    "kanal": "imortaluz",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "5:02:52",
+    "url": "https://kick.com/imortaluz/videos/01a2cd57-fb68-73ce-ac5b-d77a13b18d55?t=18172"
+   }
+  ]
+ },
+ {
   "id": "lorescantwinish",
   "ad": "LoresCantWinish ve IamNazz",
   "para": "7–31K",
@@ -698,7 +762,7 @@
   "y": -20,
   "z": -25942,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "İkilinin asıl base’i: etiketli depo, su salonu, arı koridoru",
   "var": "Kayraktaşına oyulmuş etiketli depo (x 66815-66823, z -25948..-25935, ayak y -20): zırh, alet, maden, büyü, yemek ve blok sandıkları. Güneybatısındaki kısa koridor yüksek tavanlı ana salona çıkıyor (66810 -20 -25954 çevresi): 5 kat fırın, örsler, fıçılar, cam arkasında su. Salona bağlı iki yanı kovanlı arı koridoru var.",
   "sence": "",
@@ -718,8 +782,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Ana salon: cam arkasında su ve tabelalar",
-   "Etiketli depo",
-   "Açılan zırh sandığı: netherit ve elmas parçalar"
+   "Etiketli depo"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -954,7 +1017,7 @@
   "y": 76,
   "z": 59373,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Göl üstünde taş ve cam kubbe, duvar boyu çift sandıklar",
   "var": "Gölün üstünde havada duran, düz taş ve camdan yuvarlak büyük bina. İçinde çimenli bahçe zemini, duvar boyunca üç sıra yüksekliğinde çift sandıklar (görünen 30'dan çok), uzun fırın duvarı, 8 kadar iksir standı, büyü ve çalışma masaları, plak çalar. Girişte \"emektar setlerim\" tabelalı zırh askısında elmas setler var.",
   "sence": "",
@@ -974,8 +1037,7 @@
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Göl üstündeki bina, dışarıdan",
-   "Girişteki zırh askısı: \"emektar setlerim\"",
-   "Bahçeli salon ve arkada sandık duvarı"
+   "Girişteki zırh askısı: \"emektar setlerim\""
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -2792,7 +2854,7 @@
   "z": 41105,
   "durum": "gidildi",
   "spawner": true,
-  "n": 3,
+  "n": 2,
   "klip": true,
   "kisa": "Spawner'lı kavun ve kamış farmı",
   "var": "Uzun otomatik kavun hattı, karşısında kamış farmı, ikisinin arasında çalışan spawner'lar, ametistli oda.",
@@ -2817,8 +2879,7 @@
   ],
   "ss": [
    "Kamış ve kavun hattı, karşılıklı",
-   "yusuferdem107TE ve kavun hattı",
-   "Ametistli oda, sandıklar ve etiketler"
+   "yusuferdem107TE ve kavun hattı"
   ],
   "son": "2026-12-27-000"
  },
@@ -2866,7 +2927,7 @@
   "y": -42,
   "z": -44856,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Dev kuvars salon, inek ve blaze spawner'ı",
   "var": "Kuvars ve ışıktaşlı dev salon, ortasında 2 inek spawner'ı, uzun sandık sıraları, fırın dizileri, demirci masası. Bitişikte dev sulu tarla, kabak ve karpuz farmı.",
   "sence": "",
@@ -2890,8 +2951,7 @@
   ],
   "ss": [
    "Kuvars ve ışıktaşlı dev salon",
-   "Salonun ortası, spawner'ın yanı",
-   "İnek spawner'ının menüsü"
+   "Salonun ortası, spawner'ın yanı"
   ],
   "son": "2026-12-28-004"
  },
@@ -3318,7 +3378,7 @@
   "y": -50,
   "z": -18968,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Dev depo ve otomatik yosun farmı; açılan sandıklar zayıf",
   "var": "Dev kayraktaşı salon, onlarca çift sandık, yosun farmı, raylı toplama, oto-üretici.",
   "sence": "",
@@ -3356,8 +3416,7 @@
   ],
   "ss": [
    "Uzun sandık sıraları, dev kayraktaşı salon",
-   "saregoss (196.1K) ve Lave00 deponun ortasında",
-   "Raylı toplama, hunili düzenek ve sandıklar"
+   "saregoss (196.1K) ve Lave00 deponun ortasında"
   ],
   "son": "2026-12-31-030"
  },
