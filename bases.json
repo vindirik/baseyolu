@@ -454,6 +454,56 @@
   ]
  },
  {
+  "id": "hamzenes",
+  "ad": "hamzenes",
+  "para": "52.1K",
+  "x": 23555,
+  "y": -27,
+  "z": -67154,
+  "durum": "git",
+  "n": 4,
+  "kisa": "30+ standlı iksir fabrikası, dolu sandıklar, büyük salon",
+  "var": "Üst üste iksir standları, çift sandık yığını, ocak sırası, nether siğili tarlası, büyük salon, futbol sahası.",
+  "sence": "Yazan yer iksir standlarının ve sandıkların olduğu odanın zemini. Büyük salon bu odadan merdivenle yukarıda. Odada lav var, kazarken dikkat.",
+  "kanit": "Yer, sandık odasının kayraktaşı zemininden bulundu: üç ayrı andan okunan 79 taşın 79’u da bu yerde tuttu.",
+  "yayin": "hamzenes (YouTube), 1 Ocak yayını, 10:30-12:00 ve 17:30-24:00",
+  "gun": "2027-01-01",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 7,
+  "deger": "Değer",
+  "nedir": "hamzenes’in (oyundaki adı 14dizelTriger) yaşadığı büyük yeraltı base’i. Ortada iksir fabrikası var: üst üste dizilmiş 30’dan fazla iksir standı, önünde yığınla çift sandık, yanında ocak sırası ve nether siğili tarlası. Merdivenle çıkılan büyük bir salonu, arı kovanlı camlı bir bölmesi ve yeşil betondan bir futbol sahası da var.",
+  "ganimet": "Açılan sandıklarda iksir şişeleri, külçe ve ham altın, 18 zümrüt, elmas kılıç, balta ve kürek, ölümsüzlük totemi, nether siğili ve yapı malzemesi görüldü.",
+  "cikar": "30’dan fazla iksir standı, huniler, ocaklar ve dolu sandıklar. En değerli eşyaları ender sandığında tutuyor, onlar alınamaz. Sahibinin 52.1K parası var.",
+  "risk": "Yayın 1 Ocak’ta. Sahibi ve hamza12344321 adlı arkadaşı içeride yaşıyor, denk gelebilirsiniz.",
+  "spawner_not": "Yayında spawner görülmedi.",
+  "ss": [
+   "İksir fabrikası: sıra sıra iksir standı ve çift sandıklar",
+   "Büyük salon",
+   "Yeşil futbol sahası salonu",
+   "Açılan sandık: altın, elmas aletler, totem"
+  ],
+  "spawner": false,
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "hamzenes",
+    "yer": "YouTube",
+    "tarih": "",
+    "dk": "10:30",
+    "url": "https://youtu.be/lGYJDAOQO0g?t=630"
+   },
+   {
+    "kanal": "hamzenes",
+    "yer": "YouTube",
+    "tarih": "",
+    "dk": "17:30",
+    "url": "https://youtu.be/lGYJDAOQO0g?t=1050"
+   }
+  ]
+ },
+ {
   "id": "saregoss2",
   "ad": "saregoss (yeni base)",
   "para": "364.6K",
@@ -553,7 +603,7 @@
   "y": -58,
   "z": -60365,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Bahçeli, köylü salonlu, çok odalı yer altı base'i",
   "var": "Birbirine açık altı bölüm: iki yanı sandık duvarı olan ahşap ana salon, köylü ticaret salonu, yer altı bahçesi, kuvars oda, pembe zeminli sandık odası, büyü masası ile şeker kamışı ve ekin farmı.",
   "sence": "",
@@ -573,8 +623,7 @@
   "spawner_not": "Gezilen bölümlerde spawner görünmedi.",
   "ss": [
    "Ana salon: sandıklar, iksir köşesi ve aakiff42",
-   "Ana salondaki sandık duvarı",
-   "Pembe odadaki 15 sandık"
+   "Ana salondaki sandık duvarı"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -3799,7 +3848,7 @@
   "y": -58,
   "z": -53021,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Sandık odasında 4 spawner, dev kabak farmı",
   "var": "Yerde demir golem spawner’ı, uzun sandık koridoru, dev kabak farmı, yapımı süren raylı farm.",
   "sence": "",
@@ -3837,8 +3886,7 @@
   ],
   "ss": [
    "Yerde kurulu demir golem spawner’ı",
-   "Uzun sandık koridoru",
-   "Koordinatın çıktığı kabak farmının toprak zemini"
+   "Uzun sandık koridoru"
   ],
   "son": "2027-01-01-044"
  },
@@ -4533,7 +4581,7 @@
   "y": 11,
   "z": 19760,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Üç netherit setlinin dolu deposu",
   "var": "Eşya çerçeveli, etiketli sandık duvarı, fırın duvarı, örs, ender sandığı, büyük salon, altında su doldurulan taş oda. SectionMC, morpanda711 ve MiracAlt'ın üçü de netherit setli.",
   "sence": "",
@@ -4557,8 +4605,7 @@
   ],
   "ss": [
    "Eşya çerçeveli, etiketli sandık duvarı",
-   "Depo girişi ve morpanda711",
-   "Alttaki taş oda"
+   "Depo girişi ve morpanda711"
   ],
   "son": "2026-12-28-000"
  },
@@ -4570,7 +4617,7 @@
   "y": 52,
   "z": 57773,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Çölün altında kumtaşı base",
   "var": "Doğal kumtaşına oyulmuş odalar: köylü odası, kitaplıklı büyü masası, fırınlar ve ender sandığı.",
   "sence": "",
@@ -4585,8 +4632,7 @@
   "kesin": "Kesin",
   "ss": [
    "Kumtaşı oda: ender sandığı ve fırınlar",
-   "Köylü odası",
-   "Köylü odasının diğer açısı"
+   "Köylü odası"
   ],
   "son": "2026-12-27-000"
  },
@@ -4598,7 +4644,7 @@
   "y": 270,
   "z": -4448,
   "durum": "gidildi",
-  "n": 3,
+  "n": 2,
   "kisa": "Havada kurulu dev farm",
   "var": "Bulutların üstünde, netherrack zeminli çok geniş bir farm. Yanında sandık odası var.",
   "sence": "",
@@ -4613,8 +4659,7 @@
   "kesin": "Kesin",
   "ss": [
    "Netherrack zeminli havadaki farm",
-   "Yapının dış kenarı",
-   "Farm zemininden yakın görüntü"
+   "Yapının dış kenarı"
   ],
   "son": "2026-12-27-000"
  },
