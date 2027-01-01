@@ -590,57 +590,6 @@
   ]
  },
  {
-  "id": "yuseriste",
-  "ad": "Yuserİşte",
-  "para": "119.4K",
-  "x": -27940,
-  "y": -56,
-  "z": -20015,
-  "durum": "git",
-  "n": 5,
-  "kisa": "Dev sandık duvarları, köylü salonu, su asansörü",
-  "var": "Çift sandık duvarları, raylı köylü salonu, ocaklar, su asansörü, malzeme odası, ender sandığı.",
-  "sence": "Yazan yer base’in ışık taşlı kapısı. Kapının doğusu boş bir mağara odası, base kapıdan batıya (X azalan yöne) uzanıyor.",
-  "kanit": "Yer, kapının çevresindeki doğal kayraktaşı duvardan bulundu.",
-  "yayin": "Yuserİşte (YouTube), 31 Aralık gecesi, 0:00-7:13; kapı 40:04-40:13 (yayın sonradan gizliye alındı, bağlantı açılmaz)",
-  "gun": "2027-01-01",
-  "ikon": "sandik",
-  "tur": "depo",
-  "puan": 7,
-  "deger": "Değer",
-  "nedir": "Yuserİşte’nin ana base’i. Raylı uzun bir köylü ticaret salonu, boydan boya çift sandık duvarları, su asansörü, ocak sırası ve eşya çerçeveli bir malzeme odası var. TheCenoss, YusufBakal, Whirztega ve Eennes24 de burada takılıyor.",
-  "ganimet": "Çok sayıda çift sandık görünüyor ama çoğunun içi açılmadı. Değerli netherit takımlar, kitaplar ve spawner’lar ender sandığında, onlar alınmaz. Usta seviye köylüler duruyor.",
-  "cikar": "Kalabalık ve yaşanan bir base: sandık duvarları, köylüler ve ocaklar yerinde. Yayıncı 1 Ocak gecesine kadar buradaydı, parası 105K’dan 119K’ya çıktı.",
-  "risk": "En az beş kişi girip çıkıyor. En değerli eşya ender sandığında, umduğunuz kadar çıkmayabilir.",
-  "spawner_not": "Yayının başında inek spawner’ı ve üst üste spawner kafesleri vardı. 3:58’de 5 spawner’ı üstünde taşıyordu, 6:37’de 5’i de ender sandığındaydı. Yerde kaldıysa bile bilmiyorum.",
-  "ss": [
-   "Raylı köylü salonu, sağda spawner kafesi",
-   "İnek spawner’ının menüsü (yayının başı)",
-   "Işık taşlı kapı, dışarıdan",
-   "Eşya çerçeveli malzeme odası",
-   "Sandık duvarı ve ocaklar"
-  ],
-  "spawner": false,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "Yuserİşte",
-    "yer": "YouTube",
-    "tarih": "31 Aralık",
-    "dk": "0:00",
-    "url": "https://youtu.be/0UUrLR-T4Po?t=0"
-   },
-   {
-    "kanal": "Yuserİşte",
-    "yer": "YouTube",
-    "tarih": "31 Aralık",
-    "dk": "40:04",
-    "url": "https://youtu.be/0UUrLR-T4Po?t=2404"
-   }
-  ]
- },
- {
   "id": "aakiff42b",
   "ad": "aakiff42 (yeni base)",
   "para": "48.2K",
@@ -3787,6 +3736,52 @@
    "Depo ve büyü köşesi, misafir oyuncu Muc00"
   ],
   "son": "2027-01-01-037"
+ },
+ {
+  "id": "yuseriste",
+  "ad": "Yuserİşte",
+  "para": "119.4K",
+  "x": -27940,
+  "y": -56,
+  "z": -20015,
+  "durum": "gidildi",
+  "n": 5,
+  "kisa": "Dev sandık duvarları, köylü salonu, su asansörü",
+  "var": "Çift sandık duvarları, raylı köylü salonu, ocaklar, su asansörü, malzeme odası, ender sandığı.",
+  "sence": "",
+  "kanit": "Yer, kapının çevresindeki doğal kayraktaşı duvardan bulundu.",
+  "yayin": "Yuserİşte (YouTube), 31 Aralık gecesi, 0:00-7:13; kapı 40:04-40:13 (yayın sonradan gizliye alındı, bağlantı açılmaz)",
+  "gun": "2027-01-01",
+  "damga": "Patladı",
+  "sonuc": "1 Ocak’ta patlatıldı.",
+  "ikon": "sandik",
+  "tur": "depo",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Yuserİşte",
+    "yer": "YouTube",
+    "tarih": "31 Aralık",
+    "dk": "0:00",
+    "url": "https://youtu.be/0UUrLR-T4Po?t=0"
+   },
+   {
+    "kanal": "Yuserİşte",
+    "yer": "YouTube",
+    "tarih": "31 Aralık",
+    "dk": "40:04",
+    "url": "https://youtu.be/0UUrLR-T4Po?t=2404"
+   }
+  ],
+  "ss": [
+   "Raylı köylü salonu, sağda spawner kafesi",
+   "İnek spawner’ının menüsü (yayının başı)",
+   "Işık taşlı kapı, dışarıdan",
+   "Eşya çerçeveli malzeme odası",
+   "Sandık duvarı ve ocaklar"
+  ],
+  "son": "2027-01-01-038"
  },
  {
   "id": "manamanrui",
