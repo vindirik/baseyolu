@@ -44,6 +44,50 @@
   ]
  },
  {
+  "id": "surgew",
+  "ad": "surgew",
+  "para": "27.4K",
+  "x": -5740,
+  "y": null,
+  "z": 48865,
+  "durum": "git",
+  "n": 5,
+  "kisa": "3 spawner, uzun sandık koridoru, dev kamış farmı",
+  "var": "Yan yana 3 spawner, demir kapılı sandık koridoru, otomatik üreticiler, kızıltaş blokları, dev şeker kamışı tarlası, bambu sıraları.",
+  "sence": "Yazan yer salonda, kamış tarlasının kenarı. Spawner’lı koridorun kapısı buradan yaklaşık 8 blok batıda. Yükseklik bilinmiyor.",
+  "kanit": "Yer, tarlanın arkasındaki bambulardan bulundu: 24 bambunun 24’ü de bu yerde tuttu.",
+  "yayin": "Zarindaycr (YouTube), 1 Ocak yayını, 1:22:06-1:23:50",
+  "gun": "2027-01-01",
+  "ikon": "spawner",
+  "tur": "spawner depo farm",
+  "puan": 8.5,
+  "deger": "Değer",
+  "nedir": "surgew’in dev yeraltı salonu. Demir kapılı uzun bir koridorda iki yanda sandıklar ve otomatik üreticiler, kapının dibinde 3 spawner duruyor. Salonun ortasında çok büyük şeker kamışı tarlası, arkasında iki sıra bambu var.",
+  "ganimet": "3 spawner, koridor boyunca üst üste onlarca çift sandık, kızıltaş blokları, ender sandığı. Sandıkların içi yayında açılmadı.",
+  "cikar": "Asıl kazanç 3 spawner. Yanında uzun sandık koridoru, 8’den fazla otomatik üretici, huniler ve dev kamış tarlası var. Salonda ayrıca kitaplıklar ve sandık yığınları duruyor.",
+  "risk": "Yayın 1 Ocak. Sahibi içerideydi. Yükseklik bilinmiyor, salon kayraktaşı katında.",
+  "spawner_not": "Kapının hemen içinde yan yana 3 kurulu spawner var: ikisi domuz, ortadaki ineğe benziyor.",
+  "ss": [
+   "Kapının dibinde yan yana 3 spawner",
+   "Demir kapılı koridor: solda sandıklar, sağda üreticiler",
+   "Dev salon: kamış tarlası, arkada bambu sıraları",
+   "Kamış tarlası",
+   "Salondaki sandık yığını ve farm"
+  ],
+  "spawner": true,
+  "buyukluk": "Dev",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Zarindaycr",
+    "yer": "YouTube",
+    "tarih": "",
+    "dk": "1:22:06",
+    "url": "https://youtu.be/deLkoWVkUYc?t=4926"
+   }
+  ]
+ },
+ {
   "id": "yigicancon",
   "ad": "Yigicancon",
   "para": "111.1K",
@@ -3567,7 +3611,7 @@
   "y": -58,
   "z": -46478,
   "durum": "gidildi",
-  "n": 5,
+  "n": 3,
   "kisa": "26 elmas zırh, 31 alet, 170 zümrüt, dev farm salonu",
   "var": "Tabelalı çift sandıklar, elmas zırh ve alet sandıkları, zümrüt, elmas, kitap, iksir masaları, örs, nether yumrusu tarlası.",
   "sence": "",
@@ -3592,9 +3636,7 @@
   "ss": [
    "Tabelalı sandıkların olduğu depo odası",
    "Kazılmış dev farm salonu",
-   "Zırh sandığı, 26 kadar elmas parça",
-   "Alet sandığı, 31 parça",
-   "Zümrüt, elmas ve kitap sandığı"
+   "Zırh sandığı, 26 kadar elmas parça"
   ],
   "son": "2027-01-01-042"
  },
@@ -3704,7 +3746,7 @@
   "y": -21,
   "z": 13208,
   "durum": "gidildi",
-  "n": 5,
+  "n": 3,
   "kisa": "Zeminde iskelet spawner’ı, elmas zırh dolu sandık, büyü köşesi",
   "var": "1 iskelet spawner’ı, 8 kadar çift sandık, kitaplık, büyü masası, örs, ocaklar, ender sandığı, yeni kazılan büyük salon.",
   "sence": "",
@@ -3750,9 +3792,7 @@
   "ss": [
    "İskelet spawner’ı zeminde, arkada sandıklar",
    "Oda: sandıklar, ocaklar, örs",
-   "İskelet spawner’ının menüsü",
-   "Açılan sandığın içi",
-   "Kitaplıklı büyü köşesi"
+   "İskelet spawner’ının menüsü"
   ],
   "son": "2027-01-01-043"
  },
@@ -3764,7 +3804,7 @@
   "y": -56,
   "z": -20015,
   "durum": "gidildi",
-  "n": 5,
+  "n": 3,
   "kisa": "Dev sandık duvarları, köylü salonu, su asansörü",
   "var": "Çift sandık duvarları, raylı köylü salonu, ocaklar, su asansörü, malzeme odası, ender sandığı.",
   "sence": "",
@@ -3796,9 +3836,7 @@
   "ss": [
    "Raylı köylü salonu, sağda spawner kafesi",
    "İnek spawner’ının menüsü (yayının başı)",
-   "Işık taşlı kapı, dışarıdan",
-   "Eşya çerçeveli malzeme odası",
-   "Sandık duvarı ve ocaklar"
+   "Işık taşlı kapı, dışarıdan"
   ],
   "son": "2027-01-01-038"
  },
