@@ -307,7 +307,7 @@
   "y": 33,
   "z": -6124,
   "durum": "git",
-  "n": 7,
+  "n": 6,
   "kisa": "Ametist süslü base, sandıkta 123 elmas",
   "var": "Büyük süslü salon, yaklaşık 20 çift sandıklık depo, büyü masası ve kitaplıklar, fırın ve fıçı duvarları, yarım kalmış tarla odası, yukarı çıkan merdiven tüneli.",
   "sence": "İki kişinin yaşadığı asıl base. Elmaslar normal sandıktaydı, deponun çoğu açılmadı.",
@@ -329,8 +329,7 @@
    "Açılan sandık: 64 + 59 elmas",
    "Açılan sandık: 64 + 27 zümrüt",
    "Yeşil ve kırmızı çift sandık duvarları",
-   "Yapımı süren tarla odası",
-   "Fıçı ve fırın duvarı"
+   "Yapımı süren tarla odası"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
@@ -447,6 +446,37 @@
     "url": "https://kick.com/scourrge/videos/01a2a921-6db0-7e5b-bcdc-7ea11784e5bb?t=1343"
    }
   ]
+ },
+ {
+  "id": "mirackaya67",
+  "ad": "Mirackaya67",
+  "para": "1.8M",
+  "x": -33291,
+  "y": -56,
+  "z": 19906,
+  "durum": "git",
+  "n": 1,
+  "kisa": "1.8M’lik oyuncunun hunili sandık odası",
+  "var": "Üst üste çift sandık sıraları, altlarında boydan boya huniler, kayraktaşı zemin.",
+  "sence": "Yazan yer odanın içi, oyuncunun durduğu nokta. Sandık duvarı 3-4 blok doğuda.",
+  "kanit": "Yer, odanın kayraktaşı zemininden bulundu: okunan 26 taşın 26’sı da bu yerde tuttu.",
+  "yayin": "Ekran görüntüsü, 2 Ocak gecesi",
+  "gun": "2027-01-02",
+  "ikon": "sandik",
+  "tur": "depo",
+  "puan": 6.5,
+  "deger": "Fena değil",
+  "nedir": "1.8M parası olan Mirackaya67’nin sandık odası. Kayraktaşı zeminli odada üst üste çift sandık sıraları ve altlarında boydan boya huni dizisi var, yani eşya sandıklara kendiliğinden diziliyor.",
+  "ganimet": "Sandıkların içi görünmüyor, ne olduğunu bilmiyoruz.",
+  "cikar": "Sahibi zengin: 1.8M para, 1.3K shard. Huni sırası uzun, sandık çok. İçleri görülmediği için puan yüksek tutulmadı.",
+  "risk": "Elimizde tek ekran görüntüsü var, 1 Ocak’ı 2 Ocak’a bağlayan gece çekilmiş. Sahibi o sırada odanın içindeydi.",
+  "spawner_not": "Görüntüde spawner yok.",
+  "ss": [
+   "Mirackaya67’nin sandık odası: arkada sandık ve huni sıraları"
+  ],
+  "spawner": false,
+  "buyukluk": "Orta",
+  "kesin": "Kesin"
  },
  {
   "id": "cr7furki",
@@ -797,7 +827,7 @@
   "y": -56,
   "z": -31810,
   "durum": "git",
-  "n": 7,
+  "n": 6,
   "kisa": "Kamış farmı, sandık ve fırın duvarı",
   "var": "Ahşap duvarlı büyük salon: çift sandık duvarı, fırın duvarı, büyü masası, Nether portalı ve yanında şeker kamışı farmı.",
   "sence": "Asıl evi ama tek salon. Setini ender sandığında tutuyor, normal sandıkta bloklar var.",
@@ -819,8 +849,7 @@
    "Sandık duvarı, fırınlar ve kamışa açılan pencere",
    "Üç kat çift sandık, fırınlar, yatak ve büyü masası",
    "26 Aralık: aynı salonun portal tarafı",
-   "Açılan sandık: elmas, altın, lapis ve kızıltaş blokları",
-   "Sahibinin üstü: tam netherit set ve totemler"
+   "Açılan sandık: elmas, altın, lapis ve kızıltaş blokları"
   ],
   "spawner": false,
   "buyukluk": "Orta",
