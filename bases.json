@@ -56,49 +56,6 @@
   ]
  },
  {
-  "id": "virexons",
-  "ad": "VirexonS",
-  "para": "539.8K",
-  "x": -29574,
-  "y": 19,
-  "z": 18437,
-  "durum": "git",
-  "n": 4,
-  "kisa": "Cam zeminli salon, sandık duvarı, kitapçı köylüler",
-  "var": "İki sıra çift sandık, ocaklar, kitap satan köylüler, arı bahçesi, ender incisi düzeneği.",
-  "sence": "Yazan yer salonun cam zemininin üstü. Arı bahçesi 4 blok altında. Sandık duvarı batıda, ocaklar doğuda, köylü koridoru kuzeyde.",
-  "kanit": "Yer, cam zeminin altındaki bahçenin çiçeklerinden bulundu: 13 çiçeğin 13’ü de bu yerde tuttu.",
-  "yayin": "Capyyman (YouTube), 1 Ocak yayını, 16:29-19:02",
-  "gun": "2027-01-01",
-  "ikon": "sandik",
-  "tur": "depo",
-  "puan": 8.5,
-  "deger": "Değer",
-  "nedir": "VirexonS’un base’i. Ahşap ve kayraktaşı tuğladan yapılmış, yer altında. Cam zeminli büyük bir salonu, salonun altında arı bahçesi, kuzeyinde de büyü kitabı satan köylülerin durduğu uzun bir koridor var.",
-  "ganimet": "Salonun batı duvarında iki sıra çift sandık var. Üstlerindeki çerçevelerde elmas zırh, kazma, balta gibi eşyalar asılı. Koridorda da üst üste çift sandıklar ve bir ender sandığı duruyor. Sandıklar yayında açılmadı, içlerini bilmiyorum.",
-  "cikar": "Sahibinin 539.8K parası var, elmas setli. Sandıklar türüne göre ayrılmış, 10 ocak ve kitapçı köylüler var. Yaşanan bir base.",
-  "risk": "1 Ocak 15:41’de sahibi içerideydi. Küçük odada üç kişilik ender incisi düzeneği var, haber alınca hemen geri dönebilirler.",
-  "spawner_not": "Bu yayında spawner görülmedi.",
-  "ss": [
-   "Cam zeminli salon: solda ocaklar, sağda sandıklar",
-   "Kitap satan köylülerin koridoru",
-   "Koridordaki sandıklar ve ender sandığı",
-   "Geri dönüş için ender incisi düzeneği"
-  ],
-  "spawner": false,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "Capyyman",
-    "yer": "YouTube",
-    "tarih": "",
-    "dk": "16:29",
-    "url": "https://youtu.be/kozORc1ChDo?t=989"
-   }
-  ]
- },
- {
   "id": "ahmetozen",
   "ad": "AhmetOzen",
   "para": "318.6K",
@@ -3879,6 +3836,44 @@
    "Uzun sandık koridoru"
   ],
   "son": "2027-01-01-044"
+ },
+ {
+  "id": "virexons",
+  "ad": "VirexonS",
+  "para": "539.8K",
+  "x": -29574,
+  "y": 19,
+  "z": 18437,
+  "durum": "gidildi",
+  "n": 4,
+  "kisa": "Cam zeminli salon, sandık duvarı, kitapçı köylüler",
+  "var": "İki sıra çift sandık, ocaklar, kitap satan köylüler, arı bahçesi, ender incisi düzeneği.",
+  "sence": "",
+  "kanit": "Yer, cam zeminin altındaki bahçenin çiçeklerinden bulundu: 13 çiçeğin 13’ü de bu yerde tuttu.",
+  "yayin": "Capyyman (YouTube), 1 Ocak yayını, 16:29-19:02",
+  "gun": "2027-01-01",
+  "damga": "Patladı",
+  "sonuc": "1 Ocak’ta patlatıldı, az çıktı.",
+  "ikon": "sandik",
+  "tur": "depo",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "Capyyman",
+    "yer": "YouTube",
+    "tarih": "",
+    "dk": "16:29",
+    "url": "https://youtu.be/kozORc1ChDo?t=989"
+   }
+  ],
+  "ss": [
+   "Cam zeminli salon: solda ocaklar, sağda sandıklar",
+   "Kitap satan köylülerin koridoru",
+   "Koridordaki sandıklar ve ender sandığı",
+   "Geri dönüş için ender incisi düzeneği"
+  ],
+  "son": "2027-01-01-048"
  },
  {
   "id": "hamzenes",
