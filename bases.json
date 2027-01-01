@@ -162,56 +162,6 @@
   ]
  },
  {
-  "id": "wegu",
-  "ad": "Wegu_ ve WeansSama",
-  "para": "110.5K",
-  "x": 50143,
-  "y": -40,
-  "z": -57614,
-  "durum": "git",
-  "n": 4,
-  "kisa": "60+ çift sandıklı dev depo, üç kişilik ana base",
-  "var": "Boydan boya çift sandık duvarları, tablolar, banyo, büyü masası, bal kovanları.",
-  "sence": "Yazan yer banyo ile depo arasındaki koridor, tam base’in içi.",
-  "kanit": "Yer, base’in doğal kayraktaşı tavanından bulundu.",
-  "yayin": "wegu-kawwy (Kick), 31 Aralık, 5:28 ve 1:04:04",
-  "gun": "2026-12-31",
-  "ikon": "sandik",
-  "tur": "depo",
-  "puan": 8,
-  "deger": "Değer",
-  "nedir": "Wegu_, WeansSama ve Mertugu’nun birlikte yaşadığı ana base. Kayraktaşının içine kazılmış, ahşap zeminli dev depo: duvarlar boydan boya çift sandık, üstleri tablolarla süslü. Yanında pembe ahşap küvetli banyo, büyü masası, ocaklar, zırh askıları ve cam arkasında bal kovanları var.",
-  "ganimet": "60’tan fazla çift sandık. Yayında hiçbiri açılmadı, içini bilmiyoruz. Ender sandığındaki eşyalar sayılmaz.",
-  "cikar": "60’tan fazla çift sandık, zırh askıları, bal kovanları. Wegu_’nun parası yayın başında 110.5K, sonra 70K. Üstünde tam elmas set, yedekte tam netherite set var.",
-  "risk": "Üç kişi yaşıyor ve yayında sürekli giren çıkan var. Wegu_ aktif yayıncı, base’e sık dönüyor. Yayının olmadığı saati seç.",
-  "spawner_not": "Yayında base’in içinde spawner görülmedi.",
-  "ss": [
-   "Sandık duvarları ve havuz, ortada zırhlı oyuncu",
-   "Yayının sonunda depo: üç sıra çift sandık",
-   "Banyo tarafı ve kayraktaşı tavan (yer bu tavandan bulundu)",
-   "Depo ve büyü köşesi, misafir oyuncu Muc00"
-  ],
-  "spawner": false,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "wegu-kawwy",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "5:28",
-    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=328"
-   },
-   {
-    "kanal": "wegu-kawwy",
-    "yer": "Kick",
-    "tarih": "31 Aralık",
-    "dk": "1:04:04",
-    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=3844"
-   }
-  ]
- },
- {
   "id": "mastar16",
   "ad": "Mastar16",
   "para": "175.2K",
@@ -1331,18 +1281,18 @@
  {
   "id": "mangraft",
   "ad": "Mangraft067 (TrapBlade ile)",
-  "para": "165.9K",
-  "x": -26375,
-  "y": 40,
-  "z": 34986,
+  "para": "231.9K",
+  "x": -26382,
+  "y": -4,
+  "z": 34978,
   "durum": "git",
   "n": 6,
-  "kisa": "Y bilinmiyor (40 geçici): Dev kayraktaşı salon: kamış farmı, köylü tezgâhları, arı bahçesi ve sandık duvarı",
+  "kisa": "Dev kayraktaşı salon: kamış farmı, köylü tezgâhları, arı bahçesi ve sandık duvarı",
   "var": "Uzun camlı şeker kamışı farmı, 10’dan çok köylü tezgâhı, arı ve bal bahçesi, sandık duvarı, fırın duvarı ve aksolot havuzu var.",
   "sence": "",
-  "kanit": "Çiçek kaymasından bulundu: arı bahçesindeki 5 çiçeğin 5’i de bu yere uydu. Çiçek az olduğu için yer kesin değil, büyük ihtimalle doğru.",
-  "yayin": "Mangraft067 (YouTube), 29 Aralık, 0:01 ve 0:25",
-  "gun": "2026-12-29",
+  "kanit": "Tavandaki doğal kayraktaşından bulundu: 90 bloğun 90’ı bu yerde tuttu. Arı bahçesindeki 5 çiçek de ayrıca aynı yeri gösteriyor.",
+  "yayin": "Mangraft067 (YouTube), 29 Aralık, 0:01 ve 0:25; Zarindaycr (YouTube), 30 Aralık, 2:52:58",
+  "gun": "2026-12-30",
   "ikon": "kamis",
   "tur": "depo koylu farm",
   "puan": 6,
@@ -1350,7 +1300,7 @@
   "nedir": "Mangraft067 ile TrapBlade’in birlikte yaşadığı asıl base. Kayraktaşına kazılmış dev bir salon: uzun camlı şeker kamışı farmı, 10’dan çok köylü tezgâhı, arı ve bal bahçesi, sandık duvarı, fırın duvarı ve aksolot havuzu var.",
   "ganimet": "Açılan tek geniş sandıkta yapı malzemesi ve ıvır zıvır vardı. Sandık duvarı hiç açılmadı, içini bilmiyoruz. Büyülü kitaplar, zırhlar ve totemler ender sandığında, onlar alınamaz.",
   "cikar": "Kitapçı ve öteki köylüler, kamış farmı ve sandık duvarı. Elmas deposu görülmedi.",
-  "risk": "Yer büyük ihtimalle doğru ama kesin değil: 5 çiçekten bulundu. Yükseklik de bilinmiyor, oraya varınca aşağı doğru aramak gerekir. İkisi de tam elmas zırhlı, üstlerinde çok totem var; kayıt 29 Aralık.",
+  "risk": "31 Aralık gecesi Mangraft067 başka görünen bir salondaydı (soluk meşe kaplı, balkabağı farmlı). Orası bu base’in öteki odası mı, yeni base’i mi bilmiyoruz; eşyaların bir kısmı taşınmış olabilir. İkisi de tam elmas zırhlı, üstlerinde çok totem var.",
   "spawner_not": "Görüntülerde spawner görünmedi.",
   "ss": [
    "Ana salon: sandık duvarı, arı bahçesi ve kamış farmı",
@@ -1358,11 +1308,11 @@
    "Kamış farmı ve aksolot havuzu",
    "Yeri bulduran çiçekler, arı bahçesinde",
    "Açılan sandık: karışık malzeme",
-   "Fırın duvarı ve köylü bölmeleri"
+   "Koordinatın çıktığı doğal tavan, altında fırın ve sandık duvarı"
   ],
   "spawner": false,
   "buyukluk": "Büyük",
-  "kesin": "Büyük ihtimalle",
+  "kesin": "Kesin",
   "kaynak": [
    {
     "kanal": "Mangraft067",
@@ -1377,6 +1327,13 @@
     "tarih": "29 Aralık",
     "dk": "0:25",
     "url": "https://youtu.be/UOiOfFaQz14?t=25"
+   },
+   {
+    "kanal": "Zarindaycr",
+    "yer": "YouTube",
+    "tarih": "30 Aralık",
+    "dk": "2:52:58",
+    "url": "https://youtu.be/7Ceec-makP8?t=10378"
    }
   ]
  },
@@ -3785,6 +3742,51 @@
    "Uzun havuç ve buğday salonu"
   ],
   "son": "2026-12-29-010"
+ },
+ {
+  "id": "wegu",
+  "ad": "Wegu_ ve WeansSama",
+  "para": "110.5K",
+  "x": 50143,
+  "y": -40,
+  "z": -57614,
+  "durum": "gidildi",
+  "n": 4,
+  "kisa": "60+ çift sandıklı dev depo, üç kişilik ana base",
+  "var": "Boydan boya çift sandık duvarları, tablolar, banyo, büyü masası, bal kovanları.",
+  "sence": "",
+  "kanit": "Yer, base’in doğal kayraktaşı tavanından bulundu.",
+  "yayin": "wegu-kawwy (Kick), 31 Aralık, 5:28 ve 1:04:04",
+  "gun": "2026-12-31",
+  "damga": "Patladı",
+  "sonuc": "1 Ocak’ta patlatıldı.",
+  "ikon": "sandik",
+  "tur": "depo",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "5:28",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=328"
+   },
+   {
+    "kanal": "wegu-kawwy",
+    "yer": "Kick",
+    "tarih": "31 Aralık",
+    "dk": "1:04:04",
+    "url": "https://kick.com/wegu-kawwy/videos/01a2ccf1-1b78-7639-9451-51853faadabb?t=3844"
+   }
+  ],
+  "ss": [
+   "Sandık duvarları ve havuz, ortada zırhlı oyuncu",
+   "Yayının sonunda depo: üç sıra çift sandık",
+   "Banyo tarafı ve kayraktaşı tavan (yer bu tavandan bulundu)",
+   "Depo ve büyü köşesi, misafir oyuncu Muc00"
+  ],
+  "son": "2027-01-01-037"
  },
  {
   "id": "manamanrui",
