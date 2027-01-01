@@ -451,56 +451,6 @@
   ]
  },
  {
-  "id": "hamzenes",
-  "ad": "hamzenes",
-  "para": "52.1K",
-  "x": 23555,
-  "y": -27,
-  "z": -67154,
-  "durum": "git",
-  "n": 4,
-  "kisa": "20+ standlı iksir fabrikası, dolu sandıklar, büyük salon",
-  "var": "Üst üste iksir standları, çift sandık yığını, ocak sırası, nether siğili tarlası, büyük salon, futbol sahası.",
-  "sence": "Yazan yer iksir standlarının ve sandıkların olduğu odanın zemini. Büyük salon bu odadan merdivenle yukarıda. Odada lav var, kazarken dikkat.",
-  "kanit": "Yer, sandık odasının kayraktaşı zemininden bulundu: üç ayrı andan okunan 79 taşın 79’u da bu yerde tuttu.",
-  "yayin": "hamzenes (YouTube), 1 Ocak yayını, 10:30-12:00 ve 17:30-24:00",
-  "gun": "2027-01-01",
-  "ikon": "sandik",
-  "tur": "depo",
-  "puan": 7,
-  "deger": "Değer",
-  "nedir": "hamzenes’in (oyundaki adı 14dizelTriger) yaşadığı büyük yeraltı base’i. Ortada iksir fabrikası var: üst üste dizilmiş 20’den fazla iksir standı, önünde yığınla çift sandık, yanında ocak sırası ve nether siğili tarlası. Merdivenle çıkılan büyük bir salonu, arı kovanlı camlı bir bölmesi ve yeşil betondan bir futbol sahası da var.",
-  "ganimet": "Açılan sandıklarda iksir şişeleri, külçe ve ham altın, 18 zümrüt, elmas kılıç, balta ve kürek, ölümsüzlük totemi, nether siğili ve yapı malzemesi görüldü.",
-  "cikar": "20’den fazla iksir standı, huniler, ocaklar ve dolu sandıklar. En değerli eşyaları ender sandığında tutuyor, onlar alınamaz. Sahibinin 52.1K parası var.",
-  "risk": "Yayın 1 Ocak’ta. Sahibi burada yaşıyor, yayında hamza12344321 adlı oyuncu da içerideydi; denk gelebilirsiniz.",
-  "spawner_not": "Yayında spawner görülmedi.",
-  "ss": [
-   "İksir fabrikası: sıra sıra iksir standı ve çift sandıklar",
-   "Büyük salon",
-   "Yeşil futbol sahası salonu",
-   "Açılan sandık: altın, elmas aletler, totem"
-  ],
-  "spawner": false,
-  "buyukluk": "Büyük",
-  "kesin": "Kesin",
-  "kaynak": [
-   {
-    "kanal": "hamzenes",
-    "yer": "YouTube",
-    "tarih": "",
-    "dk": "10:30",
-    "url": "https://youtu.be/lGYJDAOQO0g?t=630"
-   },
-   {
-    "kanal": "hamzenes",
-    "yer": "YouTube",
-    "tarih": "",
-    "dk": "17:30",
-    "url": "https://youtu.be/lGYJDAOQO0g?t=1050"
-   }
-  ]
- },
- {
   "id": "conibravo",
   "ad": "ConiBravo",
   "para": "38.2K",
@@ -3929,6 +3879,51 @@
    "Uzun sandık koridoru"
   ],
   "son": "2027-01-01-044"
+ },
+ {
+  "id": "hamzenes",
+  "ad": "hamzenes",
+  "para": "52.1K",
+  "x": 23555,
+  "y": -27,
+  "z": -67154,
+  "durum": "gidildi",
+  "n": 4,
+  "kisa": "20+ standlı iksir fabrikası, dolu sandıklar, büyük salon",
+  "var": "Üst üste iksir standları, çift sandık yığını, ocak sırası, nether siğili tarlası, büyük salon, futbol sahası.",
+  "sence": "",
+  "kanit": "Yer, sandık odasının kayraktaşı zemininden bulundu: üç ayrı andan okunan 79 taşın 79’u da bu yerde tuttu.",
+  "yayin": "hamzenes (YouTube), 1 Ocak yayını, 10:30-12:00 ve 17:30-24:00",
+  "gun": "2027-01-01",
+  "damga": "Patladı",
+  "sonuc": "1 Ocak’ta patlatıldı, boş çıktı.",
+  "ikon": "sandik",
+  "tur": "depo",
+  "buyukluk": "Büyük",
+  "kesin": "Kesin",
+  "kaynak": [
+   {
+    "kanal": "hamzenes",
+    "yer": "YouTube",
+    "tarih": "",
+    "dk": "10:30",
+    "url": "https://youtu.be/lGYJDAOQO0g?t=630"
+   },
+   {
+    "kanal": "hamzenes",
+    "yer": "YouTube",
+    "tarih": "",
+    "dk": "17:30",
+    "url": "https://youtu.be/lGYJDAOQO0g?t=1050"
+   }
+  ],
+  "ss": [
+   "İksir fabrikası: sıra sıra iksir standı ve çift sandıklar",
+   "Büyük salon",
+   "Yeşil futbol sahası salonu",
+   "Açılan sandık: altın, elmas aletler, totem"
+  ],
+  "son": "2027-01-01-047"
  },
  {
   "id": "eraybjk",
